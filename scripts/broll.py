@@ -49,10 +49,10 @@ def fetch(url, dest):
     return dest
 
 
-def render(src, dst, detik, mulai):
+def render(src, dst, detik, mulai, geser=0.5):
     # crop tengah ke 9:16, skala 1080x1920, sedikit hangat & lembut agar
     # menyatu dengan palet krem/hijau siapnikah
-    vf = ("scale=-2:1920:flags=lanczos,crop=1080:1920,"
+    vf = (f"scale=-2:1920:flags=lanczos,crop=1080:1920:(iw-1080)*{geser}:0,"
           "eq=saturation=0.88:contrast=0.97:brightness=0.02,"
           "colorbalance=rs=0.04:gs=0.01:bs=-0.04,fps=30,format=yuv420p")
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{mulai:.2f}", "-i", src,
@@ -69,6 +69,7 @@ def main():
     ap.add_argument("--out", default="/tmp/broll")
     ap.add_argument("--daftar", action="store_true")
     ap.add_argument("--seed", type=int, default=None)
+    ap.add_argument("--geser", type=float, default=0.5, help="posisi crop horizontal 0 (kiri) .. 1 (kanan)")
     a = ap.parse_args()
 
     kat = json.load(open(KAT))["klip"]
@@ -108,7 +109,7 @@ def main():
         dur = float(k.get("durasi") or 6)
         mulai = max(0.0, min(dur - a.detik - 0.3, rnd.uniform(0.3, max(0.3, dur * 0.4))))
         dst = os.path.join(a.out, f"{n:02d}-{k['tema']}-{k['id']}.mp4")
-        render(src, dst, a.detik, mulai)
+        render(src, dst, a.detik, mulai, a.geser)
         used[str(k["id"])] = datetime.date.today().isoformat()
         meta.append({"file": dst, "id": k["id"], "tema": k["tema"], "tags": k["tags"], "halaman": k["halaman"]})
         print(dst)

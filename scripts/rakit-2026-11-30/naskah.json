@@ -1,0 +1,26 @@
+{
+ "a": {
+  "judul": "Konflik pertama setelah menikah itu pasti datang",
+  "blocks": [
+   {"t":"s","vo":"Konflik pertama setelah menikah itu pasti datang.","label":"SETELAH AKAD","lc":"o","head":"Konflik pertama setelah menikah itu *pasti datang.*","sub":"Dan itu bukan tanda kalian salah pilih.","pose":"pria-02","dur":3.4},
+   {"t":"s","vo":"Bukan karena kalian tidak cocok, tapi karena dua orang berbeda sedang belajar hidup bersama.","label":"WAJAR","lc":"g","head":"Dua orang berbeda *sedang belajar.*","sub":"Belajar hidup bersama, pelan-pelan.","pose":"hijab-01","dur":5.4},
+   {"t":"b","vo":"Yang menentukan bukan ada atau tidaknya konflik, tapi cara kalian menyelesaikannya.","id":172681,"txt":"Yang menentukan:\ncara menyelesaikannya","dur":4.9},
+   {"t":"s","vo":"Bicarakan masalahnya, bukan menyerang orangnya.","label":"01 · BICARAKAN","lc":"g","head":"Bahas *masalahnya,* bukan orangnya.","sub":"Fokus pada apa yang terjadi, bukan siapa yang salah.","pose":"pria-05","dur":3.7},
+   {"t":"b","vo":"Ambil jeda kalau emosi sedang tinggi.","id":216134,"txt":"02 · Emosi tinggi?\nAmbil jeda dulu","dur":2.9},
+   {"t":"s","vo":"Dan jangan tidur sambil menyimpan dendam.","label":"03 · SEBELUM TIDUR","lc":"g","head":"Jangan tidur *menyimpan dendam.*","sub":"Tutup hari dengan hati yang lapang.","pose":"wanita-01","dur":3.0},
+   {"t":"c","vo":"Belajar mengenali dirimu lebih dulu di siapnikah titik id.","label":"GRATIS","lc":"o","head":"Belajar mengenali *dirimu* lebih dulu.","sub":"Di siapnikah.id, mulai dari tes kesiapan, gratis.","pose":"hijab-03","dur":5.4}
+  ]
+ },
+ "b": {
+  "judul": "Jangan menikah karena kesepian, menikahlah karena siap",
+  "blocks": [
+   {"t":"s","vo":"Ada yang ingin cepat menikah karena takut ditanya kapan.","label":"RENUNGAN","lc":"o","head":"Menikah karena *takut ditanya kapan?*","sub":"Pertanyaan yang sering bikin terburu-buru.","pose":"wanita-02","dur":3.5},
+   {"t":"b","vo":"Ada juga yang ingin menikah supaya tidak sendirian lagi.","id":37918,"x":0.88,"txt":"Atau supaya\ntidak sendirian lagi","dur":3.5},
+   {"t":"s","vo":"Wajar, tapi pernikahan bukan obat untuk semua luka.","label":"WAJAR, TAPI…","lc":"g","head":"Pernikahan bukan *obat semua luka.*","sub":"Perasaanmu wajar, tapi perlu dirawat dulu.","pose":"hijab-02","dur":4.0},
+   {"t":"s","vo":"Kalau kamu belum berdamai dengan dirimu sendiri, pasangan tidak akan bisa menggantikannya.","label":"BERDAMAI DULU","lc":"g","head":"Berdamai dulu *dengan dirimu.*","sub":"Pasangan tidak bisa menggantikannya.","pose":"pria-01","dur":5.1},
+   {"t":"b","vo":"Menikahlah karena kamu siap memberi, bukan hanya ingin diisi.","id":148537,"txt":"Siap memberi,\nbukan hanya ingin diisi","dur":4.1},
+   {"t":"s","vo":"Pelan-pelan saja, yang penting arahnya benar.","label":"PELAN-PELAN","lc":"g","head":"Pelan-pelan, *asal arahnya benar.*","sub":"Tidak perlu berlomba dengan siapa pun.","pose":"hijab-06","dur":3.4},
+   {"t":"c","vo":"Cek kesiapan menikahmu gratis di siapnikah titik id.","label":"GRATIS","lc":"o","head":"Sudah *siap memberi?*","sub":"Cek kesiapan menikahmu, gratis.","pose":"pria-04","dur":5.3}
+  ]
+ }
+}
