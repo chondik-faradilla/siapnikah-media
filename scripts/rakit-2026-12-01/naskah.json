@@ -1,0 +1,130 @@
+{
+ "a": {
+  "judul": "Taaruf yang terjaga",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Taaruf itu bukan pacaran yang diberi nama islami.",
+    "label": "LURUSKAN DULU",
+    "lc": "o",
+    "head": "Taaruf itu *bukan pacaran* yang diberi nama islami.",
+    "sub": "Bedanya ada di tujuan dan caranya.",
+    "pose": "hijab-01",
+    "dur": 3.5
+   },
+   {
+    "t": "s",
+    "vo": "Taaruf adalah proses saling mengenal dengan tujuan jelas dan cara yang terjaga.",
+    "label": "TAARUF ITU",
+    "lc": "g",
+    "head": "Saling mengenal, *tujuannya jelas.*",
+    "sub": "Dan caranya tetap terjaga.",
+    "pose": "pria-02",
+    "dur": 5.0
+   },
+   {
+    "t": "b",
+    "vo": "Ada pendamping, ada batasan, dan ada niat menuju pernikahan.",
+    "id": 163886,
+    "txt": "Ada pendamping, ada batasan,\ndan ada niat menuju pernikahan",
+    "dur": 4.5
+   },
+   {
+    "t": "s",
+    "vo": "Yang ditanyakan pun bukan sekadar hobi, tapi nilai hidup, rencana, dan cara menyelesaikan masalah.",
+    "label": "YANG DITANYAKAN",
+    "lc": "g",
+    "head": "Bukan hobi, tapi *nilai hidup.*",
+    "sub": "Rencana, dan cara menyelesaikan masalah.",
+    "pose": "pria-05",
+    "dur": 5.5
+   },
+   {
+    "t": "b",
+    "vo": "Kalau tidak cocok, berpisah dengan baik, tanpa luka yang tidak perlu.",
+    "id": 73847,
+    "txt": "Tidak cocok?\nBerpisah dengan baik",
+    "dur": 4.0
+   },
+   {
+    "t": "c",
+    "vo": "Mulai siapkan si vi taarufmu di siapnikah titik id.",
+    "label": "GRATIS",
+    "lc": "o",
+    "head": "Mulai siapkan *CV taarufmu.*",
+    "sub": "Di siapnikah.id, langkah demi langkah.",
+    "pose": "wanita-03",
+    "dur": 5.0
+   }
+  ]
+ },
+ "b": {
+  "judul": "Menikah memang banyak manfaatnya, kalau kamu siap",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Menikah itu menenangkan hati, membuka pintu pahala, dan menguatkan langkah.",
+    "label": "BENEFIT MENIKAH",
+    "lc": "o",
+    "head": "Menikah itu *menenangkan hati.*",
+    "sub": "Membuka pintu pahala dan menguatkan langkah.",
+    "pose": "hijab-02",
+    "dur": 5.0
+   },
+   {
+    "t": "b",
+    "vo": "Tapi semua manfaat itu tidak datang otomatis.",
+    "id": 130073,
+    "txt": "Tapi manfaatnya\ntidak datang otomatis",
+    "dur": 3.0
+   },
+   {
+    "t": "s",
+    "vo": "Manfaatnya terasa kalau kamu siap secara mental.",
+    "label": "01 · MENTAL",
+    "lc": "g",
+    "head": "Siap *secara mental.*",
+    "sub": "Bisa menenangkan diri dan mengelola emosi.",
+    "pose": "pria-01",
+    "dur": 3.2
+   },
+   {
+    "t": "b",
+    "vo": "Kalau kamu siap secara finansial.",
+    "id": 91851,
+    "txt": "02 · Siap\nsecara finansial",
+    "dur": 2.6
+   },
+   {
+    "t": "s",
+    "vo": "Kalau kamu siap berkomunikasi dan berkompromi.",
+    "label": "03 · KOMUNIKASI",
+    "lc": "g",
+    "head": "Siap bicara *dan berkompromi.*",
+    "sub": "Mendengar, lalu mencari jalan tengah.",
+    "pose": "wanita-05",
+    "dur": 3.4
+   },
+   {
+    "t": "s",
+    "vo": "Jadi sebelum bertanya kapan, coba tanya dulu: sudah sejauh mana aku siap?",
+    "label": "TANYA DIRI",
+    "lc": "o",
+    "head": "Sudah *sejauh mana* aku siap?",
+    "sub": "Tanyakan ini sebelum bertanya kapan.",
+    "pose": "hijab-06",
+    "dur": 4.6
+   },
+   {
+    "t": "c",
+    "vo": "Cari tahu jawabannya lewat tes kesiapan menikah, gratis di siapnikah titik id.",
+    "label": "GRATIS",
+    "lc": "o",
+    "head": "Cari tahu *jawabannya.*",
+    "sub": "Lewat tes kesiapan menikah, gratis.",
+    "pose": "pria-04",
+    "dur": 5.2
+   }
+  ]
+ }
+}
