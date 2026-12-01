@@ -1,0 +1,142 @@
+{
+ "a": {
+  "judul": "Mitos: setelah menikah, pasangan akan berubah",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Ada mitos yang sering dipercaya: nanti setelah menikah, dia pasti berubah.",
+    "label": "MITOS",
+    "lc": "o",
+    "head": "Nanti setelah menikah, *dia pasti berubah.*",
+    "sub": "Mitos yang sering dipercaya.",
+    "pose": "hijab-03",
+    "dur": 4.5
+   },
+   {
+    "t": "b",
+    "vo": "Kenyataannya, kebiasaan tidak hilang hanya karena akad.",
+    "id": 197972,
+    "txt": "Kebiasaan tidak hilang\nhanya karena akad",
+    "dur": 3.5,
+    "x": 0.85
+   },
+   {
+    "t": "s",
+    "vo": "Kalau sebelum menikah dia sulit menepati janji, itu perlu dibicarakan sekarang.",
+    "label": "FAKTANYA",
+    "lc": "g",
+    "head": "Itu perlu *dibicarakan sekarang.*",
+    "sub": "Kalau sebelum menikah dia sulit menepati janji.",
+    "pose": "pria-05",
+    "dur": 4.5
+   },
+   {
+    "t": "b",
+    "vo": "Bukan untuk mencari kesalahan, tapi untuk tahu apa yang akan kamu jalani.",
+    "id": 151255,
+    "txt": "Bukan untuk mencari kesalahan,\ntapi untuk tahu\napa yang akan kamu jalani",
+    "dur": 4.0,
+    "x": 0.8
+   },
+   {
+    "t": "s",
+    "vo": "Orang memang bisa berubah, tapi karena kemauannya sendiri, bukan karena dipaksa.",
+    "label": "INGAT",
+    "lc": "g",
+    "head": "Bisa berubah, *karena kemauannya sendiri.*",
+    "sub": "Bukan karena dipaksa.",
+    "pose": "wanita-02",
+    "dur": 4.5
+   },
+   {
+    "t": "s",
+    "vo": "Kenali calonmu dengan jujur, dan kenali dirimu juga.",
+    "label": "LANGKAHNYA",
+    "lc": "o",
+    "head": "Kenali calonmu, *dan kenali dirimu.*",
+    "sub": "Dengan jujur.",
+    "pose": "kacamata-01",
+    "dur": 3.5
+   },
+   {
+    "t": "c",
+    "vo": "Mulai dari fitur Kenali Dirimu di siapnikah titik id.",
+    "label": "MULAI DARI SINI",
+    "lc": "o",
+    "head": "Mulai dari fitur *Kenali Dirimu.*",
+    "sub": "Di siapnikah.id.",
+    "pose": "hijab-05",
+    "dur": 4.5
+   }
+  ]
+ },
+ "b": {
+  "judul": "Peran suami istri: dibicarakan, bukan diasumsikan",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Siapa yang memasak? Siapa yang mengatur uang? Apakah istri tetap bekerja?",
+    "label": "PERAN SUAMI ISTRI",
+    "lc": "o",
+    "head": "Siapa yang *memasak?*",
+    "sub": "Siapa yang mengatur uang? Apakah istri tetap bekerja?",
+    "pose": "wanita-05",
+    "dur": 5.0
+   },
+   {
+    "t": "s",
+    "vo": "Banyak pasangan baru bertengkar karena hal yang tidak pernah dibicarakan.",
+    "label": "SERING TERJADI",
+    "lc": "g",
+    "head": "Hal yang *tidak pernah dibicarakan.*",
+    "sub": "Banyak pasangan baru bertengkar karenanya.",
+    "pose": "pria-04",
+    "dur": 4.5
+   },
+   {
+    "t": "b",
+    "vo": "Masing-masing membawa gambaran dari keluarganya sendiri.",
+    "id": 212512,
+    "txt": "Masing-masing membawa gambaran\ndari keluarganya sendiri",
+    "dur": 3.5
+   },
+   {
+    "t": "s",
+    "vo": "Padahal rumah tangga kalian adalah rumah tangga yang baru.",
+    "label": "PADAHAL",
+    "lc": "g",
+    "head": "Rumah tangga kalian *yang baru.*",
+    "sub": "Bukan salinan dari keluarga mana pun.",
+    "pose": "hijab-06",
+    "dur": 3.5
+   },
+   {
+    "t": "b",
+    "vo": "Bicarakan peran sejak awal, dengan saling menghargai.",
+    "id": 31290,
+    "txt": "Bicarakan peran sejak awal,\ndengan saling menghargai",
+    "dur": 3.5
+   },
+   {
+    "t": "s",
+    "vo": "Bukan siapa yang menang, tapi apa yang adil untuk berdua.",
+    "label": "KUNCINYA",
+    "lc": "o",
+    "head": "Bukan siapa yang menang, *tapi apa yang adil.*",
+    "sub": "Untuk berdua.",
+    "pose": "pria-06",
+    "dur": 4.0
+   },
+   {
+    "t": "c",
+    "vo": "Cek kesiapan menikahmu gratis di siapnikah titik id.",
+    "label": "GRATIS",
+    "lc": "o",
+    "head": "Cek kesiapan *menikahmu.*",
+    "sub": "Gratis di siapnikah.id.",
+    "pose": "wanita-03",
+    "dur": 4.5
+   }
+  ]
+ }
+}
