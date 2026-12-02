@@ -1,0 +1,135 @@
+{
+ "a": {
+  "judul": "Cek kesehatan pranikah, bukan tanda tidak percaya",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Cek kesehatan sebelum menikah sering dianggap tidak percaya pada calon.",
+    "label": "ANGGAPAN",
+    "lc": "o",
+    "head": "Dianggap *tidak percaya* pada calon?",
+    "sub": "Cek kesehatan sebelum menikah.",
+    "pose": "kacamata-02",
+    "dur": 4.3
+   },
+   {
+    "t": "b",
+    "vo": "Padahal ini bentuk tanggung jawab, untuk dirimu, pasanganmu, dan anak kelak.",
+    "id": 115458,
+    "txt": "Bentuk tanggung jawab,\nuntuk dirimu, pasanganmu,\ndan anak kelak",
+    "dur": 5.0,
+    "x": 0.95
+   },
+   {
+    "t": "s",
+    "vo": "Pemeriksaan ini membantu kalian tahu kondisi masing-masing sejak awal.",
+    "label": "MANFAATNYA",
+    "lc": "g",
+    "head": "Tahu kondisi *masing-masing* sejak awal.",
+    "sub": "Lewat pemeriksaan pranikah.",
+    "pose": "kacamata-05",
+    "dur": 4.5
+   },
+   {
+    "t": "b",
+    "vo": "Jadi kalau ada yang perlu dijaga, kalian bisa menyiapkannya bersama.",
+    "id": 34091,
+    "txt": "Kalau ada yang perlu dijaga,\nkalian bisa menyiapkannya\nbersama",
+    "dur": 4.5,
+    "x": 0.5
+   },
+   {
+    "t": "s",
+    "vo": "Menikah dengan informasi lebih menenangkan daripada menikah dengan tebakan.",
+    "label": "INGAT",
+    "lc": "g",
+    "head": "Dengan informasi, *bukan dengan tebakan.*",
+    "sub": "Lebih menenangkan untuk berdua.",
+    "pose": "hijab-08",
+    "dur": 4.5
+   },
+   {
+    "t": "c",
+    "vo": "Lihat panduan cek kesehatan pranikah di siapnikah titik id.",
+    "label": "PANDUAN GRATIS",
+    "lc": "o",
+    "head": "Panduan *cek kesehatan pranikah.*",
+    "sub": "Lihat di siapnikah.id.",
+    "pose": "wanita-01",
+    "dur": 4.5
+   }
+  ]
+ },
+ "b": {
+  "judul": "Pelukan dari pasangan bisa meredakan stres",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Pernah merasa lebih tenang setelah dipeluk orang yang kamu sayang?",
+    "label": "PERNAH MERASA?",
+    "lc": "o",
+    "head": "Lebih tenang *setelah dipeluk?*",
+    "sub": "Oleh orang yang kamu sayang.",
+    "pose": "wanita-02",
+    "dur": 3.6
+   },
+   {
+    "t": "s",
+    "vo": "Ternyata ada penjelasannya.",
+    "label": "BENEFIT MENIKAH",
+    "lc": "g",
+    "head": "Ternyata ada *penjelasannya.*",
+    "sub": "Bukan sekadar perasaan.",
+    "pose": "pria-08",
+    "dur": 2.5
+   },
+   {
+    "t": "b",
+    "vo": "Sentuhan hangat dari pasangan memicu hormon oksitosin, yang membantu tubuh terasa lebih rileks.",
+    "id": 237249,
+    "txt": "Sentuhan hangat dari pasangan\nmemicu hormon oksitosin,\nyang membantu tubuh\nterasa lebih rileks",
+    "dur": 5.6,
+    "x": 0.3
+   },
+   {
+    "t": "s",
+    "vo": "Itulah kenapa kehadiran pasangan bisa jadi tempat pulang setelah hari yang berat.",
+    "label": "ITULAH KENAPA",
+    "lc": "g",
+    "head": "Pasangan bisa jadi *tempat pulang.*",
+    "sub": "Setelah hari yang berat.",
+    "pose": "hijab-06",
+    "dur": 4.5
+   },
+   {
+    "t": "b",
+    "vo": "Tapi kehangatan seperti ini tumbuh dari hubungan yang dirawat setiap hari.",
+    "id": 47551,
+    "txt": "Tapi kehangatan seperti ini tumbuh\ndari hubungan yang dirawat\nsetiap hari",
+    "dur": 4.3,
+    "x": 0.25
+   },
+   {
+    "t": "s",
+    "vo": "Manfaat ini datang kalau kamu siap.",
+    "label": "INGAT",
+    "lc": "o",
+    "head": "Manfaat ini datang *kalau kamu siap.*",
+    "sub": "Siapkan dirimu lebih dulu.",
+    "pose": "hijab-08",
+    "dur": 2.8
+   },
+   {
+    "t": "c",
+    "vo": "Cek kesiapan menikahmu gratis di siapnikah titik id.",
+    "label": "GRATIS",
+    "lc": "o",
+    "head": "Cek kesiapan *menikahmu.*",
+    "sub": "Gratis di siapnikah.id.",
+    "pose": "hijab-05",
+    "dur": 4.5,
+    "btn": "Cek kesiapan menikahmu"
+   }
+  ]
+ }
+}
