@@ -66,10 +66,14 @@ def threads_post(text):
     return call(f"{T}/{uid}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
 
 
+QUEUE = ENV.get("QUEUE_DIR", "queue")
+POSTED = ENV.get("POSTED_DIR", "posted")
+
+
 def main():
     now = datetime.datetime.now(datetime.timezone.utc)
     due = []
-    for f in sorted(glob.glob("queue/*.json")):
+    for f in sorted(glob.glob(os.path.join(QUEUE, "*.json"))):
         item = json.load(open(f))
         if datetime.datetime.fromisoformat(item["publish_after"]) <= now:
             due.append((f, item))
@@ -88,8 +92,8 @@ def main():
     def archive(f, item, result):
         item["result"] = result
         item["posted_at"] = now.isoformat()
-        os.makedirs("posted", exist_ok=True)
-        json.dump(item, open(os.path.join("posted", os.path.basename(f)), "w"), ensure_ascii=False, indent=1)
+        os.makedirs(POSTED, exist_ok=True)
+        json.dump(item, open(os.path.join(POSTED, os.path.basename(f)), "w"), ensure_ascii=False, indent=1)
         os.remove(f)
 
     # Item yang tidak bisa diposting dengan kredensial yang ada (mis. hanya teks

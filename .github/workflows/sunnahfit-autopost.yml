@@ -1,0 +1,40 @@
+name: sunnahfit autopost
+# SunnahFit (IG @sunnahfit.id + Halaman FB SunnahFit). Antrean: sunnahfit/queue/*.json
+# Format item sama dengan siapnikah (publish_after, video_url, cover_url, caption). TANPA Threads.
+on:
+  schedule:
+    - cron: "41 23 * * 0,3"   # Senin & Kamis 06:41 WIB
+    - cron: "41 11 * * *"     # 18:41 WIB tiap hari (cadangan / jadwal sore)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "cek = hanya cek akses; post = posting item jatuh tempo"
+        required: false
+        default: "post"
+concurrency:
+  group: sunnahfit-autopost
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      FB_PAGE_ID: "1527035977155431"
+      QUEUE_DIR: sunnahfit/queue
+      POSTED_DIR: sunnahfit/posted
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cek akses SunnahFit
+        run: python3 scripts/sunnahfit_cek.py
+      - name: Publish next due item
+        if: github.event.inputs.mode != 'cek'
+        run: python3 scripts/autopost.py
+      - name: Save queue state
+        if: always() && github.event.inputs.mode != 'cek'
+        run: |
+          git config user.name "sunnahfit-bot"
+          git config user.email "bot@sunnahfit.id"
+          git add -A sunnahfit/queue sunnahfit/posted
+          git diff --cached --quiet || (git commit -m "sunnahfit autopost: $(date -u +%FT%TZ)" && git pull --rebase -q && git push)
