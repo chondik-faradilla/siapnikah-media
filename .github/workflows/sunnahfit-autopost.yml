@@ -3,7 +3,7 @@ name: sunnahfit autopost
 # Format item sama dengan siapnikah (publish_after, video_url, cover_url, caption). TANPA Threads.
 on:
   schedule:
-    - cron: "41 23 * * 0,3"   # Senin & Kamis 06:41 WIB
+    - cron: "41 23 * * *"     # tiap hari 06:41 WIB (1 video per hari)
     - cron: "41 11 * * *"     # 18:41 WIB tiap hari (cadangan / jadwal sore)
   workflow_dispatch:
     inputs:
