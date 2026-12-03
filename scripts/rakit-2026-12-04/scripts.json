@@ -1,0 +1,24 @@
+[
+ {
+  "id": "profil",
+  "style": "C",
+  "pose": "hijab-02",
+  "hook": "Tiga langkah sederhana biar profilmu dilirik oleh yang sama-sama serius menikah.",
+  "lines": [
+   "Tiga langkah sederhana biar profilmu dilirik oleh yang sama-sama serius menikah.",
+   "Satu, isi data dirimu dengan jujur, apa adanya, tanpa dilebih-lebihkan.",
+   "Dua, tulis visi pernikahan dan harapanmu dengan bahasa yang santun.",
+   "Tiga, atur fotomu agar tetap terjaga sampai ada saling minat.",
+   "Yuk, lengkapi profilmu sekarang, gratis di siapnikah titik id."
+  ],
+  "caps": [null, "Isi data diri dengan jujur", "Tulis visi pernikahan dengan santun", "Foto tetap terjaga sampai saling minat", null],
+  "clips": [null, null, null, null, null],
+  "steps": [null, "1", "2", "3", null],
+  "cta_btn": "Lengkapi profilmu",
+  "cards": {
+   "1": {"buttons": ["Data diri"], "note": "Isi data dirimu dengan jujur, apa adanya, tanpa dilebih-lebihkan."},
+   "2": {"buttons": ["Visi pernikahan"], "note": "Tulis visi pernikahan dan harapanmu dengan bahasa yang santun."},
+   "3": {"buttons": ["Foto terjaga"], "note": "Atur fotomu agar tetap terjaga sampai ada saling minat."}
+  }
+ }
+]
