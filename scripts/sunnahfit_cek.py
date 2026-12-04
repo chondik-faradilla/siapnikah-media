@@ -2,7 +2,7 @@
 Menulis IG_USER_ID ke $GITHUB_ENV bila ditemukan. Tidak mencetak token."""
 import json, os, sys, urllib.request, urllib.error
 G = "https://graph.facebook.com/v21.0"
-tok, page = os.environ.get("META_PAGE_TOKEN", ""), os.environ["FB_PAGE_ID"]
+tok, page = os.environ.get("META_PAGE_TOKEN", "").strip(), os.environ["FB_PAGE_ID"]
 if not tok:
     print("META_PAGE_TOKEN kosong"); sys.exit(1)
 try:

@@ -11,6 +11,11 @@ import json, os, sys, time, glob, datetime, urllib.request, urllib.parse
 G = "https://graph.facebook.com/v21.0"
 T = "https://graph.threads.net/v1.0"
 ENV = os.environ
+# Spasi/baris baru di ujung secret membuat Meta menolak token ("Malformed access token").
+for _k in ("META_PAGE_TOKEN", "THREADS_TOKEN"):
+    if _k in ENV:
+        ENV[_k] = ENV[_k].strip()
+MAKS_PERCOBAAN = 3  # item yang gagal di semua kanal dicoba lagi sampai 3 run sebelum diarsipkan
 
 
 def call(url, data=None, method=None):
@@ -117,6 +122,15 @@ def main():
             result[name] = fn(); print(name, "OK", result[name])
         except Exception as e:
             result[name] = f"ERROR: {e}"; failed = True; print(name, "FAILED", e)
+    # Gagal di semua kanal (mis. token bermasalah): jangan diarsipkan dulu supaya konten
+    # tidak hilang; dicoba lagi di run berikutnya, maksimal MAKS_PERCOBAAN kali.
+    if all(str(v).startswith("ERROR") for v in result.values()):
+        item["percobaan_gagal"] = item.get("percobaan_gagal", 0) + 1
+        item["error_terakhir"] = result
+        if item["percobaan_gagal"] < MAKS_PERCOBAAN:
+            json.dump(item, open(f, "w"), ensure_ascii=False, indent=1)
+            print(f"semua kanal gagal; item tetap di antrean (percobaan {item['percobaan_gagal']}/{MAKS_PERCOBAAN})")
+            return 1
     archive(f, item, result)
     return 1 if failed else 0
 
