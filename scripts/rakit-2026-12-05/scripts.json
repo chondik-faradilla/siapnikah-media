@@ -1,0 +1,26 @@
+[
+ {
+  "id": "premium",
+  "style": "B",
+  "pose": "pria-05",
+  "hook": "Sudah menemukan yang cocok, tapi kuota pesanmu terbatas?",
+  "tag": "Fitur Premium siapnikah.id",
+  "lines": [
+   "Sudah menemukan yang cocok, tapi kuota pesanmu terbatas?",
+   "Dengan Premium, kamu bisa menyapa sampai tiga puluh orang baru setiap hari.",
+   "Saat proses taaruf makin serius, kalian juga bisa bertukar nomor dengan aman.",
+   "Cukup sembilan puluh sembilan ribu untuk dua bulan, tanpa perpanjangan otomatis.",
+   "Mulai dulu dari akun gratis, upgrade saat kamu siap.",
+   "Daftar gratis di siapnikah titik id."
+  ],
+  "caps": [null, "Sapa 30 orang baru setiap hari", "Tukar nomor dengan aman saat serius", "Rp 99.000 untuk 2 bulan", "Mulai dari akun gratis", null],
+  "clips": [null, null, null, null, null, null],
+  "cta_btn": "Daftar gratis di siapnikah.id",
+  "cards": {
+   "1": {"buttons": ["30 sapaan/hari"], "note": "Dengan Premium, kamu bisa menyapa sampai 30 orang baru setiap hari."},
+   "2": {"buttons": ["Tukar nomor"], "note": "Saat proses taaruf makin serius, kalian juga bisa bertukar nomor dengan aman."},
+   "3": {"buttons": ["Rp 99.000", "2 bulan"], "note": "Tanpa perpanjangan otomatis."},
+   "4": {"buttons": ["Akun gratis"], "note": "Mulai dulu dari akun gratis, upgrade saat kamu siap."}
+  }
+ }
+]
