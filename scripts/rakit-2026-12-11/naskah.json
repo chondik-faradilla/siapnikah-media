@@ -1,0 +1,78 @@
+{
+ "contoh": {
+  "judul": "Hidup sendiri atau berbagi satu dapur?",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Pilih mana, bebas mengatur uang sendiri, atau berbagi satu dapur berdua?",
+    "label": "DILEMA",
+    "lc": "o",
+    "head": "Bebas atur uang sendiri, *atau berbagi dapur?*",
+    "sub": "Pilih mana?",
+    "pose": "wanita-01",
+    "dur": 5.0
+   },
+   {
+    "t": "s",
+    "vo": "Hidup sendiri, semua keputusan ada di tanganmu.",
+    "label": "HIDUP SENDIRI",
+    "lc": "g",
+    "head": "Semua keputusan *ada di tanganmu.*",
+    "sub": "Hidup sendiri.",
+    "pose": "pria-01",
+    "dur": 3.5
+   },
+   {
+    "t": "s",
+    "vo": "Hidup berdua, setiap belanja perlu dibicarakan.",
+    "label": "HIDUP BERDUA",
+    "lc": "o",
+    "head": "Setiap belanja *perlu dibicarakan.*",
+    "sub": "Hidup berdua.",
+    "pose": "hijab-03",
+    "dur": 3.5
+   },
+   {
+    "t": "b",
+    "vo": "Tapi ada sisi lain yang jarang dihitung.",
+    "id": 5441,
+    "txt": "Tapi ada sisi lain\nyang jarang dihitung",
+    "dur": 3.0,
+    "x": 0.5
+   },
+   {
+    "t": "b",
+    "vo": "Satu rumah, satu dapur, dan banyak kebutuhan bisa ditanggung bersama.",
+    "id": 2301,
+    "txt": "Satu rumah, satu dapur,\ndan banyak kebutuhan bisa\nditanggung bersama",
+    "dur": 5.0,
+    "x": 0.5
+   },
+   {
+    "t": "s",
+    "vo": "Bayangkan berbagi dapur berdua: apa saja yang perlu kalian bicarakan sejak awal?",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Berbagi dapur berdua, *apa yang perlu dibicarakan?*",
+    "sub": "Sejak awal.",
+    "pose": "wanita-03",
+    "dur": 5.5
+   },
+   {
+    "t": "c",
+    "vo": "Kamu tim yang mana? Tulis di komentar, lalu cek kesiapanmu di siapnikah titik id.",
+    "label": "KAMU TIM YANG MANA?",
+    "lc": "o",
+    "head": "Kamu tim *yang mana?*",
+    "sub": "Tulis di komentar.",
+    "pose": "hijab-06",
+    "dur": 6.0
+   }
+  ],
+  "pool": [
+   2301,
+   5441,
+   175152
+  ]
+ }
+}
