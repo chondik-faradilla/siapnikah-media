@@ -1,6 +1,6 @@
 """Posting feed (1 gambar) / carousel (2-10 gambar) ke IG + Halaman FB brand milik sendiri.
 
-Pakai: python3 scripts/brand_feed.py <brand> <cek|post>
+Pakai: python3 scripts/brand_feed.py <brand> <cek|post|edit>
 Antrean: brand-feed/<brand>/queue/<YYYY-MM-DD>-<pagi|sore>.json
 {"publish_after": "2026-12-09T11:00:00+07:00", "media": ["brand-feed/<brand>/media/a.jpg"],
  "caption": "...", "acc": true}
@@ -81,6 +81,26 @@ def ke_fb(page, ptok, urls, caption):
     return {"id": pid, "link": f"https://www.facebook.com/{pid}"}
 
 
+def edit_fb(posted, ptok):
+    """Kirim ulang caption item posted/ bertanda "edit": true ke Facebook. Caption IG tidak bisa diubah lewat API."""
+    kode = 0
+    for f in sorted(posted.glob("*.json")):
+        item = json.loads(f.read_text(encoding="utf-8"))
+        if not item.get("edit"):
+            continue
+        fid = item["hasil"]["facebook"]["id"]
+        try:
+            call(fid, {"message": item["caption"], "access_token": ptok})
+            isi = call(fid, fields="message", access_token=ptok).get("message", "")
+            if isi.strip() != item["caption"].strip():
+                raise RuntimeError("caption di Facebook belum sama")
+            item.pop("edit"); f.write_text(json.dumps(item, ensure_ascii=False, indent=1), encoding="utf-8")
+            print("facebook EDIT OK", f.name)
+        except Exception as e:
+            kode = 1; print("facebook EDIT GAGAL", f.name, e)
+    return kode
+
+
 def pilih(q, now):
     for f in sorted(q.glob("*.json")):
         item = json.loads(f.read_text(encoding="utf-8"))
@@ -96,11 +116,13 @@ def main():
     if not tok:
         print("META_PAGE_TOKEN kosong"); return 1
     page, ptok, ig = akses(brand, tok)
-    if mode != "post":
+    if mode not in ("post", "edit"):
         return 0
     if not ptok:
         print("Tidak ada akses posting ke Halaman ini"); return 1
     dasar = ROOT / "brand-feed" / brand
+    if mode == "edit":
+        return edit_fb(dasar / "posted", ptok)
     now = datetime.datetime.now(datetime.timezone.utc)
     f, item = pilih(dasar / "queue", now)
     if not f:
