@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "cek = hanya cek akses; post = posting item jatuh tempo"
+        description: "cek = hanya cek akses; post = posting item jatuh tempo; edit = perbarui caption FB"
         default: "cek"
       brand:
         description: "3dpotret / markbro / semua"
