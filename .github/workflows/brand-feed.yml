@@ -1,0 +1,42 @@
+name: brand feed autopost
+# Feed/carousel 3DPotret dan MARKBro, 2x sehari. Antrean: brand-feed/<brand>/queue/
+on:
+  schedule:
+    - cron: "23 4 * * *"    # 11:23 WIB
+    - cron: "23 11 * * *"   # 18:23 WIB
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "cek = hanya cek akses; post = posting item jatuh tempo"
+        default: "cek"
+      brand:
+        description: "3dpotret / markbro / semua"
+        default: "semua"
+concurrency:
+  group: brand-feed
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        brand: ["3dpotret", "markbro"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Posting
+        if: github.event_name == 'schedule' || github.event.inputs.brand == 'semua' || github.event.inputs.brand == matrix.brand
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          MODE: ${{ github.event_name == 'schedule' && 'post' || github.event.inputs.mode }}
+        run: python3 scripts/brand_feed.py "${{ matrix.brand }}" "$MODE"
+      - name: Simpan status
+        if: always()
+        run: |
+          git config user.name "markbro-bot"
+          git config user.email "bot@markbro.com"
+          git add -A brand-feed/${{ matrix.brand }}/queue brand-feed/${{ matrix.brand }}/posted
+          git diff --cached --quiet || (git commit -m "brand feed ${{ matrix.brand }}: $(date -u +%FT%TZ)" && git pull --rebase -q && git push)
