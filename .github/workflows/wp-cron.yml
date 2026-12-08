@@ -39,7 +39,7 @@ jobs:
           ping() {
             code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 120 \
               -A "siapnikah-cron-bot" \
-              "https://siapnikah.id/wp-cron.php?doing_wp_cron=$(date +%s)")
+              "https://siapnikah.id/wp-cron.php?doing_wp_cron=$(date +%s)") || true  # situs lambat jangan mematikan penjaga posting
             echo "$(date -u +%FT%TZ) wp-cron HTTP $code"
           }
           autopost_if_due() {
