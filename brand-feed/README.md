@@ -11,7 +11,7 @@ Workflow `brand-feed.yml` jalan 11:23 dan 18:23 WIB. Satu item per brand per run
 Tahan satu konten: ubah `acc` jadi `false`. Hentikan semua: nonaktifkan workflow "brand feed autopost" di tab Actions.
 
 ## Aturan isi
-- 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo.
+- 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Home service: Surabaya dan Malang. Di luar itu: kit DIY di Tokopedia "3dpotret".
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
 - Caption: kalimat pembuka yang dekat dengan pembaca, isi singkat yang berguna, satu ajakan, maksimal 5 tagar. Jangan mengulang caption lama.
 - IG MARKBro otomatis dilewati selama Halaman FB hai.markbro masih tertaut ke @chondik. Jangan ubah pengaman ini.
