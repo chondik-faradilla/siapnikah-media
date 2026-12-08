@@ -24,6 +24,11 @@ Ditetapkan pemilik (Chondik), 24 Nov 2026. WAJIB dibaca dan dipatuhi setiap run 
 - Item queue punya `video_url` + `cover_url`; cek URL jsDelivr membalas 200.
 - B-roll ditolak: minuman keras/gelas mirip alkohol, pakaian terbuka, kemesraan berlebihan, simbol/kitab agama lain, uang dolar, layar hijau/kartun murahan, binatang/benda tak nyambung. Catat di `broll/ditolak.json`.
 
+## Rotasi tema (wajib, 9 Des 2026)
+Sebelum memilih topik, jalankan:
+`python scripts/tema.py siapnikah-reels <YYYY-MM-DD>`
+Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Pilar "Benefit Menikah" dan promo fitur tetap jalan, dibawakan dengan tema slot itu.
+
 ## Konten
 - Tone hangat, bijak, islami-friendly; dilarang kata "AI", "robot", "coach" di konten publik.
 - Pilar "Benefit Menikah" di slot -b tiap Selasa, Kamis, Sabtu, Minggu (bank ide di instruksi tugas). Dalil/riset diverifikasi, tanpa hadits dhaif, tanpa klaim berlebihan, tanpa konten seksual eksplisit.

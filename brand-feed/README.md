@@ -10,6 +10,12 @@ Workflow `brand-feed.yml` jalan 11:23 dan 18:23 WIB. Satu item per brand per run
 
 Tahan satu konten: ubah `acc` jadi `false`. Hentikan semua: nonaktifkan workflow "brand feed autopost" di tab Actions.
 
+## Rotasi tema (wajib, 9 Des 2026)
+Sebelum memilih topik, jalankan:
+`python scripts/tema.py 3dpotret <YYYY-MM-DD>`
+`python scripts/tema.py markbro <YYYY-MM-DD>`
+Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Konten yang sudah di antrean tidak perlu diubah.
+
 ## Aturan isi
 - 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Home service: Surabaya dan Malang. Di luar itu: kit DIY di Tokopedia "3dpotret".
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
