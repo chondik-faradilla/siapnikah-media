@@ -1,0 +1,125 @@
+{
+ "a": {
+  "judul": "Canggung soal belanja rumah tangga di awal menikah",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Pernah membayangkan canggungnya berdiri di kasir saat belanja kebutuhan rumah tangga di awal pernikahan?",
+    "label": "AWAL MENIKAH",
+    "lc": "o",
+    "head": "Canggung *di depan kasir?*",
+    "sub": "Saat belanja kebutuhan rumah tangga pertama kali.",
+    "pose": "hijab-02",
+    "dur": 5.5
+   },
+   {
+    "t": "b",
+    "vo": "Sebelum menikah, urusan makan atau belanja masih terasa ringan karena masih ditanggung masing-masing.",
+    "id": 175152,
+    "txt": "Sebelum menikah,\nurusan belanja masih\nditanggung masing-masing",
+    "dur": 6.2,
+    "x": 0.6
+   },
+   {
+    "t": "s",
+    "vo": "Begitu tinggal serumah, pengeluaran kecil dari sabun hingga bahan dapur bisa memicu rasa sungkan.",
+    "label": "SETELAH SERUMAH",
+    "lc": "g",
+    "head": "Dari sabun *sampai bahan dapur.*",
+    "sub": "Pengeluaran kecil bisa memicu rasa sungkan.",
+    "pose": "kacamata-02",
+    "dur": 6.1
+   },
+   {
+    "t": "b",
+    "vo": "Masalahnya sering bukan kurang uang, melainkan belum ada kesepakatan siapa menanggung pos yang mana.",
+    "id": 363828,
+    "txt": "Bukan kurang uang,\ntapi belum ada kesepakatan\nsiapa menanggung apa",
+    "dur": 6.4,
+    "x": 0.5
+   },
+   {
+    "t": "s",
+    "vo": "Obrolan jujur soal kebiasaan belanja jauh lebih menenangkan daripada menebak isi hati pasangan.",
+    "label": "KUNCINYA",
+    "lc": "g",
+    "head": "Obrolan jujur, *bukan menebak.*",
+    "sub": "Bicarakan kebiasaan belanja kalian berdua.",
+    "pose": "wanita-02",
+    "dur": 5.9
+   },
+   {
+    "t": "c",
+    "vo": "Cek kesiapan menikahmu dengan jujur di siapnikah titik id.",
+    "label": "CEK GRATIS",
+    "lc": "o",
+    "head": "Cek kesiapan *menikahmu dengan jujur.*",
+    "sub": "Gratis di siapnikah.id.",
+    "pose": "hijab-05",
+    "dur": 4.5
+   }
+  ]
+ },
+ "b": {
+  "judul": "Menerima tamu keluarga tanpa kabar",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Suatu pagi rumah masih berantakan, tiba-tiba keluarga besar sudah mengetuk pintu tanpa memberi kabar.",
+    "label": "TIBA-TIBA",
+    "lc": "o",
+    "head": "Tamu datang *tanpa kabar.*",
+    "sub": "Rumah masih berantakan, keluarga besar sudah di depan pintu.",
+    "pose": "kacamata-05",
+    "dur": 5.5
+   },
+   {
+    "t": "b",
+    "vo": "Di sisi lain, ada pasangan yang tumbuh dalam keluarga terbiasa saling mampir kapan saja sebagai tanda akrab.",
+    "id": 237643,
+    "txt": "Ada keluarga yang\nterbiasa saling mampir\nsebagai tanda akrab",
+    "dur": 6.0,
+    "x": 0.5
+   },
+   {
+    "t": "s",
+    "vo": "Sementara pihak lainnya butuh waktu bersiap dan menjaga ruang tenang di dalam rumah.",
+    "label": "DI SISI LAIN",
+    "lc": "g",
+    "head": "Butuh waktu *untuk bersiap.*",
+    "sub": "Dan menjaga ruang tenang di dalam rumah.",
+    "pose": "pria-04",
+    "dur": 5.0
+   },
+   {
+    "t": "s",
+    "vo": "Tanpa obrolan terbuka, niat baik berkunjung bisa terasa menekan dan memicu salah paham di belakang.",
+    "label": "TANPA OBROLAN",
+    "lc": "o",
+    "head": "Niat baik *bisa terasa menekan.*",
+    "sub": "Lalu memicu salah paham di belakang.",
+    "pose": "pria-02",
+    "dur": 6.0
+   },
+   {
+    "t": "b",
+    "vo": "Sepakati sejak awal bagaimana cara menerima tamu agar silaturahmi tetap hangat dan rumah tetap nyaman.",
+    "id": 154140,
+    "txt": "Sepakati sejak awal\ncara menerima tamu,\nagar rumah tetap nyaman",
+    "dur": 6.0,
+    "x": 0.5
+   },
+   {
+    "t": "c",
+    "vo": "Mulai perjalananmu mengenal diri di siapnikah titik id.",
+    "label": "MULAI DI SINI",
+    "lc": "o",
+    "head": "Mulai perjalanan *mengenal dirimu.*",
+    "sub": "Gratis di siapnikah.id.",
+    "pose": "pria-05",
+    "dur": 4.5,
+    "btn": "Mulai gratis"
+   }
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "id": "biaya",
+  "style": "A",
+  "pose": "hijab-05",
+  "hook": "Pernikahan indah terasa berat kalau biayanya belum dihitung?",
+  "tag": "Kalkulator Biaya Nikah di siapnikah.id",
+  "lines": [
+   "Merencanakan pernikahan yang indah sering terasa berat kalau biayanya belum diperhitungkan sejak awal.",
+   "Banyak calon pengantin baru sadar pengeluarannya membengkak ketika hari bahagia sudah semakin dekat.",
+   "Di siapnikah titik id tersedia kalkulator biaya nikah untuk membantumu menyusun perkiraan anggaran dengan lebih rapi.",
+   "Kamu bisa mulai menakar kebutuhan dari jauh hari agar persiapan terasa lebih tenang.",
+   "Niat baik menikah akan lebih ringan dijalani saat kesiapan finansial ikut direncanakan.",
+   "Hitung perkiraan biaya nikahmu gratis di siapnikah titik id."
+  ],
+  "caps": [
+   null,
+   "Pengeluaran sering membengkak di akhir",
+   "Kalkulator Biaya Nikah",
+   "Takar kebutuhan dari jauh hari",
+   "Kesiapan finansial ikut direncanakan",
+   null
+  ],
+  "clips": [
+   null,
+   null,
+   [
+    "panduan-2-alat-gratis.mp4",
+    50
+   ],
+   [
+    "panduan-2-alat-gratis.mp4",
+    64
+   ],
+   null,
+   null
+  ],
+  "cta_btn": "Hitung gratis di siapnikah.id",
+  "cards": {
+   "1": {
+    "buttons": [
+     "Biaya membengkak"
+    ],
+    "note": "Banyak calon pengantin baru sadar saat hari bahagia sudah semakin dekat."
+   },
+   "4": {
+    "buttons": [
+     "Rencana finansial"
+    ],
+    "note": "Niat baik menikah lebih ringan dijalani saat keuangannya ikut direncanakan."
+   }
+  }
+ }
+]
