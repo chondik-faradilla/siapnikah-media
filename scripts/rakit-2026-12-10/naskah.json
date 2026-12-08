@@ -1,0 +1,15 @@
+{
+ "a": {
+  "judul": "Sebelum kamu pindah rumah",
+  "blocks": [
+   {"t": "s", "vo": "Suatu hari nanti, kamarmu di rumah orang tua akan sepi.", "label": "SEBELUM PINDAH", "lc": "o", "head": "Kamarmu di rumah *akan sepi.*", "sub": "Suatu hari nanti, di rumah orang tua.", "pose": "hijab-02", "dur": 5.0},
+   {"t": "s", "vo": "Waktu menyiapkan pernikahan, kita sibuk memikirkan gedung, baju, dan undangan.", "label": "SIBUK MENYIAPKAN", "lc": "g", "head": "Gedung, baju, *dan undangan.*", "sub": "Kita sibuk menyiapkan pernikahan.", "pose": "kacamata-02", "dur": 6.0},
+   {"t": "s", "vo": "Kadang kita lupa, ada ayah dan ibu yang juga sedang bersiap.", "label": "YANG SERING LUPA", "lc": "o", "head": "Ayah dan ibu juga *sedang bersiap.*", "sub": "Kadang kita lupa.", "pose": "pria-02", "dur": 5.0},
+   {"t": "b", "vo": "Bersiap melihat kursi makan berkurang satu.", "id": 377024, "txt": "Bersiap melihat\nkursi makan\nberkurang satu", "dur": 4.0, "x": 0.5},
+   {"t": "b", "vo": "Mereka mungkin tidak mengatakannya, karena tidak ingin membebanimu.", "id": 341297, "txt": "Mereka mungkin tidak\nmengatakannya, karena\ntidak ingin membebanimu", "dur": 5.5, "x": 0.5},
+   {"t": "s", "vo": "Jadi sebelum hari itu tiba, duduklah sebentar dan tanyakan kabar mereka.", "label": "SEBELUM HARI ITU", "lc": "g", "head": "Duduklah sebentar, *tanyakan kabar mereka.*", "sub": "Sebelum hari itu tiba.", "pose": "wanita-02", "dur": 6.0},
+   {"t": "s", "vo": "Menikah memang memulai rumah baru, tapi bukan meninggalkan rumah yang lama.", "label": "RUMAH BARU", "lc": "o", "head": "Rumah baru, *bukan meninggalkan* rumah lama.", "sub": "Menikah memulai rumah baru.", "pose": "hijab-05", "dur": 6.0},
+   {"t": "c", "vo": "Bagikan ini ke saudaramu, dan siapkan langkahmu di siapnikah titik id.", "label": "SIAPKAN LANGKAHMU", "lc": "o", "head": "Bagikan ke saudaramu, *siapkan langkahmu.*", "sub": "Di siapnikah.id", "pose": "hijab-06", "dur": 5.0}
+  ]
+ }
+}
