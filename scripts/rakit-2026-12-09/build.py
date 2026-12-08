@@ -12,7 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.dirname(os.path.dirname(H)); J = "C:/Users/MSI/Projects/otomasi-kerja/siapnikah-kerja/2026-12-09"
 FONT = "C:/Users/MSI/Projects/otomasi-kerja/siapnikah-kerja/fx/pkg-expo-google-fonts-plus-jakarta-sans-0.4.2/800ExtraBold/PlusJakartaSans_800ExtraBold.ttf"
 FONT2 = "C:/Users/MSI/Projects/otomasi-kerja/siapnikah-kerja/fx/pkg-expo-google-fonts-plus-jakarta-sans-0.4.2/700Bold/PlusJakartaSans_700Bold.ttf"
-LIB = "C:/Users/MSI/OneDrive/Documents/MARKBro-Studio/_pustaka"
+LIB = next(p for p in ("C:/Users/MSI/MARKBro-Studio/_pustaka", "C:/Users/MSI/OneDrive/Documents/MARKBro-Studio/_pustaka") if os.path.isdir(p))
 MUS = f"{LIB}/musik/calm-reassuring.mp3"; WH = f"{LIB}/sfx/halus/transition_whoosh.wav"; DING = f"{LIB}/sfx/halus/proper_ding.wav"
 def run(c): subprocess.run(c, check=True)
 

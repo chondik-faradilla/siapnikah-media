@@ -77,7 +77,7 @@
     "t": "b",
     "vo": "Di sisi lain, ada pasangan yang tumbuh dalam keluarga terbiasa saling mampir kapan saja sebagai tanda akrab.",
     "id": 237643,
-    "txt": "Ada keluarga yang\nterbiasa saling mampir\nsebagai tanda akrab",
+    "txt": "Ada pasangan yang tumbuh\ndalam keluarga terbiasa\nsaling mampir kapan saja",
     "dur": 6.0,
     "x": 0.5
    },
@@ -114,7 +114,7 @@
     "vo": "Mulai perjalananmu mengenal diri di siapnikah titik id.",
     "label": "MULAI DI SINI",
     "lc": "o",
-    "head": "Mulai perjalanan *mengenal dirimu.*",
+    "head": "Mulai *perjalananmu* mengenal diri.",
     "sub": "Gratis di siapnikah.id.",
     "pose": "pria-05",
     "dur": 4.5,
