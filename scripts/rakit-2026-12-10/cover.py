@@ -5,6 +5,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mg import CSS, LOGO, b64, J
 from playwright.sync_api import sync_playwright
 COV = {
+ "b": {"kicker": "DILEMA", "title": "Sendiri atau *berbagi dapur?*", "sub": "Tulis timmu di komentar.", "pose": "wanita-01"},
  "a": {"kicker": "SEBELUM PINDAH RUMAH", "title": "Kamarmu akan *sepi.*", "sub": "Ayah dan ibu juga sedang bersiap.", "pose": "hijab-02"},
 }
 def t(s):
