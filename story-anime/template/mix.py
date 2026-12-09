@@ -155,7 +155,22 @@ IRn = int(1.6 * SR); IR = rng.standard_normal((IRn, 2)) * np.exp(-np.arange(IRn)
 def rev(x, w): return x + w * np.stack([fftconvolve(x[:, c], IR[:, c])[:len(x)] for c in range(2)], 1) / np.sqrt(IRn) * .5
 mus = rev(mus, .35); drums = rev(drums, .2); fx = rev(fx, .15)
 # the user's own background music replaces the synthesized score when music/bg.wav exists
-if os.path.exists('music/bg.wav'):
+MUSIC = os.environ.get('MUSIC_DIR', os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'music'))
+def _load(f):
+    x, r = sf.read(f, always_2d=True); x = x[:, :2] if x.shape[1] >= 2 else np.repeat(x, 2, 1)
+    if r != SR:
+        from scipy.signal import resample_poly; x = resample_poly(x, SR, r, axis=0)
+    return x[:N] if len(x) >= N else np.pad(x, ((0, N - len(x)), (0, 0)))
+_teg = next((f for f in ['music/tegang.wav', 'music/music_tegang.mp3', os.path.join(MUSIC, 'music_tegang.mp3')] if os.path.exists(f)), None)
+_cer = next((f for f in ['music/ceria.wav', 'music/music_ceria.mp3', os.path.join(MUSIC, 'music_ceria.mp3')] if os.path.exists(f)), None)
+if _teg and _cer and not os.path.exists('music/bg.wav'):
+    # problem half on the tense track, turn (after the one-beat silence) onward on the cheerful track
+    tt1 = np.arange(N) / SR; turn = SIL['t'] + SIL['d']
+    A, Bm = _load(_teg), _load(_cer); Bm = np.roll(Bm, int(turn * SR), 0); Bm[:int(turn * SR)] = 0
+    wa = np.clip((turn - tt1) / .15, 0, 1) * np.clip(tt1 / .6, 0, 1); wb = np.clip((tt1 - turn) / 1.2, 0, 1) * np.clip((DUR - tt1) / 3.0, 0, 1)
+    dip = 1 - .9 * np.clip(np.minimum((tt1 - SIL['t']) / .05, (turn - tt1) / .05), 0, 1)
+    mus = A * (wa * dip)[:, None] + Bm * wb[:, None] * 1.0; drums = np.zeros_like(mus)
+elif os.path.exists('music/bg.wav'):
     bgm, bsr = sf.read('music/bg.wav', always_2d=True)
     bgm = bgm[:N] if len(bgm) >= N else np.pad(bgm, ((0, N - len(bgm)), (0, 0)))
     tt1 = np.arange(N) / SR; env = np.clip(tt1 / .6, 0, 1) * np.clip((DUR - tt1) / 3.0, 0, 1)
@@ -180,7 +195,7 @@ mus *= duck[:, None]; drums *= (10 ** (-4 / 20 * np.clip(act * 1.5, 0, 1)))[:, N
 def rms(x): return np.sqrt(np.mean(x[np.abs(x).mean(1) > 1e-4] ** 2)) + 1e-9
 if vo.any(): g = rms(vo) / rms(mus + drums) / 10 ** (10 / 20); mus *= g; drums *= g; fx *= g   # voice ~10 dB over the band
 out = mus * 1.0 + drums * .8 + fx * .9
-tt0 = np.arange(N) / SR; gain0 = np.ones(N) if os.path.exists('music/bg.wav') else np.interp(tt0, [0, 18, 30, 55, 70, 84, DUR], [.7, .75, .85, .8, 1.0, 1.05, 1.0]); out *= gain0[:, None]
+tt0 = np.arange(N) / SR; gain0 = np.ones(N) if (os.path.exists('music/bg.wav') or (_teg and _cer)) else np.interp(tt0, [0, 18, 30, 55, 70, 84, DUR], [.7, .75, .85, .8, 1.0, 1.05, 1.0]); out *= gain0[:, None]
 out = out + vo
 out =out / (np.percentile(np.abs(out), 99.99) + 1e-9) * .85; out = np.clip(out, -.98, .98)
 os.makedirs('out', exist_ok=True); sf.write('out/mix.wav', out.astype(np.float32), SR, subtype='FLOAT'); print('mix', round(DUR, 2), 's')

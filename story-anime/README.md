@@ -17,7 +17,7 @@ Gaya, mesin dasar dan alat render berasal dari Lemo-Opuscar "80s Cel Anime" (git
 5. Tulis `narr.json` (narasi + dialog), jalankan `python3 tts_edge.py`, perbaiki baris yang `!! OVERLAP` atau melewati batas shot, lalu salin waktu dan durasi ke `LINES` di `story.js`.
 6. Cek gambar: `node $LIB/core/render/still.mjs <folder> <detik...> --size 1080x1920` lalu `sheet.py`. Lihat dengan mata: wajah, teks, subtitle tidak bertabrakan.
 7. `readcheck.mjs <folder> --size 1080x1920 --step 0.25`: tidak boleh ada BAD.
-8. Musik latar: taruh `music/bg.wav` (48 kHz stereo) kalau ada lagu dari Chondik; kalau tidak ada, `mix.py` membuat skor city-pop sendiri.
+8. Musik latar WAJIB dari `story-anime/music/`: salin `music_tegang.mp3` dan `music_ceria.mp3` ke `<folder film>/music/`. Lagu tegang untuk paruh masalah, lagu ceria mulai titik balik (setelah event `silence`). Jangan memakai skor sintetis lain kecuali Chondik meminta. Lihat `music/README.md`.
 9. `sh build.sh` (render ±15 menit + mastering ±8 menit di 2 CPU). Jalankan dengan batas waktu panjang (≥ 45 menit), jangan 10 menit.
 10. Cover: render still bersih `still.mjs <folder> <detik> --q nosub=1`, lalu `python cover.py <still.jpg> 0 "BARIS 1|BARIS 2" cover.jpg`.
 11. Cek akhir: tidak ada frame hitam selain 0,25 detik pertama (CRT menyala), loudness ±-14 LUFS, transkrip faster-whisper (language='id') cocok dengan naskah.
