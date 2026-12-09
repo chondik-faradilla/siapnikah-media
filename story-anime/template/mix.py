@@ -161,10 +161,10 @@ def _load(f):
     if r != SR:
         from scipy.signal import resample_poly; x = resample_poly(x, SR, r, axis=0)
     return x[:N] if len(x) >= N else np.pad(x, ((0, N - len(x)), (0, 0)))
-_teg = next((f for f in ['music/tegang.wav', 'music/music_tegang.mp3', os.path.join(MUSIC, 'music_tegang.mp3')] if os.path.exists(f)), None)
-_cer = next((f for f in ['music/ceria.wav', 'music/music_ceria.mp3', os.path.join(MUSIC, 'music_ceria.mp3')] if os.path.exists(f)), None)
+_teg = next((f for f in ['music/a.mp3', 'music/a.wav', 'music/tegang.wav'] if os.path.exists(f)), None)
+_cer = next((f for f in ['music/b.mp3', 'music/b.wav', 'music/ceria.wav'] if os.path.exists(f)), None)
 if _teg and _cer and not os.path.exists('music/bg.wav'):
-    # problem half on the tense track, turn (after the one-beat silence) onward on the cheerful track
+    # music/a = problem half, music/b = from the turn (after the one-beat silence) to the end; one track only → music/bg.wav
     tt1 = np.arange(N) / SR; turn = SIL['t'] + SIL['d']
     A, Bm = _load(_teg), _load(_cer); Bm = np.roll(Bm, int(turn * SR), 0); Bm[:int(turn * SR)] = 0
     wa = np.clip((turn - tt1) / .15, 0, 1) * np.clip(tt1 / .6, 0, 1); wb = np.clip((tt1 - turn) / 1.2, 0, 1) * np.clip((DUR - tt1) / 3.0, 0, 1)
