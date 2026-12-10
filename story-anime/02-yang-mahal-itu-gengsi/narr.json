@@ -1,0 +1,151 @@
+[
+ {
+  "t": 0.4,
+  "who": "V",
+  "text": "Fajri dan Salma. Ingin menikah, tapi takut biayanya.",
+  "dur": 4.414
+ },
+ {
+  "t": 5.56,
+  "who": "V",
+  "text": "Fajri datang ke resepsi sepupunya. Megah sekali.",
+  "dur": 3.687
+ },
+ {
+  "t": 10.0,
+  "who": "V",
+  "text": "Katanya, habis seratus lima puluh juta.",
+  "dur": 2.852
+ },
+ {
+  "t": 13.1,
+  "who": "R",
+  "text": "Seratus lima puluh juta?",
+  "dur": 1.909
+ },
+ {
+  "t": 15.76,
+  "who": "V",
+  "text": "Tabungannya baru sembilan juta.",
+  "dur": 1.929
+ },
+ {
+  "t": 20.16,
+  "who": "V",
+  "text": "Salma juga gelisah. Keluarga ingin resepsi di gedung.",
+  "dur": 3.955
+ },
+ {
+  "t": 24.87,
+  "who": "V",
+  "text": "Padahal, dia ingin yang sederhana.",
+  "dur": 2.523
+ },
+ {
+  "t": 27.64,
+  "who": "N",
+  "text": "Kalau sederhana, apa kata orang?",
+  "dur": 2.684
+ },
+ {
+  "t": 31.07,
+  "who": "V",
+  "text": "Malam itu, Fajri hampir menyerah.",
+  "dur": 2.591
+ },
+ {
+  "t": 33.92,
+  "who": "R",
+  "text": "Nikahnya nanti saja, deh.",
+  "dur": 2.302
+ },
+ {
+  "t": 36.97,
+  "who": "V",
+  "text": "Lalu keduanya membuka Kalkulator Biaya Nikah di siapnikah.id.",
+  "say": "Lalu keduanya membuka Kalkulator Biaya Nikah, di siap nikah dot i d.",
+  "dur": 4.854
+ },
+ {
+  "t": 42.57,
+  "who": "V",
+  "text": "Akad di KUA, jam kerja: nol rupiah.",
+  "say": "Akad di K U A, jam kerja: nol rupiah.",
+  "dur": 3.475
+ },
+ {
+  "t": 46.3,
+  "who": "V",
+  "text": "Seratus tamu, mahar, seserahan, semua dihitung.",
+  "dur": 4.468
+ },
+ {
+  "t": 51.51,
+  "who": "V",
+  "text": "Totalnya, dua puluh delapan setengah juta.",
+  "dur": 2.972
+ },
+ {
+  "t": 54.74,
+  "who": "V",
+  "text": "Yang mahal ternyata gengsinya.",
+  "dur": 1.747
+ },
+ {
+  "t": 57.23,
+  "who": "V",
+  "text": "Fajri mulai menabung. Satu koma enam juta, tiap bulan.",
+  "dur": 4.46
+ },
+ {
+  "t": 62.44,
+  "who": "V",
+  "text": "Salma bicara jujur pada orang tuanya.",
+  "dur": 2.37
+ },
+ {
+  "t": 65.06,
+  "who": "N",
+  "text": "Walimah sederhana saja ya, Yah.",
+  "dur": 2.68
+ },
+ {
+  "t": 68.49,
+  "who": "V",
+  "text": "Ayahnya setuju. Keduanya lalu membuat CV taaruf.",
+  "say": "Ayahnya setuju. Keduanya lalu membuat C V taaruf.",
+  "dur": 3.926
+ },
+ {
+  "t": 73.17,
+  "who": "V",
+  "text": "Sampai notifikasi itu datang. Saling tertarik.",
+  "dur": 3.533
+ },
+ {
+  "t": 77.9,
+  "who": "V",
+  "text": "Taaruf pertama, ditemani ayah Salma.",
+  "dur": 2.899
+ },
+ {
+  "t": 81.05,
+  "who": "R",
+  "text": "Assalamualaikum.",
+  "dur": 0.99
+ },
+ {
+  "t": 82.29,
+  "who": "N",
+  "text": "Waalaikumsalam.",
+  "dur": 1.292
+ },
+ {
+  "t": 84.33,
+  "who": "V",
+  "text": "siapnikah.id. Bukan cari jodoh. Tapi siap untuk yang tepat.",
+  "say": "siap nikah dot i d. Bukan cari jodoh. Tapi siap, untuk yang tepat.",
+  "nosub": true,
+  "dur": 5.821
+ }
+]
