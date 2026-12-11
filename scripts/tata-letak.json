@@ -1,0 +1,16 @@
+{
+ "disetujui": [
+  "A"
+ ],
+ "riwayat": [
+  {
+   "video": "2026-12-12-a",
+   "layout": "A"
+  },
+  {
+   "video": "2026-12-12-b",
+   "layout": "A",
+   "terpaksa": true
+  }
+ ]
+}

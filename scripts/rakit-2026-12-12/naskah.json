@@ -1,0 +1,244 @@
+{
+ "contoh": {
+  "judul": "Hidup sendiri atau berbagi satu dapur?",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Pilih mana, bebas mengatur uang sendiri, atau berbagi satu dapur berdua?",
+    "label": "DILEMA",
+    "lc": "o",
+    "head": "Bebas atur uang sendiri, *atau berbagi dapur?*",
+    "sub": "Pilih mana?",
+    "pose": "wanita-01",
+    "dur": 5.0
+   },
+   {
+    "t": "s",
+    "vo": "Hidup sendiri, semua keputusan ada di tanganmu.",
+    "label": "HIDUP SENDIRI",
+    "lc": "g",
+    "head": "Semua keputusan *ada di tanganmu.*",
+    "sub": "Hidup sendiri.",
+    "pose": "pria-01",
+    "dur": 3.5
+   },
+   {
+    "t": "s",
+    "vo": "Hidup berdua, setiap belanja perlu dibicarakan.",
+    "label": "HIDUP BERDUA",
+    "lc": "o",
+    "head": "Setiap belanja *perlu dibicarakan.*",
+    "sub": "Hidup berdua.",
+    "pose": "hijab-03",
+    "dur": 3.5
+   },
+   {
+    "t": "b",
+    "vo": "Tapi ada sisi lain yang jarang dihitung.",
+    "id": 5441,
+    "txt": "Tapi ada sisi lain\nyang jarang dihitung",
+    "dur": 3.0,
+    "x": 0.5
+   },
+   {
+    "t": "b",
+    "vo": "Satu rumah, satu dapur, dan banyak kebutuhan bisa ditanggung bersama.",
+    "id": 2301,
+    "txt": "Satu rumah, satu dapur,\ndan banyak kebutuhan bisa\nditanggung bersama",
+    "dur": 5.0,
+    "x": 0.5
+   },
+   {
+    "t": "s",
+    "vo": "Bayangkan berbagi dapur berdua: apa saja yang perlu kalian bicarakan sejak awal?",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Berbagi dapur berdua, *apa yang perlu dibicarakan?*",
+    "sub": "Sejak awal.",
+    "pose": "wanita-03",
+    "dur": 5.5
+   },
+   {
+    "t": "c",
+    "vo": "Kamu tim yang mana? Tulis di komentar, lalu cek kesiapanmu di siapnikah titik id.",
+    "label": "KAMU TIM YANG MANA?",
+    "lc": "o",
+    "head": "Kamu tim *yang mana?*",
+    "sub": "Tulis di komentar.",
+    "pose": "hijab-06",
+    "dur": 6.0
+   }
+  ],
+  "pool": [
+   2301,
+   5441,
+   175152
+  ]
+ },
+ "a": {
+  "judul": "Pertanyaan yang jarang diajukan sebelum menikah",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Ada satu pertanyaan penting yang sering terlewat sebelum menikah.",
+    "label": "SEBELUM MENIKAH",
+    "lc": "o",
+    "head": "Satu pertanyaan *yang sering terlewat.*",
+    "sub": "Apa itu?",
+    "pose": "kacamata-02",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "vo": "Bukan soal pekerjaan, dan bukan soal tabungan.",
+    "label": "BUKAN INI",
+    "lc": "g",
+    "head": "Bukan soal pekerjaan, *bukan soal tabungan.*",
+    "sub": "Lalu apa?",
+    "pose": "pria-02",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "vo": "Bukan juga soal mau punya anak berapa.",
+    "label": "BUKAN JUGA",
+    "lc": "g",
+    "head": "Bukan soal *mau punya anak berapa.*",
+    "sub": "Masih ada yang lebih dalam.",
+    "pose": "hijab-03",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "vo": "Pertanyaannya, apa yang kamu lakukan saat sedang sangat kecewa?",
+    "label": "PERTANYAANNYA",
+    "lc": "o",
+    "head": "Apa yang kamu lakukan *saat sangat kecewa?*",
+    "sub": "Tanyakan dengan tenang.",
+    "pose": "wanita-02",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "vo": "Jawabannya membantumu mengenal cara dia melewati masa sulit.",
+    "id": 326081,
+    "txt": "Mengenal cara dia\nmelewati masa sulit",
+    "dur": 4.0,
+    "x": 0.5
+   },
+   {
+    "t": "s",
+    "vo": "Apakah dia bercerita, menjauh, atau meluapkan marah?",
+    "label": "CARA DIA BERTAHAN",
+    "lc": "m",
+    "head": "Bercerita, menjauh, *atau meluapkan marah?*",
+    "sub": "Jawabannya jujur, bukan benar-salah.",
+    "pose": "hijab-05",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "vo": "Dan sebelum bertanya ke calonmu, jawab dulu untuk dirimu sendiri.",
+    "id": 263961,
+    "txt": "Sebelum bertanya ke calonmu,\njawab dulu untuk dirimu sendiri",
+    "dur": 4.0,
+    "x": 0.5
+   },
+   {
+    "t": "c",
+    "vo": "Mulai dari Kenali Dirimu di siapnikah titik id.",
+    "label": "MULAI DARI DIRIMU",
+    "lc": "o",
+    "head": "Kenali dirimu *lebih dulu.*",
+    "sub": "Gratis di siapnikah.id",
+    "pose": "hijab-06",
+    "dur": 4.0,
+    "btn": "Kenali Dirimu"
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Rumah untuk pulang",
+  "blocks": [
+   {
+    "t": "s",
+    "vo": "Kalau hari ini terasa berat, ke mana kamu ingin pulang?",
+    "label": "RENUNGAN",
+    "lc": "o",
+    "head": "Kalau hari ini terasa berat, *ke mana kamu ingin pulang?*",
+    "sub": "",
+    "pose": "wanita-03",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "vo": "Rumah bukan hanya dinding, atap, dan alamat.",
+    "id": 1027,
+    "txt": "Rumah bukan hanya\ndinding, atap, dan alamat",
+    "dur": 4.0,
+    "x": 0.45
+   },
+   {
+    "t": "s",
+    "vo": "Rumah adalah tempat kamu tidak perlu berpura-pura kuat.",
+    "label": "RUMAH ADALAH",
+    "lc": "g",
+    "head": "Rumah adalah tempat kamu *tidak perlu berpura-pura kuat.*",
+    "sub": "",
+    "pose": "hijab-02",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "vo": "Dalam pernikahan yang dirawat, seseorang bisa menjadi rumah itu untukmu.",
+    "label": "PERNIKAHAN YANG DIRAWAT",
+    "lc": "m",
+    "head": "Seseorang bisa menjadi *rumah itu untukmu.*",
+    "sub": "Dalam pernikahan yang dirawat.",
+    "pose": "pria-01",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "vo": "Tapi coba tanyakan juga sebaliknya.",
+    "label": "SEBALIKNYA",
+    "lc": "o",
+    "head": "Tapi coba tanyakan *juga sebaliknya.*",
+    "sub": "",
+    "pose": "kacamata-02",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "vo": "Sudahkah kamu menjadi tempat pulang yang tenang untuk orang lain?",
+    "label": "TANYA DIRI",
+    "lc": "g",
+    "head": "Sudahkah kamu menjadi *tempat pulang yang tenang*",
+    "sub": "untuk orang lain?",
+    "pose": "wanita-01",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "vo": "Mungkin di situlah persiapan menikah dimulai.",
+    "id": 27197,
+    "txt": "Mungkin di situlah\npersiapan menikah dimulai",
+    "dur": 4.0,
+    "x": 0.5
+   },
+   {
+    "t": "c",
+    "vo": "Cek kesiapan menikahmu di siapnikah titik id.",
+    "label": "CEK KESIAPANMU",
+    "lc": "o",
+    "head": "Cek kesiapan *menikahmu.*",
+    "sub": "Di siapnikah.id",
+    "pose": "hijab-06",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu"
+   }
+  ],
+  "pool": []
+ }
+}
