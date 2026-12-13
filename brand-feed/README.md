@@ -16,6 +16,15 @@ Sebelum memilih topik, jalankan:
 `python scripts/tema.py markbro <YYYY-MM-DD>`
 Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Konten yang sudah di antrean tidak perlu diubah.
 
+## Gaya visual 3DPotret (13 Des 2026, permintaan Chondik)
+Gaya krem + foto realistis (8-13 Des) DIHENTIKAN karena tidak sesuai brand. Kembali ke gaya 3DPotret lama:
+- Warna pink sesuai web: latar pink pastel, judul marun, aksen pink tua. Sudah diatur di `scripts/brand_poster.py`; jangan diganti.
+- Judul: baris biasa huruf tebal (Corben), baris kunci huruf sambung dengan awalan `~` (Pacifico). Satu baris `~` per poster sudah cukup.
+- Gambar: karakter animasi 3D bergaya film keluarga (bentuk membulat, mata besar hangat), karakter orisinal, orang Indonesia, latar pink pastel polos (#FDE8EF) yang menyatu dengan poster. Bukan foto realistis. Jangan meniru karakter film yang sudah ada.
+  Pola prompt: "Stylized 3D animated family-film character illustration, original characters, soft rounded shapes, big warm expressive eyes, gentle studio lighting. Subject: [...]. Background: plain soft pastel pink (#FDE8EF), seamless. Composition: characters in the lower 50%, keep the top 48% as clean empty plain pink space for text. Absolutely NO text, NO letters, NO logos, NO watermark."
+- Tata letak mengikuti gaya Pinterest: lapang, satu pesan per slide, teks sedikit.
+- Hasil replika tetap wajib foto asli (folder `3dpotret/asli/`), tidak digambar AI.
+
 ## Strategi 3DPotret (13 Des 2026, dari audit 30 reels @3dpotret)
 Temuan: konten produk dan orang asli 3-5x median views. Ucapan hari besar dan tips parenting umum paling bawah.
 1. Tiap hari minimal 1 dari 2 slot adalah konten PRODUK: apa yang dibuat, untuk siapa (ibu hamil, kado lahiran), cara pesan, home service Surabaya dan Malang, kit DIY. Slot lain boleh cerita/renungan sesuai rotasi tema. Awali `topik` dengan `produk:` atau `cerita:` sebelum tulisan tema.

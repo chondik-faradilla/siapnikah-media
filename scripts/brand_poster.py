@@ -3,7 +3,7 @@
 Pakai: python3 scripts/brand_poster.py spec.json hasil.jpg   (butuh Pillow)
 {"brand": "3dpotret|markbro", "foto": "latar.png (opsional)",
  "geser": 80 (opsional, px foto diturunkan), "batas": 860 (opsional, px terbawah teks supaya tidak menutup objek foto),
- "judul": ["baris biasa", "*baris warna aksen"], "sub": "kalimat pendek",
+ "judul": ["baris biasa", "*baris warna aksen", "~baris huruf sambung (hanya brand yang punya font skrip)"], "sub": "kalimat pendek",
  "poin": ["...", "x:...", "..."], "chat": [["masuk","teks","19.10"], ["keluar","teks","08.45"]]}
 Awalan "x:" = tanda silang. Gagal dengan pesan bila teks tidak muat; pendekkan naskahnya, jangan kecilkan font."""
 import json, pathlib, sys
@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 F = pathlib.Path(__file__).resolve().parent.parent / "brand-feed" / "font"
 GAYA = {
-    "3dpotret": dict(judul="fraunces-600", uk=84, teks="#4A2E25", aksen="#A8492F", latar="#F1E6D8", kartu="#FFF8EF",
-                     ok="#6F7F5E", kaki="@3dpotret  |  3dpotret.com", kaki_bg="#FFF8EF", kaki_fg="#A8492F"),
+    "3dpotret": dict(judul="corben-700", uk=74, skrip="pacifico-400", teks="#8E1B4D", aksen="#E0457B", latar="#FDE8EF", kartu="#FFFFFF",
+                     ok="#E0457B", kaki="@3dpotret  |  3dpotret.com", kaki_bg="#8E1B4D", kaki_fg="#FFFFFF"),
     "markbro": dict(judul="montserrat-800", uk=76, teks="#0B2A57", aksen="#004AAD", latar="#EAF2FC", kartu="#FFFFFF",
                     ok="#00805F", kaki="MARKBro  |  markbro.com", kaki_bg="#004AAD", kaki_fg="#FFFFFF"),
 }
@@ -45,11 +45,12 @@ def susun(s, keluar, dasar="."):
     J, S, P, K = font(g["judul"], g["uk"]), font("plus-jakarta-sans-600", 37), font("plus-jakarta-sans-600", 36), font("plus-jakarta-sans-700", 31)
     y = 96
     for b in s["judul"]:
-        c = g["aksen"] if b.startswith("*") else g["teks"]
-        b = b.lstrip("*")
-        if d.textlength(b, font=J) > LEBAR:
+        c = g["aksen"] if b[:1] in "*~" else g["teks"]
+        f = font(g["skrip"], round(g["uk"] * 1.12)) if b.startswith("~") and g.get("skrip") else J
+        b = b.lstrip("*~")
+        if d.textlength(b, font=f) > LEBAR:
             sys.exit(f"Judul terlalu panjang, pecah barisnya: {b}")
-        d.text((KIRI, y), b, font=J, fill=c); y += round(g["uk"] * 1.18)
+        d.text((KIRI, y), b, font=f, fill=c); y += round(g["uk"] * (1.55 if f is not J else 1.22))
     y += 22
     for b in bungkus(d, s["sub"], S, LEBAR) if s.get("sub") else []:
         d.text((KIRI + 3, y), b, font=S, fill=g["teks"]); y += 52
