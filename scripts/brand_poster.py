@@ -3,7 +3,7 @@
 Pakai: python3 scripts/brand_poster.py spec.json hasil.jpg   (butuh Pillow)
 {"brand": "3dpotret|markbro", "foto": "latar.png (opsional)",
  "geser": 80 (opsional, px foto diturunkan), "batas": 860 (opsional, px terbawah teks supaya tidak menutup objek foto),
- "judul": ["baris biasa", "*baris warna aksen", "~baris huruf sambung (hanya brand yang punya font skrip)"], "sub": "kalimat pendek",
+ "judul": ["baris biasa", "*baris warna aksen", "~baris miring"], "sub": "kalimat pendek",
  "poin": ["...", "x:...", "..."], "chat": [["masuk","teks","19.10"], ["keluar","teks","08.45"]]}
 Awalan "x:" = tanda silang. Gagal dengan pesan bila teks tidak muat; pendekkan naskahnya, jangan kecilkan font."""
 import json, pathlib, sys
@@ -11,8 +11,8 @@ from PIL import Image, ImageDraw, ImageFont
 
 F = pathlib.Path(__file__).resolve().parent.parent / "brand-feed" / "font"
 GAYA = {
-    "3dpotret": dict(judul="corben-700", uk=74, skrip="pacifico-400", teks="#8E1B4D", aksen="#E0457B", latar="#FDE8EF", kartu="#FFFFFF",
-                     ok="#E0457B", kaki="@3dpotret  |  3dpotret.com", kaki_bg="#8E1B4D", kaki_fg="#FFFFFF"),
+    "3dpotret": dict(judul="dm-serif-400", miring="dm-serif-400i", uk=92, teks="#5A1030", aksen="#D4588C", latar="#F7EEE9",
+                     awan="#FBD3E1", kartu="#F6DDF2", ok="#D4588C", kaki_fg="#8B1A4A", wa="0812-5292-5961"),
     "markbro": dict(judul="montserrat-800", uk=76, teks="#0B2A57", aksen="#004AAD", latar="#EAF2FC", kartu="#FFFFFF",
                     ok="#00805F", kaki="MARKBro  |  markbro.com", kaki_bg="#004AAD", kaki_fg="#FFFFFF"),
 }
@@ -46,11 +46,10 @@ def susun(s, keluar, dasar="."):
     y = 96
     for b in s["judul"]:
         c = g["aksen"] if b[:1] in "*~" else g["teks"]
-        f = font(g["skrip"], round(g["uk"] * 1.12)) if b.startswith("~") and g.get("skrip") else J
         b = b.lstrip("*~")
-        if d.textlength(b, font=f) > LEBAR:
+        if d.textlength(b, font=J) > LEBAR:
             sys.exit(f"Judul terlalu panjang, pecah barisnya: {b}")
-        d.text((KIRI, y), b, font=f, fill=c); y += round(g["uk"] * (1.55 if f is not J else 1.22))
+        d.text((KIRI, y), b, font=J, fill=c); y += round(g["uk"] * 1.18)
     y += 22
     for b in bungkus(d, s["sub"], S, LEBAR) if s.get("sub") else []:
         d.text((KIRI + 3, y), b, font=S, fill=g["teks"]); y += 52
@@ -86,6 +85,80 @@ def susun(s, keluar, dasar="."):
     im.save(keluar, quality=93)
 
 
+def _ikon(d, x, y, jenis, c):
+    """Ikon footer sederhana 34px, digambar sendiri supaya tajam."""
+    if jenis == "yt":
+        d.rounded_rectangle((x, y + 4, x + 38, y + 30), 8, outline=c, width=3); d.polygon([(x + 15, y + 10), (x + 15, y + 24), (x + 26, y + 17)], fill=c)
+    elif jenis == "ig":
+        d.rounded_rectangle((x + 2, y, x + 36, y + 34), 10, outline=c, width=3); d.ellipse((x + 11, y + 9, x + 27, y + 25), outline=c, width=3); d.ellipse((x + 26, y + 5, x + 31, y + 10), fill=c)
+    elif jenis == "web":
+        d.ellipse((x + 2, y, x + 36, y + 34), outline=c, width=3); d.ellipse((x + 11, y, x + 27, y + 34), outline=c, width=2); d.line((x + 2, y + 17, x + 36, y + 17), fill=c, width=2)
+    else:  # wa
+        d.ellipse((x + 2, y, x + 36, y + 34), outline=c, width=3); d.polygon([(x + 5, y + 36), (x + 8, y + 26), (x + 15, y + 31)], fill=c)
+        d.arc((x + 11, y + 8, x + 29, y + 26), 20, 150, fill=c, width=4)
+
+
+def susun_balon(s, keluar, dasar="."):
+    """Gaya 3DPotret: latar krem, logo tengah atas, judul di balon pink, footer 4 kontak."""
+    g = GAYA["3dpotret"]; A = F.parent / "3dpotret" / "aset"
+    im = Image.new("RGB", (L, 1350), g["latar"])
+    if s.get("foto"):
+        im = Image.open(pathlib.Path(dasar) / s["foto"]).convert("RGB").resize((L, 1350), Image.LANCZOS)
+    d = ImageDraw.Draw(im)
+    logo = next((A / n for n in ("logo.png", "logo-sementara.png") if (A / n).is_file()), None)
+    y = 44
+    if logo:
+        lg = Image.open(logo).convert("RGBA"); t = 150 / lg.height
+        lg = lg.resize((round(lg.width * t), 150), Image.LANCZOS); im.paste(lg, (540 - lg.width // 2, 34), lg); y = 214
+    P, S = font("plus-jakarta-sans-600", 36), font("plus-jakarta-sans-600", 37)
+    for b in s["judul"]:
+        jenis = b[:1] if b[:1] in "*~" else ""
+        b = b.lstrip("*~"); uk = g["uk"] if jenis != "~" else round(g["uk"] * .74)
+        f = font(g["miring"] if jenis == "~" else g["judul"], uk)
+        w = d.textlength(b, font=f)
+        if w > LEBAR - 90:
+            sys.exit(f"Judul terlalu panjang, pecah barisnya: {b}")
+        h = round(uk * 1.42); x0, x1 = 540 - w / 2 - 54, 540 + w / 2 + 54
+        if jenis == "":   # awan pink muda, teks marun
+            d.rounded_rectangle((x0, y, x1, y + h), h // 2, fill=g["awan"])
+            for k in (.22, .5, .78):
+                cx = x0 + (x1 - x0) * k; d.ellipse((cx - 70, y - 20, cx + 70, y + 60), fill=g["awan"])
+            warna = g["teks"]
+        elif jenis == "*":  # pil pink tua, teks putih
+            d.rounded_rectangle((x0 + 5, y + 6, x1 + 5, y + h + 6), h // 2, fill="#B9477A"); d.rounded_rectangle((x0, y, x1, y + h), h // 2, fill=g["aksen"]); warna = "#FFFFFF"
+        else:               # pil putih, teks miring marun
+            d.rounded_rectangle((x0, y, x1, y + h), h // 2, fill="#FFFFFF"); warna = g["teks"]
+        d.text((540, y + h / 2 - uk * .06), b, font=f, fill=warna, anchor="mm"); y += h - 10
+    y += 38
+    for b in bungkus(d, s["sub"], S, LEBAR - 60) if s.get("sub") else []:
+        d.text((540, y), b, font=S, fill=g["teks"], anchor="ma"); y += 52
+    y += 26
+    for t in s.get("poin", []):
+        silang = t.startswith("x:"); t = t[2:] if silang else t
+        bs = bungkus(d, t, P, LEBAR - 190); h = len(bs) * 48 + 52
+        d.rounded_rectangle((KIRI, y, L - KIRI, y + h), min(h // 2, 56), fill=g["kartu"])
+        cx, cy = KIRI + 66, y + h / 2
+        d.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), fill="#8B1A4A" if silang else g["ok"])
+        if silang:
+            d.line((cx - 10, cy - 10, cx + 10, cy + 10), fill="white", width=6); d.line((cx - 10, cy + 10, cx + 10, cy - 10), fill="white", width=6)
+        else:
+            d.line((cx - 13, cy + 1, cx - 3, cy + 11, cx + 14, cy - 9), fill="white", width=6, joint="curve")
+        for i, b in enumerate(bs):
+            d.text((KIRI + 126, y + 24 + i * 48), b, font=P, fill=g["teks"])
+        y += h + 20
+    batas = s.get("batas", 1210)
+    if y > batas:
+        sys.exit(f"Isi terlalu panjang ({y}px, batas {batas}px): pendekkan naskah")
+    K = font("plus-jakarta-sans-700", 25)
+    isi = [("yt", "cetakan kaki bayi murah"), ("ig", "3dpotret"), ("web", "3dpotret.com"), ("wa", g["wa"])]
+    lebar = [46 + d.textlength(t, font=K) for _, t in isi]; sela = (L - 80 - sum(lebar)) / 3; x = 40
+    d.rectangle((0, 1262, L, 1350), fill=g["latar"])
+    for (j, t), w in zip(isi, lebar):
+        _ikon(d, x, 1289, j, g["kaki_fg"]); d.text((x + 48, 1306), t, font=K, fill=g["kaki_fg"], anchor="lm"); x += w + sela
+    im.save(keluar, quality=93)
+
+
 if __name__ == "__main__":
     p = pathlib.Path(sys.argv[1])
-    susun(json.loads(p.read_text(encoding="utf-8")), sys.argv[2], p.parent)
+    spek = json.loads(p.read_text(encoding="utf-8"))
+    (susun_balon if spek["brand"] == "3dpotret" else susun)(spek, sys.argv[2], p.parent)

@@ -16,13 +16,15 @@ Sebelum memilih topik, jalankan:
 `python scripts/tema.py markbro <YYYY-MM-DD>`
 Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Konten yang sudah di antrean tidak perlu diubah.
 
-## Gaya visual 3DPotret (13 Des 2026, permintaan Chondik)
-Gaya krem + foto realistis (8-13 Des) DIHENTIKAN karena tidak sesuai brand. Kembali ke gaya 3DPotret lama:
-- Warna pink sesuai web: latar pink pastel, judul marun, aksen pink tua. Sudah diatur di `scripts/brand_poster.py`; jangan diganti.
-- Judul: baris biasa huruf tebal (Corben), baris kunci huruf sambung dengan awalan `~` (Pacifico). Satu baris `~` per poster sudah cukup.
-- Gambar: karakter animasi 3D bergaya film keluarga (bentuk membulat, mata besar hangat), karakter orisinal, orang Indonesia, latar pink pastel polos (#FDE8EF) yang menyatu dengan poster. Bukan foto realistis. Jangan meniru karakter film yang sudah ada.
-  Pola prompt: "Stylized 3D animated family-film character illustration, original characters, soft rounded shapes, big warm expressive eyes, gentle studio lighting. Subject: [...]. Background: plain soft pastel pink (#FDE8EF), seamless. Composition: characters in the lower 50%, keep the top 48% as clean empty plain pink space for text. Absolutely NO text, NO letters, NO logos, NO watermark."
-- Tata letak mengikuti gaya Pinterest: lapang, satu pesan per slide, teks sedikit.
+## Gaya visual 3DPotret (13 Des 2026, permintaan Chondik: PERTAHANKAN gaya lama)
+Gaya krem + foto realistis (8-13 Des) DIHENTIKAN. Acuan: postingan lama @3dpotret ("6 Bulan Pertama, Cukup ASI?").
+- `scripts/brand_poster.py` untuk brand 3dpotret sudah menggambar gaya ini; jangan diganti: latar krem #F7EEE9, logo di tengah atas, judul di tengah dalam balon (bubble), footer 4 kontak (YouTube "cetakan kaki bayi murah", IG 3dpotret, 3dpotret.com, WA 0812-5292-5961).
+- Judul 2-3 baris pendek (maks ±16 huruf per baris): baris biasa = awan pink muda teks marun; awalan `*` = pil pink tua teks putih (baris kunci); awalan `~` = pil putih huruf miring (penutup, mis. "Ini Jawabannya!"). Huruf: DM Serif Display.
+- Poin tampil sebagai balon ungu muda, maksimal 4 poin bila judul 3 baris.
+- Gambar: karakter animasi 3D bergaya film keluarga (bentuk membulat, mata besar hangat, pipi merona), karakter orisinal, orang Indonesia, dengan hiasan hati dan daun pink 3D. Bukan foto realistis. Jangan meniru karakter film yang sudah ada.
+  Pola prompt: "Stylized 3D animated family-film character illustration, original characters, soft rounded shapes, big warm expressive eyes, rosy cheeks, gentle studio lighting. Subject: [...]. A few soft puffy 3D pink hearts and pink leaf shapes around them. Background: plain flat warm cream exactly #F7EEE9, seamless, no gradient. Composition: characters centered in the lower half, fading softly into the cream at the bottom; keep the top 50% and the bottom 7% as clean empty cream space. Absolutely NO text, NO letters, NO logos, NO watermark."
+  Dengan foto, pakai "batas": 640 dan jangan pakai poin (teks menutup karakter).
+- Logo: `brand-feed/3dpotret/aset/logo.png` (file asli, latar transparan) dipakai bila ada. Selama belum ada, dipakai `logo-sementara.png` (potongan dari tangkapan layar, kurang tajam).
 - Hasil replika tetap wajib foto asli (folder `3dpotret/asli/`), tidak digambar AI.
 
 ## Strategi 3DPotret (13 Des 2026, dari audit 30 reels @3dpotret)
