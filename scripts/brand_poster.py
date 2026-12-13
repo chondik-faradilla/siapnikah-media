@@ -130,9 +130,9 @@ def timbul(im, gambar, warna, tebal=12):
 def susun_balon(s, keluar, dasar="."):
     """Gaya 3DPotret: latar krem, logo tengah atas, judul di balon pink timbul (3D), footer 4 kontak."""
     g = GAYA["3dpotret"]; A = F.parent / "3dpotret" / "aset"
-    im = Image.new("RGB", (L, 1350), g["latar"])
-    if s.get("foto"):
-        im = Image.open(pathlib.Path(dasar) / s["foto"]).convert("RGB").resize((L, 1350), Image.LANCZOS)
+    foto = Image.open(pathlib.Path(dasar) / s["foto"]).convert("RGB") if s.get("foto") else None
+    latar = foto.getpixel((12, 12)) if foto else g["latar"]     # samakan latar dengan latar gambar, supaya tanpa sambungan
+    im = Image.new("RGB", (L, 1350), latar)
     d = ImageDraw.Draw(im)
     logo = next((A / n for n in ("logo.png", "logo-sementara.png") if (A / n).is_file()), None)
     y = 44
@@ -149,6 +149,20 @@ def susun_balon(s, keluar, dasar="."):
         if w > LEBAR - 90:
             sys.exit(f"Judul terlalu panjang, pecah barisnya: {b}")
         h = round(uk * 1.42); baris.append((jenis, b, f, uk, 540 - w / 2 - 54, 540 + w / 2 + 54, y, h)); y += h + 4
+    if foto:   # karakter dipaskan UTUH di bawah teks: kepala tidak boleh tertutup balon judul
+        from PIL import ImageChops
+        beda = ImageChops.difference(foto, Image.new("RGB", foto.size, latar)).convert("L").point(lambda v: 255 if v > 26 else 0)
+        kotak = beda.getbbox() or (0, 0) + foto.size
+        kotak = (max(0, kotak[0] - 40), max(0, kotak[1] - 40), min(foto.width, kotak[2] + 40), min(foto.height, kotak[3] + 40))
+        sub = len(bungkus(d, s["sub"], S, LEBAR - 60)) if s.get("sub") else 0
+        atas = y + 6 + (44 + 52 * sub if sub else 0); ruang = 1268 - atas
+        obj = foto.crop(kotak); k = min(ruang / obj.height, (L - 40) / obj.width)
+        if k * obj.height < 420:
+            sys.exit("Ruang untuk karakter terlalu sempit: kurangi baris judul atau sub")
+        obj = obj.resize((round(obj.width * k), round(obj.height * k)), Image.LANCZOS)
+        from PIL import ImageFilter
+        tepi = Image.new("L", obj.size, 0); ImageDraw.Draw(tepi).rectangle((34, 34, obj.width - 34, obj.height - 34), fill=255)
+        im.paste(obj, (540 - obj.width // 2, 1268 - obj.height), tepi.filter(ImageFilter.GaussianBlur(16)))   # tepi dilembutkan
     for jenis, b, f, uk, x0, x1, yy, h in baris:                  # balon dulu (atas ke bawah), teks setelahnya
         def bentuk(m, x0=x0, x1=x1, yy=yy, h=h, jenis=jenis):
             m.rounded_rectangle((x0, yy, x1, yy + h), h // 2, fill=255)
@@ -183,7 +197,7 @@ def susun_balon(s, keluar, dasar="."):
     K = font("plus-jakarta-sans-700", 25)
     isi = [("yt", "cetakan kaki bayi murah"), ("ig", "3dpotret"), ("web", "3dpotret.com"), ("wa", g["wa"])]
     lebar = [46 + d.textlength(t, font=K) for _, t in isi]; sela = (L - 80 - sum(lebar)) / 3; x = 40
-    d.rectangle((0, 1262, L, 1350), fill=g["latar"])
+    d.rectangle((0, 1262, L, 1350), fill=latar)
     for (j, t), w in zip(isi, lebar):
         _ikon(d, x, 1289, j, g["kaki_fg"]); d.text((x + 48, 1306), t, font=K, fill=g["kaki_fg"], anchor="lm"); x += w + sela
     im.save(keluar, quality=93)

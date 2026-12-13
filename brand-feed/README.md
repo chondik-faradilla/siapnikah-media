@@ -24,7 +24,7 @@ Gaya krem + foto realistis (8-13 Des) DIHENTIKAN. Acuan: postingan lama @3dpotre
 - Poin tampil sebagai balon ungu muda, maksimal 4 poin bila judul 3 baris.
 - Gambar: karakter animasi 3D bergaya film keluarga (bentuk membulat, mata besar hangat, pipi merona), karakter orisinal, orang Indonesia, dengan hiasan hati dan daun pink 3D. Bukan foto realistis. Jangan meniru karakter film yang sudah ada.
   Pola prompt: "Stylized 3D animated family-film character illustration, original characters, soft rounded shapes, big warm expressive eyes, rosy cheeks, gentle studio lighting. Subject: [...]. A few soft puffy 3D pink hearts and pink leaf shapes around them. Background: plain flat warm cream exactly #F7EEE9, seamless, no gradient. Composition: characters centered in the lower half, fading softly into the cream at the bottom; keep the top 50% and the bottom 7% as clean empty cream space. Absolutely NO text, NO letters, NO logos, NO watermark."
-  Dengan foto, pakai "batas": 680 dan jangan pakai poin (teks menutup karakter).
+  Dengan gambar: skrip otomatis mengecilkan dan menaruh karakter UTUH di bawah judul (kepala tidak boleh terpotong atau tertutup balon). Jangan pakai poin di slide bergambar. Saat memeriksa hasil, pastikan kepala dan rambut karakter terlihat penuh.
 - Logo: `brand-feed/3dpotret/aset/logo.png` (file asli, latar transparan) dipakai bila ada. Selama belum ada, dipakai `logo-sementara.png` (potongan dari tangkapan layar, kurang tajam).
 - Hasil replika tetap wajib foto asli (folder `3dpotret/asli/`), tidak digambar AI.
 
