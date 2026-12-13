@@ -16,6 +16,17 @@ Sebelum memilih topik, jalankan:
 `python scripts/tema.py markbro <YYYY-MM-DD>`
 Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Konten yang sudah di antrean tidak perlu diubah.
 
+## Strategi 3DPotret (13 Des 2026, dari audit 30 reels @3dpotret)
+Temuan: konten produk dan orang asli 3-5x median views. Ucapan hari besar dan tips parenting umum paling bawah.
+1. Tiap hari minimal 1 dari 2 slot adalah konten PRODUK: apa yang dibuat, untuk siapa (ibu hamil, kado lahiran), cara pesan, home service Surabaya dan Malang, kit DIY. Slot lain boleh cerita/renungan sesuai rotasi tema. Awali `topik` dengan `produk:` atau `cerita:` sebelum tulisan tema.
+2. Slot produk berbentuk carousel 3-5 slide: slide 1 hook, slide tengah isi, slide akhir satu ajakan (simpan, kirim ke teman, atau chat WA di bio).
+3. Hook = judul slide 1 dan kalimat pertama caption. Maksimal 12 kata, langsung isi, tanpa sapaan, ada hal konkret. Tulis 3 pilihan dari bentuk berbeda, pakai yang paling konkret: larangan ("Jangan ..."), pertanyaan yang benar-benar sering ditanyakan, "tidak perlu ...", daftar bernomor, pembalik anggapan.
+4. Jangan membuat ucapan hari besar untuk feed.
+5. Foto asli: kalau ada file di `brand-feed/3dpotret/asli/`, pakai untuk slot produk (lihat README di folder itu). Kalau kosong, slot produk disusun tanpa gambar replika. Jangan menggambar replika dengan AI.
+6. Jangan mengarang angka (umur bayi, lama proses, harga, lama pengiriman). Fakta produk yang belum tertulis di README ini tidak boleh ditebak.
+7. Jangan mengulang sudut yang sudah ada di posted/ ("kado lahiran selain baju", "nanti saja", "memandangi tangannya").
+Rincian audit: dokumen Project Markbro.com `claude/riset-ig/audit-markbro-3dpotret-2026-12.md`.
+
 ## Aturan isi
 - 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Home service: Surabaya dan Malang. Di luar itu: kit DIY di Tokopedia "3dpotret".
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
