@@ -98,8 +98,37 @@ def _ikon(d, x, y, jenis, c):
         d.arc((x + 11, y + 8, x + 29, y + 26), 20, 150, fill=c, width=4)
 
 
+def _rgb(h, k=1.0, putih=0.0):
+    c = [int(h[i:i + 2], 16) for i in (1, 3, 5)]
+    return tuple(round(min(255, v * k) * (1 - putih) + 255 * putih) for v in c)
+
+
+def timbul(im, gambar, warna, tebal=12):
+    """Balon timbul 3D: bayangan lembut, sisi bawah lebih gelap, badan bergradasi, kilau di atas.
+    `gambar(d)` menggambar bentuk balon berwarna putih pada kanvas topeng."""
+    from PIL import ImageChops, ImageFilter
+    m = Image.new("L", im.size, 0); gambar(ImageDraw.Draw(m))
+    geser = lambda t, dy: ImageChops.offset(t, 0, dy)
+    bay = geser(m, tebal + 16).filter(ImageFilter.GaussianBlur(18)).point(lambda v: v * 0.42)
+    im.paste(_rgb("#5A1030"), (0, 0), bay)                       # bayangan jatuh
+    im.paste(_rgb(warna, 0.74), (0, 0), geser(m, tebal))         # sisi bawah (tebal balon)
+    x0, y0, x1, y1 = m.getbbox(); t = y1 - y0
+    grad = Image.new("RGB", im.size, _rgb(warna))
+    gd = ImageDraw.Draw(grad)
+    for i in range(t):                                           # atas lebih terang, bawah warna asli
+        k = max(0.0, 0.34 * (1 - i / (t * 0.75)))
+        gd.line((x0, y0 + i, x1, y0 + i), fill=_rgb(warna, 1, k))
+    im.paste(grad, (0, 0), m)
+    dalam = m.filter(ImageFilter.MinFilter(21))                  # kilau: bentuk mengecil, hanya bagian atas
+    pot = Image.new("L", im.size, 0); ImageDraw.Draw(pot).rectangle((x0, y0, x1, y0 + t * 0.42), fill=255)
+    kilau = ImageChops.multiply(dalam, pot).filter(ImageFilter.GaussianBlur(9)).point(lambda v: v * 0.5)
+    im.paste((255, 255, 255), (0, 0), kilau)
+    tepi = ImageChops.subtract(m, geser(m, -5)).filter(ImageFilter.GaussianBlur(3)).point(lambda v: v * 0.35)
+    im.paste(_rgb(warna, 0.8), (0, 0), tepi)                     # bayangan dalam di tepi bawah
+
+
 def susun_balon(s, keluar, dasar="."):
-    """Gaya 3DPotret: latar krem, logo tengah atas, judul di balon pink, footer 4 kontak."""
+    """Gaya 3DPotret: latar krem, logo tengah atas, judul di balon pink timbul (3D), footer 4 kontak."""
     g = GAYA["3dpotret"]; A = F.parent / "3dpotret" / "aset"
     im = Image.new("RGB", (L, 1350), g["latar"])
     if s.get("foto"):
@@ -109,8 +138,9 @@ def susun_balon(s, keluar, dasar="."):
     y = 44
     if logo:
         lg = Image.open(logo).convert("RGBA"); t = 150 / lg.height
-        lg = lg.resize((round(lg.width * t), 150), Image.LANCZOS); im.paste(lg, (540 - lg.width // 2, 34), lg); y = 214
+        lg = lg.resize((round(lg.width * t), 150), Image.LANCZOS); im.paste(lg, (540 - lg.width // 2, 30), lg); y = 218
     P, S = font("plus-jakarta-sans-600", 36), font("plus-jakarta-sans-600", 37)
+    baris = []
     for b in s["judul"]:
         jenis = b[:1] if b[:1] in "*~" else ""
         b = b.lstrip("*~"); uk = g["uk"] if jenis != "~" else round(g["uk"] * .74)
@@ -118,35 +148,36 @@ def susun_balon(s, keluar, dasar="."):
         w = d.textlength(b, font=f)
         if w > LEBAR - 90:
             sys.exit(f"Judul terlalu panjang, pecah barisnya: {b}")
-        h = round(uk * 1.42); x0, x1 = 540 - w / 2 - 54, 540 + w / 2 + 54
-        if jenis == "":   # awan pink muda, teks marun
-            d.rounded_rectangle((x0, y, x1, y + h), h // 2, fill=g["awan"])
-            for k in (.22, .5, .78):
-                cx = x0 + (x1 - x0) * k; d.ellipse((cx - 70, y - 20, cx + 70, y + 60), fill=g["awan"])
-            warna = g["teks"]
-        elif jenis == "*":  # pil pink tua, teks putih
-            d.rounded_rectangle((x0 + 5, y + 6, x1 + 5, y + h + 6), h // 2, fill="#B9477A"); d.rounded_rectangle((x0, y, x1, y + h), h // 2, fill=g["aksen"]); warna = "#FFFFFF"
-        else:               # pil putih, teks miring marun
-            d.rounded_rectangle((x0, y, x1, y + h), h // 2, fill="#FFFFFF"); warna = g["teks"]
-        d.text((540, y + h / 2 - uk * .06), b, font=f, fill=warna, anchor="mm"); y += h - 10
-    y += 38
+        h = round(uk * 1.42); baris.append((jenis, b, f, uk, 540 - w / 2 - 54, 540 + w / 2 + 54, y, h)); y += h + 4
+    for jenis, b, f, uk, x0, x1, yy, h in baris:                  # balon dulu (atas ke bawah), teks setelahnya
+        def bentuk(m, x0=x0, x1=x1, yy=yy, h=h, jenis=jenis):
+            m.rounded_rectangle((x0, yy, x1, yy + h), h // 2, fill=255)
+            if jenis == "":
+                for k in (.2, .5, .8):
+                    cx = x0 + (x1 - x0) * k; m.ellipse((cx - 74, yy - 24, cx + 74, yy + 64), fill=255)
+        timbul(im, bentuk, {"": g["awan"], "*": g["aksen"], "~": "#FFFFFF"}[jenis], 12 if jenis != "~" else 8)
+    for jenis, b, f, uk, x0, x1, yy, h in baris:
+        if jenis == "*":
+            d.text((540, yy + h / 2 - uk * .06 + 4), b, font=f, fill=_rgb(g["aksen"], 0.66), anchor="mm")  # bayangan huruf
+        d.text((540, yy + h / 2 - uk * .06), b, font=f, fill="#FFFFFF" if jenis == "*" else g["teks"], anchor="mm")
+    y += 44
     for b in bungkus(d, s["sub"], S, LEBAR - 60) if s.get("sub") else []:
         d.text((540, y), b, font=S, fill=g["teks"], anchor="ma"); y += 52
     y += 26
     for t in s.get("poin", []):
         silang = t.startswith("x:"); t = t[2:] if silang else t
         bs = bungkus(d, t, P, LEBAR - 190); h = len(bs) * 48 + 52
-        d.rounded_rectangle((KIRI, y, L - KIRI, y + h), min(h // 2, 56), fill=g["kartu"])
+        timbul(im, lambda m, y=y, h=h: m.rounded_rectangle((KIRI, y, L - KIRI, y + h), min(h // 2, 56), fill=255), g["kartu"], 9)
         cx, cy = KIRI + 66, y + h / 2
-        d.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), fill="#8B1A4A" if silang else g["ok"])
+        timbul(im, lambda m, cx=cx, cy=cy: m.ellipse((cx - 30, cy - 30, cx + 30, cy + 30), fill=255), "#8B1A4A" if silang else g["ok"], 5)
         if silang:
             d.line((cx - 10, cy - 10, cx + 10, cy + 10), fill="white", width=6); d.line((cx - 10, cy + 10, cx + 10, cy - 10), fill="white", width=6)
         else:
             d.line((cx - 13, cy + 1, cx - 3, cy + 11, cx + 14, cy - 9), fill="white", width=6, joint="curve")
         for i, b in enumerate(bs):
             d.text((KIRI + 126, y + 24 + i * 48), b, font=P, fill=g["teks"])
-        y += h + 20
-    batas = s.get("batas", 1210)
+        y += h + 30
+    batas = s.get("batas", 1215)
     if y > batas:
         sys.exit(f"Isi terlalu panjang ({y}px, batas {batas}px): pendekkan naskah")
     K = font("plus-jakarta-sans-700", 25)
@@ -156,7 +187,6 @@ def susun_balon(s, keluar, dasar="."):
     for (j, t), w in zip(isi, lebar):
         _ikon(d, x, 1289, j, g["kaki_fg"]); d.text((x + 48, 1306), t, font=K, fill=g["kaki_fg"], anchor="lm"); x += w + sela
     im.save(keluar, quality=93)
-
 
 if __name__ == "__main__":
     p = pathlib.Path(sys.argv[1])
