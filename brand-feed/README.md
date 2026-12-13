@@ -34,7 +34,8 @@ Gaya krem + foto realistis (8-13 Des) DIHENTIKAN. Acuan: postingan lama @3dpotre
 Temuan: konten produk dan orang asli 3-5x median views. Ucapan hari besar dan tips parenting umum paling bawah.
 1. Tiap hari minimal 1 dari 2 slot adalah konten PRODUK: apa yang dibuat, untuk siapa (ibu hamil, kado lahiran), cara pesan, home service Surabaya dan Malang, kit DIY. Slot lain boleh cerita/renungan sesuai rotasi tema. Awali `topik` dengan `produk:` atau `cerita:` sebelum tulisan tema.
 2. Slot produk berbentuk carousel 3-5 slide: slide 1 hook, slide tengah isi, slide akhir satu ajakan (simpan, kirim ke teman, atau chat WA di bio).
-3. Hook = judul slide 1 dan kalimat pertama caption. Maksimal 12 kata, langsung isi, tanpa sapaan, ada hal konkret. Tulis 3 pilihan dari bentuk berbeda, pakai yang paling konkret: larangan ("Jangan ..."), pertanyaan yang benar-benar sering ditanyakan, "tidak perlu ...", daftar bernomor, pembalik anggapan.
+3. WAJIB skor hook: tulis 3 pilihan ke file, jalankan `python3 scripts/ig_hookscore.py hooks.txt` (penilai dari skill markbro-instagram), pakai yang tertinggi. Syarat tayang: skor minimal 60 dan tanpa "dealbreaker"; kalau belum, tulis ulang. Catat skor di `topik` (mis. `hook 87`). Berlaku untuk slot produk dan cerita.
+3b. Hook = judul slide 1 dan kalimat pertama caption. Maksimal 12 kata, langsung isi, tanpa sapaan, ada hal konkret. Tulis 3 pilihan dari bentuk berbeda, pakai yang paling konkret: larangan ("Jangan ..."), pertanyaan yang benar-benar sering ditanyakan, "tidak perlu ...", daftar bernomor, pembalik anggapan.
 4. Jangan membuat ucapan hari besar untuk feed.
 5. Foto asli: kalau ada file di `brand-feed/3dpotret/asli/`, pakai untuk slot produk (lihat README di folder itu). Kalau kosong, slot produk disusun tanpa gambar replika. Jangan menggambar replika dengan AI.
 6. Jangan mengarang angka (umur bayi, lama proses, harga, lama pengiriman). Fakta produk yang belum tertulis di README ini tidak boleh ditebak.
