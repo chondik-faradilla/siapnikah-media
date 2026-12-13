@@ -149,6 +149,8 @@ def susun_balon(s, keluar, dasar="."):
         if w > LEBAR - 90:
             sys.exit(f"Judul terlalu panjang, pecah barisnya: {b}")
         h = round(uk * 1.42); baris.append((jenis, b, f, uk, 540 - w / 2 - 54, 540 + w / 2 + 54, y, h)); y += h + 4
+    if foto and len(baris) > 2:
+        sys.exit("Slide bergambar: judul maksimal 2 baris supaya karakter tetap besar")
     if foto:   # karakter dipaskan UTUH di bawah teks: kepala tidak boleh tertutup balon judul
         from PIL import ImageChops
         beda = ImageChops.difference(foto, Image.new("RGB", foto.size, latar)).convert("L").point(lambda v: 255 if v > 26 else 0)

@@ -20,6 +20,8 @@ Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, mis
 Gaya krem + foto realistis (8-13 Des) DIHENTIKAN. Acuan: postingan lama @3dpotret ("6 Bulan Pertama, Cukup ASI?").
 - `scripts/brand_poster.py` untuk brand 3dpotret sudah menggambar gaya ini; jangan diganti: latar krem #F7EEE9, logo di tengah atas, judul di tengah dalam balon (bubble), footer 4 kontak (YouTube "cetakan kaki bayi murah", IG 3dpotret, 3dpotret.com, WA 0812-5292-5961).
 - Judul 2-3 baris pendek (maks ±16 huruf per baris): baris biasa = awan pink muda teks marun; awalan `*` = pil pink tua teks putih (baris kunci); awalan `~` = pil putih huruf miring (penutup, mis. "Ini Jawabannya!"). Huruf: DM Serif Display.
+- FORMAT TETAP (disetujui Chondik 13 Des): slide 1 = logo, judul balon 2 baris, karakter 3D utuh dan besar, footer. Slide isi = judul balon + balon poin. Semua konten 3DPotret memakai format ini.
+- Nuansa 3D harus terasa di tiap slide: karakter 3D, hiasan 3D (hati, daun, benda kecil yang sesuai topik seperti kaus kaki atau bingkai) di gambar, dan balon teks timbul. Slide bergambar: judul maksimal 2 baris (skrip menolak lebih).
 - Semua tempat teks (balon judul, balon poin, bulatan ikon) digambar TIMBUL 3D: bayangan jatuh lembut, sisi bawah lebih gelap, kilau di atas. Ini permintaan Chondik (13 Des); jangan dibuat datar.
 - Poin tampil sebagai balon ungu muda, maksimal 4 poin bila judul 3 baris.
 - Gambar: karakter animasi 3D bergaya film keluarga (bentuk membulat, mata besar hangat, pipi merona), karakter orisinal, orang Indonesia, dengan hiasan hati dan daun pink 3D. Bukan foto realistis. Jangan meniru karakter film yang sudah ada.
