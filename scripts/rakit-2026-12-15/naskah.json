@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Kesalahan kecil yang diulang setiap hari",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "PELAJARAN DARI KEGAGALAN",
+    "lc": "o",
+    "head": "Renggang bukan karena masalah besar, *tapi hal kecil yang diulang.*",
+    "sub": "",
+    "pose": "kacamata-02",
+    "dur": 5.5,
+    "vo": "Hubungan bisa renggang bukan karena satu masalah besar, tapi karena hal kecil yang diulang."
+   },
+   {
+    "t": "b",
+    "id": 122360,
+    "txt": "Bayangkan, setiap malam\nmakan sambil menatap\nlayar masing-masing",
+    "dur": 4.5,
+    "x": 0.5,
+    "vo": "Bayangkan pasangan yang setiap malam makan sambil menatap layar masing-masing."
+   },
+   {
+    "t": "s",
+    "label": "AWALNYA",
+    "lc": "g",
+    "head": "Awalnya hanya *membalas satu pesan.*",
+    "sub": "",
+    "pose": "pria-02",
+    "dur": 3.0,
+    "vo": "Awalnya hanya membalas satu pesan."
+   },
+   {
+    "t": "s",
+    "label": "LAMA-LAMA",
+    "lc": "m",
+    "head": "Lupa kapan terakhir bertanya, *harimu bagaimana?*",
+    "sub": "",
+    "pose": "wanita-02",
+    "dur": 5.0,
+    "vo": "Lama-lama, mereka lupa kapan terakhir saling bertanya, harimu bagaimana?"
+   },
+   {
+    "t": "b",
+    "id": 37918,
+    "txt": "Rumah terasa sunyi,\npadahal isinya dua orang",
+    "dur": 4.5,
+    "x": 0.5,
+    "vo": "Mereka baru sadar saat rumah terasa sunyi, padahal isinya dua orang."
+   },
+   {
+    "t": "s",
+    "label": "PELAJARANNYA",
+    "lc": "o",
+    "head": "Perhatian perlu dijadwalkan *sebelum hilang.*",
+    "sub": "",
+    "pose": "hijab-05",
+    "dur": 4.5,
+    "vo": "Pelajarannya sederhana, perhatian perlu dijadwalkan sebelum hilang."
+   },
+   {
+    "t": "s",
+    "label": "MULAI DARI KECIL",
+    "lc": "g",
+    "head": "Sepuluh menit *tanpa layar* setiap hari.",
+    "sub": "",
+    "pose": "wanita-03",
+    "dur": 3.5,
+    "vo": "Mulai dari sepuluh menit tanpa layar setiap hari."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI SEKARANG",
+    "lc": "o",
+    "head": "Bangun kebiasaan baikmu *dari sekarang.*",
+    "sub": "Bersama siapnikah.id",
+    "pose": "hijab-06",
+    "dur": 5.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Bangun kebiasaan baikmu dari sekarang bersama siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Yang dilakukan Khadijah saat suaminya ketakutan",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "HR. BUKHARI NO. 3",
+    "lc": "o",
+    "head": "Rasulullah pulang dengan *hati yang gemetar.*",
+    "sub": "Setelah menerima wahyu pertama.",
+    "pose": null,
+    "dur": 5.0,
+    "vo": "Setelah menerima wahyu pertama, Rasulullah pulang dengan hati yang gemetar."
+   },
+   {
+    "t": "s",
+    "label": "SELIMUTI AKU",
+    "lc": "g",
+    "head": "“Selimuti aku, *selimuti aku.”*",
+    "sub": "Beliau menemui Khadijah.",
+    "pose": null,
+    "dur": 5.0,
+    "vo": "Beliau menemui Khadijah dan berkata, selimuti aku, selimuti aku."
+   },
+   {
+    "t": "b",
+    "id": 216134,
+    "txt": "Beliau diselimuti\nsampai rasa takutnya reda",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Beliau diselimuti sampai rasa takutnya reda."
+   },
+   {
+    "t": "s",
+    "label": "KHADIJAH MENGUATKAN",
+    "lc": "m",
+    "head": "Khadijah *menguatkan beliau.*",
+    "sub": "Setelah beliau menceritakan semuanya.",
+    "pose": null,
+    "dur": 5.0,
+    "vo": "Lalu beliau menceritakan semuanya, dan Khadijah menguatkan beliau."
+   },
+   {
+    "t": "b",
+    "id": 223459,
+    "txt": "“Demi Allah, Allah tidak akan\npernah menghinakanmu.”",
+    "dur": 5.0,
+    "x": 0.5,
+    "vo": "Khadijah berkata, demi Allah, Allah tidak akan pernah menghinakanmu."
+   },
+   {
+    "t": "s",
+    "label": "MENGINGATKAN KEBAIKAN",
+    "lc": "o",
+    "head": "Ia menyebut *kebaikan-kebaikan suaminya.*",
+    "sub": "Menyambung silaturahmi, membantu yang lemah.",
+    "pose": null,
+    "dur": 6.5,
+    "vo": "Ia lalu menyebut kebaikan-kebaikan suaminya, seperti menyambung silaturahmi dan membantu yang lemah."
+   },
+   {
+    "t": "s",
+    "label": "PELAJARANNYA",
+    "lc": "g",
+    "head": "Pasangan yang baik mengingatkan kebaikanmu *saat kamu rapuh.*",
+    "sub": "",
+    "pose": "pria-01",
+    "dur": 5.5,
+    "vo": "Kita belajar, pasangan yang baik mengingatkan kebaikanmu saat kamu sedang rapuh."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI DIRIMU",
+    "lc": "o",
+    "head": "Jadilah pasangan *yang menenangkan.*",
+    "sub": "Siapkan dirimu di siapnikah.id",
+    "pose": "pria-04",
+    "dur": 5.5,
+    "btn": "Cek kesiapanmu",
+    "vo": "Siapkan dirimu menjadi pasangan yang menenangkan, di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
