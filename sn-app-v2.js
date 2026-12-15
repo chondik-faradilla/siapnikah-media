@@ -96,7 +96,7 @@ function buildHub(){
   ]},
   {h:'Layanan & akun',items:[
    {k:'artikel',t:'Artikel',p:'/blog/'},
-   {k:'ring',t:'Premium',p:'/harga/'},
+   {k:'ring',t:'Premium',p:'/upgrade/'},
    {k:'agenda',t:'Agenda',soon:1},
    {k:'saya',t:'Profil / CV',p:'/profil/'},
    {k:'pengaturan',t:'Pengaturan',soon:1}
