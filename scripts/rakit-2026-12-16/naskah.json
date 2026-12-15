@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Kalau calonmu adalah dirimu sendiri",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "COBA BAYANGKAN",
+    "lc": "o",
+    "head": "Kalau calon pasanganmu punya sifat *persis sepertimu,* apakah kamu siap?",
+    "sub": "",
+    "pose": null,
+    "dur": 4.5,
+    "vo": "Coba bayangkan, kalau calon pasanganmu punya sifat persis sepertimu, apakah kamu siap?"
+   },
+   {
+    "t": "s",
+    "label": "CARA MARAH",
+    "lc": "g",
+    "head": "Cara dia marah *sama seperti caramu marah.*",
+    "sub": "",
+    "pose": "pria-05",
+    "dur": 4.5,
+    "vo": "Cara dia marah sama seperti caramu marah."
+   },
+   {
+    "t": "b",
+    "id": 293084,
+    "txt": "Cara dia mengatur uang\nsama seperti caramu.",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Cara dia mengatur uang sama seperti caramu."
+   },
+   {
+    "t": "s",
+    "label": "CARA MEMINTA MAAF",
+    "lc": "m",
+    "head": "Cara dia meminta maaf *juga sama.*",
+    "sub": "",
+    "pose": "wanita-05",
+    "dur": 4.5,
+    "vo": "Cara dia meminta maaf juga sama."
+   },
+   {
+    "t": "s",
+    "label": "COBA JAWAB JUJUR",
+    "lc": "o",
+    "head": "Bagian mana yang membuatmu *lega,* dan bagian mana yang membuatmu *khawatir?*",
+    "sub": "",
+    "pose": null,
+    "dur": 4.5,
+    "vo": "Bagian mana yang membuatmu lega, dan bagian mana yang membuatmu khawatir?"
+   },
+   {
+    "t": "s",
+    "label": "BUKAN UNTUK MENGHAKIMI",
+    "lc": "g",
+    "head": "Jawaban itu *bukan untuk menghakimi* dirimu.",
+    "sub": "",
+    "pose": "hijab-02",
+    "dur": 4.5,
+    "vo": "Jawaban itu bukan untuk menghakimi dirimu."
+   },
+   {
+    "t": "b",
+    "id": 91851,
+    "txt": "Itu petunjuk, apa yang bisa\nkamu rapikan lebih dulu.",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Itu petunjuk, apa yang bisa kamu rapikan lebih dulu."
+   },
+   {
+    "t": "c",
+    "label": "KENALI DIRIMU",
+    "lc": "o",
+    "head": "Lihat dirimu *lebih jujur.*",
+    "sub": "Lewat Kenali Dirimu di siapnikah.id",
+    "pose": "hijab-06",
+    "dur": 5.0,
+    "btn": "Kenali Dirimu",
+    "vo": "Lihat dirimu lebih jujur lewat Kenali Dirimu di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Jangan cari pasangan yang sempurna cocok",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "NASIHAT YANG TIDAK BIASA",
+    "lc": "o",
+    "head": "Jangan cari pasangan yang *selalu sama denganmu.*",
+    "sub": "",
+    "pose": "pria-06",
+    "dur": 4.5,
+    "vo": "Nasihat yang mungkin terdengar aneh, jangan mencari pasangan yang selalu sama denganmu."
+   },
+   {
+    "t": "b",
+    "id": 267,
+    "txt": "Suka makanan yang sama itu\nmenyenangkan, tapi belum cukup",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Suka makanan yang sama itu menyenangkan, tapi belum cukup untuk membangun rumah tangga."
+   },
+   {
+    "t": "s",
+    "label": "YANG PERLU SEARAH",
+    "lc": "g",
+    "head": "Nilai hidup, tujuan, dan *cara memperlakukan orang.*",
+    "sub": "",
+    "pose": "kacamata-02",
+    "dur": 4.5,
+    "vo": "Yang lebih perlu searah adalah nilai hidup, tujuan, dan cara memperlakukan orang."
+   },
+   {
+    "t": "s",
+    "label": "SISANYA",
+    "lc": "m",
+    "head": "Sisanya *boleh berbeda.*",
+    "sub": "",
+    "pose": "wanita-01",
+    "dur": 4.5,
+    "vo": "Sisanya boleh berbeda."
+   },
+   {
+    "t": "b",
+    "id": 51844,
+    "txt": "Dia suka pagi, kamu suka malam,\nmasih bisa diatur",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Dia suka pagi, kamu suka malam, itu masih bisa diatur."
+   },
+   {
+    "t": "s",
+    "label": "YANG PENTING",
+    "lc": "o",
+    "head": "Bicarakan perbedaan *tanpa saling merendahkan.*",
+    "sub": "",
+    "pose": "hijab-03",
+    "dur": 4.5,
+    "vo": "Yang penting, kalian bisa membicarakan perbedaan tanpa saling merendahkan."
+   },
+   {
+    "t": "s",
+    "label": "GANTI PERTANYAANNYA",
+    "lc": "g",
+    "head": "Bukan “cocok atau tidak?” tapi *“bisa berunding atau tidak?”*",
+    "sub": "",
+    "pose": "pria-08",
+    "dur": 4.5,
+    "vo": "Jadi jangan hanya bertanya, kita cocok atau tidak, tapi tanyakan, kita bisa berunding atau tidak."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI DIRIMU",
+    "lc": "o",
+    "head": "Cek *kesiapan menikahmu.*",
+    "sub": "Di siapnikah.id",
+    "pose": "wanita-03",
+    "dur": 5.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Cek kesiapan menikahmu di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
