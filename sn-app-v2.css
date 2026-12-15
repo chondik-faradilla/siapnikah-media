@@ -1,0 +1,231 @@
+/* siapnikah.id — tampilan khusus aplikasi. Semua aturan di bawah html.sn-app. */
+html.sn-app,html.sn-app body{background:#F8F4E3}
+html.sn-app #nav,html.sn-app #nav-mobile,html.sn-app footer.footer,html.sn-app #btt,html.sn-app #cursor,html.sn-app #cursor-dot,html.sn-app #scroll-bar,html.sn-app .pg-hero,html.sn-app .cookieadmin_law_container,html.sn-app .cookieadmin_reconsent_wrap,html.sn-app .sn-pwa-banner,html.sn-app .sn-browse-guest-banner{display:none!important}
+html.sn-app body.logged-in{padding-top:56px!important;padding-bottom:calc(72px + env(safe-area-inset-bottom))!important}
+html.sn-app main.pg{min-height:0}
+html.sn-app .pg-body{padding-top:8px!important;margin-top:0!important}
+html.sn-app .pg-body>.pg-wrap,html.sn-app .pg-card{margin-top:0!important}
+
+.sna-top,.sna-nav,.sna-match{display:none}
+html.sn-app body.logged-in .sna-top{display:flex;position:fixed;top:0;left:0;right:0;height:56px;z-index:9990;align-items:center;gap:8px;padding:0 12px 0 16px;background:#F8F4E3;box-sizing:border-box}
+.sna-top__t{flex:1;min-width:0;margin:0;font:800 20px/1.2 "Plus Jakarta Sans",system-ui,sans-serif;color:#1B1B2F;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sna-top__t.is-brand{color:#2D6A4F;font-size:22px}
+.sna-top a,.sna-top button{all:unset;box-sizing:border-box;cursor:pointer;flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:#fff;border:1px solid #E3DCC2;color:#1B1B2F;font-size:22px}
+.sna-top a:focus-visible,.sna-top button:focus-visible,.sna-nav a:focus-visible{outline:2px solid #2D6A4F;outline-offset:2px}
+
+html.sn-app body.logged-in .sna-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:0;right:0;bottom:0;z-index:9990;height:calc(72px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);box-sizing:border-box;background:#fff;border-top:1px solid #E9E2C8}
+.sna-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;text-decoration:none;font:600 12px/1 Inter,system-ui,sans-serif;color:#5C5C6E}
+.sna-nav a .ti{font-size:24px}
+.sna-nav a.is-on{color:#2D6A4F}
+
+/* Bantuan dan pemberitahuan kecil naik di atas menu bawah */
+html.sn-app body.logged-in #snb{bottom:calc(84px + env(safe-area-inset-bottom))}
+html.sn-app body.logged-in .sn-sw-toast{bottom:calc(92px + env(safe-area-inset-bottom))}
+
+/* ── Temukan: kartu geser satu layar penuh ── */
+html.sn-app-temukan #snb{display:none!important}
+html.sn-app-temukan .pg-body,html.sn-app-temukan .pg-wrap{padding:0!important;margin:0!important;max-width:none}
+html.sn-app-temukan .pg-card--jelajah{background:transparent!important;box-shadow:none!important;border:0!important;border-radius:0!important;margin:0!important;padding:6px 16px 0!important}
+html.sn-app-temukan .sn-browse-wrap{margin:0;padding:0}
+html.sn-app-temukan .sn-sw-tog,html.sn-app-temukan .sn-member-grid,html.sn-app-temukan .sn-sw-hint{display:none!important}
+html.sn-app-temukan #sn-sw{display:block!important;max-width:none;margin:0}
+html.sn-app-temukan .sn-sw-deck{height:calc(100vh - 56px - 72px - 122px);height:calc(100dvh - 56px - 72px - 122px - env(safe-area-inset-bottom));min-height:300px}
+html.sn-app-temukan .sn-sw-btns{margin-top:22px}
+html.sn-app-temukan .sn-filter-bar{display:none!important}
+html.sn-app-temukan.sn-app-filter .sn-filter-bar{display:flex!important;flex-direction:column;align-items:stretch;gap:12px;position:fixed;left:0;right:0;bottom:calc(72px + env(safe-area-inset-bottom));z-index:9989;margin:0;padding:20px 20px 24px;background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -12px 32px rgba(27,27,47,.2);box-sizing:border-box}
+html.sn-app-temukan.sn-app-filter .sn-filter-bar .sn-btn{min-height:48px}
+html.sn-app-temukan .sn-browse-empty{margin-top:24px}
+
+/* ── Layar "Saling tertarik" ── */
+html.sn-app .sna-match.is-on{display:flex;position:fixed;inset:0;z-index:9995;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:0 32px;text-align:center;background:#2D6A4F;color:#fff;box-sizing:border-box}
+.sna-match__ic{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#2D6A4F;font-size:48px}
+.sna-match__h{margin:0;font:italic 500 38px/1.1 Fraunces,Georgia,serif;color:#fff}
+.sna-match__p{margin:0;font:400 16px/1.5 Inter,system-ui,sans-serif;color:#fff}
+.sna-match a,.sna-match button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;min-height:52px;display:grid;place-items:center;border-radius:999px;font:700 16px Inter,system-ui,sans-serif}
+.sna-match a{background:#fff;color:#1B4332}
+.sna-match button{border:1px solid #fff;color:#fff;font-weight:600;font-size:15px}
+.sna-match a:focus-visible,.sna-match button:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+/* sn-app-nopay (14-12-2026): tautan dan ajakan beli Premium disembunyikan di aplikasi */
+html.sn-app a[href*="/upgrade/"],html.sn-app a[href*="/harga/"],html.sn-app .sn-mm-upsell-banner,html.sn-app [data-upgrade-url] .sn-mm-card__btn--lock{display:none!important}
+
+/* sn-app-pesan (14-12-2026): percakapan terbuka memenuhi layar, kolom ketik tidak tertutup */
+html.sn-app-pesan #snb,html.sn-app-pesan #snp-banner{display:none!important}
+html.sn-app #sn-chat-area:not(.sn-hidden){position:fixed;top:56px;left:0;right:0;bottom:calc(72px + env(safe-area-inset-bottom));z-index:9985;background:#fff;display:flex;flex-direction:column;height:auto!important;max-height:none!important;margin:0}
+html.sn-app #sn-chat-area:not(.sn-hidden) .sn-chat-thread{flex:1 1 auto;min-height:0;height:auto!important;max-height:none!important;overflow-y:auto}
+html.sn-app #sn-chat-area:not(.sn-hidden) .sn-chat-header,html.sn-app #sn-chat-area:not(.sn-hidden) .sn-quota,html.sn-app #sn-chat-area:not(.sn-hidden) .sn-chat-input-area{flex:none}
+
+/* sn-app-rapi (14-12-2026): Bantuan hanya di layar Saya; ajakan notifikasi tidak menutupi isi */
+html.sn-app:not(.sn-app-saya) #snb{display:none!important}
+html.sn-app body.logged-in:has(#snp-banner){padding-top:136px!important}
+
+/* ========================================================================
+   App 3D Pixar — nav bawah, tombol Menu, bilah atas logo, Hub fasilitas
+   (15-12-2026)
+   ======================================================================== */
+html.sn-app body.logged-in .sna-nav{overflow:visible;background:linear-gradient(#fff,#FBFAF3);border-top:1px solid #ECE6D0;box-shadow:0 -6px 20px rgba(27,27,47,.06)}
+.sna-nav .sna-nav__item{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:3px;padding-bottom:9px;font:600 11px/1 Inter,system-ui,sans-serif;color:#8A8577;text-decoration:none;position:relative}
+.sna-nav .sna-nav__item:focus-visible{outline:2px solid #2D6A4F;outline-offset:2px;border-radius:12px}
+.sna-ic{width:30px;height:30px;object-fit:contain;display:block;transition:transform .18s cubic-bezier(.34,1.56,.64,1);filter:drop-shadow(0 3px 4px rgba(27,27,47,.18))}
+.sna-nav .sna-nav__item.is-on{color:#2D6A4F}
+.sna-nav .sna-nav__item.is-on .sna-ic{transform:translateY(-10px) scale(1.34);filter:drop-shadow(0 8px 10px rgba(45,106,79,.3))}
+.sna-nav .sna-nav__item.is-on::before{content:"";position:absolute;top:-2px;width:50px;height:50px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#EAF6EE,rgba(234,246,238,0));z-index:-1}
+/* Tombol Menu tengah (3D) */
+.sna-menu-chip{width:50px;height:50px;border-radius:18px;display:grid;place-items:center;transform:translateY(-14px);background:linear-gradient(160deg,#3C8F67,#215C43);box-shadow:0 10px 18px rgba(33,92,67,.4),inset 0 2px 3px rgba(255,255,255,.35),inset 0 -3px 5px rgba(0,0,0,.18);border:2px solid rgba(255,255,255,.5);transition:transform .18s cubic-bezier(.34,1.56,.64,1)}
+.sna-nav .sna-nav__menu:active .sna-menu-chip{transform:translateY(-14px) scale(.94)}
+html.sn-app-hub .sna-menu-chip{background:linear-gradient(160deg,#E98A2B,#D4531F)}
+html.sn-app-hub .sna-nav .sna-nav__menu .sna-nav__t{color:#D4531F}
+
+/* Bilah atas: logo asli + wordmark di Temukan */
+.sna-top__logo{flex:none;width:auto;height:30px;display:block}
+.sna-top__brand{flex:none;margin:0 0 0 3px;font:800 20px/1 "Plus Jakarta Sans",system-ui,sans-serif;color:#2D6A4F}
+.sna-top__sp{flex:1}
+
+/* Hub fasilitas (panel di antara bilah atas & menu bawah) */
+.sna-hub{display:none}
+html.sn-app .sna-hub.is-on{display:block;position:fixed;top:56px;left:0;right:0;bottom:calc(72px + env(safe-area-inset-bottom));z-index:9986;overflow-y:auto;-webkit-overflow-scrolling:touch;background:radial-gradient(130% 80% at 50% 0,#FCFBF4,#F3EEDC);box-sizing:border-box;padding:2px 18px 30px}
+.sna-hub__hd{display:flex;align-items:center;justify-content:space-between;padding:14px 2px 6px}
+.sna-hub__h{margin:0;font:800 22px/1.1 "Plus Jakarta Sans",system-ui,sans-serif;color:#1B1B2F}
+.sna-hub__x{all:unset;box-sizing:border-box;cursor:pointer;width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:#fff;border:1px solid #E3DCC2;color:#1B1B2F;font-size:20px}
+.sna-hub__gh{margin:16px 2px 10px;font:700 12px/1 Inter,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#A59B7C}
+.sna-hub__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px 10px}
+@media(max-width:360px){.sna-hub__grid{grid-template-columns:repeat(3,1fr)}}
+.sna-tile{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;text-decoration:none}
+.sna-tile__ic{width:64px;height:64px;border-radius:20px;display:grid;place-items:center;background:linear-gradient(160deg,#fff,#F3EFDF);box-shadow:0 6px 14px rgba(27,27,47,.1),inset 0 1px 0 rgba(255,255,255,.9),inset 0 -2px 4px rgba(170,150,90,.12);transition:transform .16s,box-shadow .16s}
+.sna-tile:active .sna-tile__ic{transform:translateY(2px) scale(.96);box-shadow:0 3px 8px rgba(27,27,47,.12)}
+.sna-tile__img{width:40px;height:40px;object-fit:contain;filter:drop-shadow(0 3px 4px rgba(27,27,47,.16))}
+.sna-tile__t{font:600 12px/1.2 Inter,system-ui,sans-serif;color:#45413A}
+.sna-tile.is-soon{cursor:default}
+.sna-tile.is-soon .sna-tile__ic{filter:grayscale(.55);opacity:.72}
+.sna-tile.is-soon .sna-tile__t{color:#9A927F}
+.sna-tile__soon{margin-top:-2px;font:700 9px/1 Inter,system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#C58A2A;background:#FBEED4;padding:2px 7px;border-radius:999px}
+
+/* =====================================================================
+   RESTYLE SEMUA HALAMAN APP-MODE — 15 Des 2026
+   Data tetap dari web; tampilan direskin jadi gaya 3D/premium.
+   Scope: html.sn-app (hanya aktif di mode aplikasi ?snapp=1)
+   ===================================================================== */
+
+/* ---- Permukaan & latar ---- */
+html.sn-app body{background:radial-gradient(135% 85% at 50% -5%,#FCFBF4 0%,#F4EFDD 55%,#EFE8D2 100%)!important}
+html.sn-app .sn-page-main,html.sn-app .pg-body,html.sn-app .sn-browse-wrap,
+html.sn-app .sn-dashboard,html.sn-app .sn-notifications-wrap,html.sn-app .sn-profile-page,
+html.sn-app .sn-pricing-page,html.sn-app .sn-edit-profile{max-width:680px;margin-left:auto;margin-right:auto}
+
+/* ---- Judul (Plus Jakarta Sans) ---- */
+html.sn-app h1,html.sn-app h2,html.sn-app .sn-section-header,
+html.sn-app .sn-member-name,html.sn-app .sn-conv-name,html.sn-app .sn-chat-partner-name,
+html.sn-app .sn-pricing-title,html.sn-app .sn-notif-title{
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif!important;
+  color:#1C2B24!important;letter-spacing:-.015em!important}
+
+/* ---- Kartu generik: glossy cream + shadow 3D lembut ---- */
+html.sn-app .sn-card,html.sn-app .sn-stat-card,html.sn-app .sn-profile-card,
+html.sn-app .sn-auth-card,html.sn-app .sn-preview-card,html.sn-app .sn-upgrade-cta-card,
+html.sn-app .sn-quick-action,html.sn-app .sn-pricing-card,html.sn-app .sn-pricing-faq-item,
+html.sn-app .sn-browse-sidebar-cta,html.sn-app .sn-incomplete-notice{
+  background:linear-gradient(162deg,#FFFFFF 0%,#FBF7EC 100%)!important;
+  border:1px solid #EFE7D2!important;border-radius:22px!important;
+  box-shadow:0 10px 24px -8px rgba(28,43,36,.16),0 2px 6px rgba(28,43,36,.05),inset 0 1px 0 rgba(255,255,255,.9)!important}
+
+/* ---- Tombol: pill + gradasi + shadow ---- */
+html.sn-app .sn-btn{border-radius:999px!important;font-weight:700!important;
+  font-family:"Plus Jakarta Sans",system-ui,sans-serif!important;letter-spacing:.01em;
+  transition:transform .15s ease,box-shadow .15s ease}
+html.sn-app .sn-btn:active{transform:translateY(1px)}
+html.sn-app .sn-btn--primary{background:linear-gradient(165deg,#3C8F67 0%,#215C43 100%)!important;
+  border:none!important;color:#fff!important;
+  box-shadow:0 10px 20px -6px rgba(33,92,67,.45),inset 0 1px 0 rgba(255,255,255,.28)!important}
+html.sn-app .sn-btn--accent,html.sn-app .sn-pricing-cta{background:linear-gradient(165deg,#F2905F 0%,#E05A33 100%)!important;
+  border:none!important;color:#fff!important;
+  box-shadow:0 10px 20px -6px rgba(231,111,81,.5),inset 0 1px 0 rgba(255,255,255,.3)!important}
+html.sn-app .sn-btn--outline{background:#fff!important;border:1.6px solid #2D6A4F!important;color:#2D6A4F!important;box-shadow:0 4px 10px rgba(28,43,36,.07)!important}
+html.sn-app .sn-btn--light,html.sn-app .sn-btn--ghost{background:#F4EFDD!important;border:1px solid #E7DFC6!important;color:#2D6A4F!important}
+html.sn-app .sn-btn--danger{background:linear-gradient(165deg,#E66A5A,#C94436)!important;border:none!important;color:#fff!important}
+
+/* ---- Input / form / filter ---- */
+html.sn-app input[type=text],html.sn-app input[type=email],html.sn-app input[type=password],
+html.sn-app input[type=number],html.sn-app input[type=search],html.sn-app input[type=tel],
+html.sn-app input[type=date],html.sn-app select,html.sn-app textarea,
+html.sn-app .sn-filter-input,html.sn-app .sn-filter-select,html.sn-app .sn-filter-age{
+  border-radius:14px!important;border:1.4px solid #E3DBC2!important;background:#FFFDF7!important;
+  font-family:Inter,system-ui,sans-serif}
+html.sn-app input:focus,html.sn-app select:focus,html.sn-app textarea:focus{
+  border-color:#2D6A4F!important;box-shadow:0 0 0 3px rgba(45,106,79,.15)!important;outline:none!important}
+html.sn-app .sn-filter-bar,html.sn-app .sn-filter-section{background:transparent!important;border:none!important}
+
+/* ---- Avatar: ring lembut ---- */
+html.sn-app .sn-avatar,html.sn-app .sn-conv-avatar{
+  box-shadow:0 4px 12px rgba(28,43,36,.18),0 0 0 3px #fff,0 0 0 5px #E3EFE8!important}
+
+/* ---- Badge: pill brand ---- */
+html.sn-app .sn-badge{border-radius:999px!important;font-weight:700!important;
+  font-size:11px!important;padding:3px 11px!important;letter-spacing:.02em}
+html.sn-app .sn-badge--paid,html.sn-app .sn-badge--premium,html.sn-app .sn-pricing-badge--gold{
+  background:linear-gradient(160deg,#F7E4B2,#E7C063)!important;color:#5B430E!important;border:none!important}
+html.sn-app .sn-badge--verified{background:#E3EFE8!important;color:#215C43!important;border:none!important}
+html.sn-app .sn-badge--free{background:#EEE8D4!important;color:#897F55!important;border:none!important}
+html.sn-app .sn-online-badge{box-shadow:0 0 0 2px #fff}
+
+/* ---- Tertarik / browse: grid 2 kolom kartu 3D ---- */
+html.sn-app .sn-member-grid,html.sn-app .sn-member-grid--page{
+  grid-template-columns:repeat(2,1fr)!important;gap:14px!important}
+html.sn-app .sn-member-card{
+  background:linear-gradient(162deg,#FFFFFF,#FBF7EC)!important;border:1px solid #EFE7D2!important;
+  border-radius:22px!important;overflow:hidden!important;
+  box-shadow:0 12px 26px -10px rgba(28,43,36,.22),inset 0 1px 0 rgba(255,255,255,.9)!important;
+  transition:transform .18s ease,box-shadow .18s ease}
+html.sn-app .sn-member-card:active{transform:scale(.98)}
+html.sn-app .sn-member-photo{border-radius:0!important}
+html.sn-app .sn-member-info{padding:12px 13px 14px!important}
+html.sn-app .sn-browse-page-header{text-align:center}
+
+/* ---- Dashboard (Saya): quick-action & stat jadi tile 3D ---- */
+html.sn-app .sn-quick-actions{gap:12px!important}
+html.sn-app .sn-quick-action{border-radius:20px!important;padding:16px 12px!important;text-align:center}
+html.sn-app .sn-quick-action:active{transform:translateY(1px)}
+html.sn-app .sn-stat-card{border-radius:20px!important;padding:16px!important}
+
+/* ---- Profil: hero hijau membulat ---- */
+html.sn-app .sn-profile-hero{
+  background:linear-gradient(165deg,#2D6A4F 0%,#1D4A35 100%)!important;color:#fff!important;
+  border-radius:0 0 30px 30px!important;box-shadow:0 14px 30px -12px rgba(29,74,53,.5)!important}
+html.sn-app .sn-profile-hero h1,html.sn-app .sn-profile-hero h2{color:#fff!important}
+html.sn-app .sn-profile-card{border-radius:20px!important}
+
+/* ---- Notifikasi: item kartu + aksen ---- */
+html.sn-app .sn-notif-list{display:flex;flex-direction:column;gap:10px}
+html.sn-app .sn-notif-item{
+  background:linear-gradient(162deg,#FFFFFF,#FBF7EC)!important;border:1px solid #EFE7D2!important;
+  border-radius:16px!important;padding:13px 14px!important;
+  box-shadow:0 6px 16px -8px rgba(28,43,36,.14)!important}
+html.sn-app .sn-notif-item.sn-notif-unread{border-left:4px solid #2D6A4F!important;background:linear-gradient(162deg,#FFFFFF,#F2F8F4)!important}
+html.sn-app .sn-notif-icon{filter:drop-shadow(0 3px 5px rgba(28,43,36,.15))}
+
+/* ---- Login / daftar (Masuk): fokus kartu form ---- */
+html.sn-app .sn-auth-card{border-radius:26px!important;max-width:440px;margin:10px auto!important}
+html.sn-app .sn-auth-stat{background:#F4EFDD!important;border-radius:14px!important}
+
+/* ---- Harga / upgrade: kartu premium ---- */
+html.sn-app .sn-pricing-card--premium{
+  border:1.5px solid #E7C063!important;
+  box-shadow:0 18px 40px -14px rgba(201,138,42,.4),inset 0 1px 0 rgba(255,255,255,.9)!important}
+html.sn-app .sn-pricing-amount,html.sn-app .sn-pricing-price{font-family:"Plus Jakarta Sans",system-ui,sans-serif!important;color:#1C2B24!important}
+
+/* ---- Empty state / skeleton / pagination ---- */
+html.sn-app .sn-empty-state{background:transparent!important}
+html.sn-app .sn-empty-icon{filter:drop-shadow(0 5px 8px rgba(28,43,36,.14))}
+html.sn-app .sn-page-btn{border-radius:12px!important;border:1px solid #E3DBC2!important;background:#fff!important;font-weight:600}
+html.sn-app .sn-page-btn.is-active,html.sn-app .sn-page-btn[aria-current]{background:#2D6A4F!important;color:#fff!important;border-color:#2D6A4F!important}
+
+/* ---- Alert / toast ---- */
+html.sn-app .sn-alert{border-radius:14px!important}
+html.sn-app .sn-alert--success{background:#E3EFE8!important;color:#1D4A35!important;border:1px solid #BFE0CE!important}
+html.sn-app .sn-alert--error{background:#FBE7E1!important;color:#A23A29!important;border:1px solid #F3C9BE!important}
+
+/* ---- Fallback kontainer tak dikenal (assessment/QSM, AI coach, blog) ---- */
+html.sn-app .pg-card,html.sn-app .qsm-container,html.sn-app .quiz_section,
+html.sn-app article.post,html.sn-app .entry-content{
+  background:linear-gradient(162deg,#FFFFFF,#FBF7EC)!important;border:1px solid #EFE7D2!important;
+  border-radius:20px!important;box-shadow:0 8px 20px -8px rgba(28,43,36,.14)!important;
+  padding:18px!important;margin-bottom:14px}
