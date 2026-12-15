@@ -50,17 +50,8 @@ css+='.sn-sw-about{margin:10px 0 0;font:500 14px/1.45 Inter,system-ui,sans-serif
 +'.sn-sw-ready .fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#95D5B2,#52B788)}';
 var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
 var D=root.dataset,guest=D.guest==='1',still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-var items=src.map(function(c){var d=c.dataset;return{id:d.swId,name:d.swName,age:d.swAge,city:d.swCity,edu:d.swEdu,photo:d.swPhoto,blur:d.swBlur==='1',prem:d.swPrem==='1',url:d.swUrl}});
+var items=src.map(function(c){var d=c.dataset;return{id:d.swId,name:d.swName,age:d.swAge,city:d.swCity,edu:d.swEdu,photo:d.swPhoto,blur:d.swBlur==='1',prem:d.swPrem==='1',url:d.swUrl,about:d.swAbout||'',pct:parseInt(d.swPct||'0',10)}});
 var idx=0,mq=matchMedia('(max-width: 768px)'),KEY='sn_jelajah_view';
-var META={};
-function loadMeta(){
- if(!window.SN_SWIPE_META||!items.length)return;
- var ids=items.map(function(m){return m.id}).filter(Boolean);
- if(!ids.length)return;
- var qp='action=sn_swipe_meta&n='+encodeURIComponent(SN_SWIPE_META.nonce)+ids.map(function(i){return '&ids%5B%5D='+encodeURIComponent(i)}).join('');
- fetch(SN_SWIPE_META.url,{method:'POST',credentials:'include',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:qp})
-  .then(function(r){return r.json()}).then(function(j){if(j&&j.success&&j.data){META=j.data;render()}}).catch(function(){});
-}
 function pref(v){try{if(v){localStorage.setItem(KEY,v)}else{return localStorage.getItem(KEY)}}catch(e){return null}}
 function el(t,c,txt){var e=document.createElement(t);if(c)e.className=c;if(txt!=null)e.textContent=txt;return e}
 function ic(n){var i=el('i','ti '+n);i.setAttribute('aria-hidden','true');return i}
@@ -87,9 +78,8 @@ if(m.photo&&m.blur){var l=el('span','sn-sw-lock');l.appendChild(ic('ti-lock'));l
 var info=el('div','sn-sw-info');var h=el('h3',null,m.name+(m.age?', '+m.age:''));if(m.prem){h.appendChild(el('span','sn-sw-prem','Premium'))}info.appendChild(h);
 if(m.city){var p=el('p');p.appendChild(ic('ti-map-pin'));p.appendChild(document.createTextNode(m.city));info.appendChild(p)}
 if(m.edu){var q=el('p');q.appendChild(ic('ti-school'));q.appendChild(document.createTextNode(m.edu));info.appendChild(q)}
-var _mt=META[m.id];
-if(_mt&&_mt.about){info.appendChild(el('div','sn-sw-about',_mt.about))}
-if(_mt&&_mt.pct){var rd=el('div','sn-sw-ready');var lab=el('span','lab');lab.appendChild(ic('ti-rosette-discount-check'));lab.appendChild(document.createTextNode('Profil '+_mt.pct+'%'));var bar=el('span','bar');var fl=el('span','fill');fl.style.width=_mt.pct+'%';bar.appendChild(fl);rd.appendChild(lab);rd.appendChild(bar);info.appendChild(rd)}
+if(m.about){info.appendChild(el('div','sn-sw-about',m.about))}
+if(m.pct){var rd=el('div','sn-sw-ready');var lab=el('span','lab');lab.appendChild(ic('ti-rosette-discount-check'));lab.appendChild(document.createTextNode('Profil '+m.pct+'%'));var bar=el('span','bar');var fl=el('span','fill');fl.style.width=m.pct+'%';bar.appendChild(fl);rd.appendChild(lab);rd.appendChild(bar);info.appendChild(rd)}
 c.appendChild(info);c.appendChild(el('span','sn-sw-st sn-sw-st--yes','MINAT'));c.appendChild(el('span','sn-sw-st sn-sw-st--no','LEWATI'));return c}
 function render(){deck.innerHTML='';if(idx>=items.length){var e=el('div','sn-sw-end');e.appendChild(el('b',null,'Semua sudah kamu lihat'));e.appendChild(el('span',null,'Ubah filter untuk menemukan member lain, atau lihat lagi dalam bentuk daftar.'));
 var f=el('button',null,'Ubah filter');f.type='button';f.addEventListener('click',function(){var fb=document.querySelector('.sn-filter-bar');if(fb){fb.scrollIntoView({behavior:still?'auto':'smooth',block:'start'})}});
@@ -114,5 +104,5 @@ bNo.addEventListener('click',pass);bYes.addEventListener('click',like);bInfo.add
 deck.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();like()}else if(e.key==='ArrowLeft'){e.preventDefault();pass()}else if(e.key==='Enter'){var m=items[idx];if(m)location.href=m.url}});
 function mode(){var v=pref()||'swipe';var sw=mq.matches&&v==='swipe';root.hidden=!sw;grid.style.display=sw?'none':'';bSw.setAttribute('aria-pressed',sw?'true':'false');bLi.setAttribute('aria-pressed',sw?'false':'true')}
 if(mq.addEventListener){mq.addEventListener('change',mode)}
-render();mode();loadMeta();
+render();mode();
 })();
