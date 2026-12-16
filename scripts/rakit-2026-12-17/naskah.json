@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Pasangan bukan penyembuh lukamu",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "KENYATAAN YANG KURANG NYAMAN",
+    "lc": "o",
+    "head": "Pasangan *tidak bisa* menyembuhkan semua lukamu.",
+    "sub": "",
+    "pose": "hijab-02",
+    "dur": 4.5,
+    "vo": "Ada kenyataan yang kurang nyaman, pasangan tidak bisa menyembuhkan semua lukamu."
+   },
+   {
+    "t": "s",
+    "label": "HARAPAN YANG SERING MUNCUL",
+    "lc": "g",
+    "head": "Setelah menikah, rasa tidak aman *hilang sendiri?*",
+    "sub": "",
+    "pose": "pria-05",
+    "dur": 4.5,
+    "vo": "Banyak dari kita berharap, setelah menikah, rasa tidak aman akan hilang sendiri."
+   },
+   {
+    "t": "b",
+    "id": 203251,
+    "txt": "Luka lama sering ikut terbawa,\nmuncul di saat tak terduga",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Padahal luka lama sering ikut terbawa, dan muncul di saat yang tidak terduga."
+   },
+   {
+    "t": "s",
+    "label": "PASANGAN BISA MENEMANI",
+    "lc": "m",
+    "head": "Tapi proses sembuhnya *tetap tugasmu juga.*",
+    "sub": "",
+    "pose": "wanita-02",
+    "dur": 4.5,
+    "vo": "Pasangan bisa menemanimu, tapi proses sembuhnya tetap tugasmu juga."
+   },
+   {
+    "t": "s",
+    "label": "KABAR BAIKNYA",
+    "lc": "o",
+    "head": "Kamu tidak perlu *sempurna* untuk mulai berbenah.",
+    "sub": "",
+    "pose": "hijab-06",
+    "dur": 4.5,
+    "vo": "Kabar baiknya, kamu tidak perlu sempurna untuk mulai berbenah."
+   },
+   {
+    "t": "b",
+    "id": 180,
+    "txt": "Kenali apa yang membuatmu takut,\nceritakan pada orang yang tepat",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Kenali apa yang masih membuatmu takut, lalu ceritakan pelan-pelan pada orang yang tepat."
+   },
+   {
+    "t": "s",
+    "label": "LANGKAH YANG BAIK",
+    "lc": "g",
+    "head": "Mengenal dirimu dulu, *sebelum menikah.*",
+    "sub": "",
+    "pose": "kacamata-02",
+    "dur": 4.5,
+    "vo": "Mengenal dirimu dulu adalah langkah yang baik sebelum menikah."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI DIRIMU",
+    "lc": "o",
+    "head": "Mulai *mengenal dirimu.*",
+    "sub": "Di siapnikah.id",
+    "pose": "wanita-03",
+    "dur": 4.5,
+    "btn": "Kenali Dirimu",
+    "vo": "Mulai mengenal dirimu di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Orang tuamu dulu juga pemula",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Suami istri baru, *sama-sama bingung memulai.*",
+    "sub": "",
+    "pose": "pria-06",
+    "dur": 4.5,
+    "vo": "Bayangkan sepasang suami istri baru, yang sama-sama bingung memulai rumah tangga."
+   },
+   {
+    "t": "s",
+    "label": "SEBELUM TERLIHAT KUAT",
+    "lc": "g",
+    "head": "Mereka dulu pasangan baru yang *belajar dari nol.*",
+    "sub": "",
+    "pose": "kacamata-01",
+    "dur": 4.5,
+    "vo": "Sebelum jadi orang tua yang terlihat kuat, mereka adalah pasangan baru yang belajar dari nol."
+   },
+   {
+    "t": "s",
+    "label": "SEORANG IBU",
+    "lc": "m",
+    "head": "Dulu sering *menangis diam-diam* di dapur.",
+    "sub": "Karena belum paham cara menghadapi masalah.",
+    "pose": "hijab-02",
+    "dur": 4.5,
+    "vo": "Bayangkan seorang ibu yang dulu sering menangis diam-diam di dapur, karena belum paham cara menghadapi masalah."
+   },
+   {
+    "t": "b",
+    "id": 224827,
+    "txt": "Seorang ayah yang dulu pulang larut,\nhanya supaya keluarganya cukup",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Dan seorang ayah yang dulu pulang larut, hanya supaya keluarganya cukup."
+   },
+   {
+    "t": "s",
+    "label": "TIDAK SEMPURNA",
+    "lc": "o",
+    "head": "Tapi mereka *bertahan dan terus belajar.*",
+    "sub": "",
+    "pose": "hijab-01",
+    "dur": 4.5,
+    "vo": "Mereka tidak sempurna, tapi mereka bertahan dan terus belajar."
+   },
+   {
+    "t": "b",
+    "id": 212511,
+    "txt": "Ada hal yang tak sempat\nmereka ajarkan dengan kata-kata",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Mungkin ada hal yang tidak sempat mereka ajarkan dengan kata-kata."
+   },
+   {
+    "t": "s",
+    "label": "SEBELUM MENYUSUL LANGKAH MEREKA",
+    "lc": "g",
+    "head": "Ucapkan *terima kasih* pada orang tuamu.",
+    "sub": "",
+    "pose": "wanita-05",
+    "dur": 4.5,
+    "vo": "Jadi kalau kamu bersiap menikah, ucapkan terima kasih pada orang tuamu, sebelum kamu menyusul langkah mereka."
+   },
+   {
+    "t": "c",
+    "label": "BAGIKAN KE ORANG TUAMU",
+    "lc": "o",
+    "head": "Siapkan *dirimu.*",
+    "sub": "Di siapnikah.id",
+    "pose": "pria-08",
+    "dur": 4.5,
+    "btn": "Cek kesiapanmu",
+    "vo": "Bagikan ini ke orang tuamu, dan siapkan dirimu di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
