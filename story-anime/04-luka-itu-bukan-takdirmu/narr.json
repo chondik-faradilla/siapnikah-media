@@ -1,0 +1,158 @@
+[
+ {
+  "t": 0.4,
+  "who": "V",
+  "text": "Arya dan Laras. Dua orang yang takut salah melangkah ke pernikahan.",
+  "dur": 4.575
+ },
+ {
+  "t": 5.7,
+  "who": "V",
+  "text": "Arya berusia dua belas tahun, saat orang tuanya berpisah.",
+  "dur": 3.975
+ },
+ {
+  "t": 10.4,
+  "who": "V",
+  "text": "Kini ia tiga puluh. Setiap ditanya soal menikah, ia mundur.",
+  "dur": 4.9
+ },
+ {
+  "t": 16.1,
+  "who": "R",
+  "text": "Aku takut jadi seperti ayahku.",
+  "dur": 2.618
+ },
+ {
+  "t": 20.5,
+  "who": "V",
+  "text": "Laras, di setiap acara keluarga, selalu ditanya hal yang sama.",
+  "dur": 4.645
+ },
+ {
+  "t": 25.49,
+  "who": "T",
+  "text": "Laras, kapan menikah?",
+  "say": "Laras... kapan menikah?",
+  "dur": 1.351
+ },
+ {
+  "t": 27.8,
+  "who": "V",
+  "text": "Ia lelah. Tapi tak mau asal memilih.",
+  "dur": 2.813
+ },
+ {
+  "t": 30.96,
+  "who": "N",
+  "text": "Aku mau menikah karena siap, bukan karena didesak.",
+  "dur": 3.799
+ },
+ {
+  "t": 35.5,
+  "who": "V",
+  "text": "Malam itu, Arya membuka Ruang Bicara di siapnikah.id.",
+  "say": "Malam itu, Arya membuka Ruang Bicara, di siap nikah dot i d.",
+  "dur": 4.611
+ },
+ {
+  "t": 40.46,
+  "who": "V",
+  "text": "Jawabannya sederhana: luka orang tuamu bukan takdirmu.",
+  "dur": 3.929
+ },
+ {
+  "t": 45.1,
+  "who": "V",
+  "text": "Lalu Arya dan Laras mengisi Cermin Diri Pranikah. Delapan pilar kesiapan.",
+  "dur": 5.343
+ },
+ {
+  "t": 51.2,
+  "who": "V",
+  "text": "Hasilnya jujur. Ada kekuatan, ada yang perlu dilatih.",
+  "dur": 4.04,
+  "say": "Hasil nya jujur. Ada kekuatan, ada yang perlu dilatih.",
+  "rate": "+6%"
+ },
+ {
+  "t": 55.74,
+  "who": "V",
+  "text": "Arya belajar bicara saat marah, bukan diam lalu pergi.",
+  "dur": 3.853,
+  "say": "Arya belajar bicara saat marah, bukan diam, lalu pergi.",
+  "rate": "+12%"
+ },
+ {
+  "t": 60.25,
+  "who": "V",
+  "text": "Luka lama bukan takdir. Kesiapan bisa dibangun.",
+  "dur": 3.715
+ },
+ {
+  "t": 64.7,
+  "who": "V",
+  "text": "Untuk pertama kalinya, Arya bercerita pada ibunya.",
+  "dur": 3.51
+ },
+ {
+  "t": 68.56,
+  "who": "I",
+  "text": "Kamu bukan ayahmu, Nak.",
+  "rate": "-12%",
+  "dur": 2.172
+ },
+ {
+  "t": 71.5,
+  "who": "V",
+  "text": "Laras pun menjawab dengan tenang.",
+  "dur": 1.924
+ },
+ {
+  "t": 73.77,
+  "who": "N",
+  "text": "Insyaallah, saat sudah siap, Tante.",
+  "say": "Insya Allah, saat sudah siap, Tante.",
+  "dur": 3.449
+ },
+ {
+  "t": 78.0,
+  "who": "V",
+  "text": "Di CV taaruf, Arya menulis jujur tentang keluarganya.",
+  "say": "Di C V taaruf, Arya menulis jujur tentang keluarganya.",
+  "dur": 3.973
+ },
+ {
+  "t": 82.7,
+  "who": "V",
+  "text": "Laras membacanya. Lalu, saling tertarik.",
+  "dur": 3.643,
+  "say": "Laraas membaca nya. Lalu, saling tertarik."
+ },
+ {
+  "t": 87.1,
+  "who": "V",
+  "text": "Taaruf pertama, ditemani ayah Laras.",
+  "dur": 2.934
+ },
+ {
+  "t": 90.33,
+  "who": "R",
+  "text": "Assalamualaikum.",
+  "dur": 0.977
+ },
+ {
+  "t": 91.61,
+  "who": "N",
+  "text": "Waalaikumsalam.",
+  "dur": 1.292
+ },
+ {
+  "t": 93.6,
+  "who": "V",
+  "text": "siapnikah.id. Bukan cari jodoh. Tapi siap untuk yang tepat.",
+  "say": "siap nikah dot i d. Bukan cari jodoh. Tapi siap, untuk yang tepat.",
+  "nosub": true,
+  "dur": 5.821
+ }
+]
