@@ -1,0 +1,44 @@
+{
+ "a": {
+  "judul": "Surat untuk hati yang masih pulih",
+  "blocks": [
+   {"t": "s", "label": "SURAT UNTUKMU", "lc": "o", "head": "Untuk kamu yang *takut mencoba lagi.*", "sub": "", "pose": "hijab-02", "dur": 4.5,
+    "vo": "Kepada kamu yang pernah patah hati dan sekarang takut mencoba lagi."},
+   {"t": "s", "label": "AKU TAHU", "lc": "g", "head": "Kamu lelah bilang *\"aku baik-baik saja.\"*", "sub": "", "pose": "wanita-02", "dur": 4.5,
+    "vo": "Aku tahu, kamu sudah lelah menjelaskan pada orang-orang bahwa kamu baik-baik saja."},
+   {"t": "b", "id": 237249, "txt": "Tidak apa-apa kalau hatimu\nmasih berjalan pelan", "dur": 4.0, "x": 0.3,
+    "vo": "Tidak apa-apa kalau hatimu masih berjalan pelan."},
+   {"t": "s", "label": "INGAT INI", "lc": "m", "head": "Kamu *tetap layak* dicintai.", "sub": "Pengalaman itu bukan buktinya.", "pose": "hijab-06", "dur": 4.5,
+    "vo": "Pengalaman itu bukan tanda bahwa kamu tidak layak dicintai."},
+   {"t": "s", "label": "MUNGKIN ITU PELAJARAN", "lc": "o", "head": "Tentang apa yang *kamu butuhkan,* dan apa yang tidak.", "sub": "", "pose": "kacamata-02", "dur": 4.5,
+    "vo": "Mungkin itu hanya pelajaran tentang apa yang kamu butuhkan, dan apa yang tidak."},
+   {"t": "s", "label": "PELAN-PELAN SAJA", "lc": "g", "head": "Jangan buru-buru, tapi *jangan menutup hati selamanya.*", "sub": "", "pose": "pria-05", "dur": 4.5,
+    "vo": "Jangan buru-buru membuka hati, tapi jangan juga menutupnya selamanya."},
+   {"t": "b", "id": 138481, "txt": "Temukan ketenangan dulu,\nsebelum menemukan seseorang", "dur": 4.0, "x": 0.62,
+    "vo": "Semoga kamu menemukan ketenangan dulu, sebelum menemukan seseorang."},
+   {"t": "c", "label": "KIRIM KE TEMANMU", "lc": "o", "head": "Untuk temanmu *yang sedang pulih.*", "sub": "Dari kami di siapnikah.id", "pose": "wanita-03", "dur": 4.5, "btn": "Kenali Dirimu",
+    "vo": "Kirim ini ke temanmu yang sedang pulih, dari kami di siapnikah titik id."}
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Kenapa pernikahan orang lain membuat kita ragu?",
+  "blocks": [
+   {"t": "s", "label": "PERNAH MERASA BEGINI?", "lc": "o", "head": "Lihat foto nikah orang, *malah ragu pada diri sendiri?*", "sub": "", "pose": "kacamata-01", "dur": 4.5,
+    "vo": "Kenapa melihat foto pernikahan orang lain malah membuat kita ragu pada diri sendiri?"},
+   {"t": "s", "label": "SALAH SATU ALASANNYA", "lc": "g", "head": "Hidup kita yang apa adanya vs *potongan terbaik* hidup orang lain.", "sub": "", "pose": "pria-06", "dur": 4.5,
+    "vo": "Salah satunya, kita sering membandingkan hidup kita yang apa adanya dengan potongan terbaik hidup orang lain."},
+   {"t": "b", "id": 189020, "txt": "Yang kita lihat hanya hari paling indah,\nbukan percakapan sulit di belakangnya", "dur": 4.0, "x": 0.5,
+    "vo": "Yang kita lihat hanya hari paling indah, bukan percakapan sulit di belakangnya."},
+   {"t": "s", "label": "PADAHAL", "lc": "m", "head": "Rumah tangga yang kuat *jarang terlihat dari unggahan.*", "sub": "", "pose": "hijab-01", "dur": 4.5,
+    "vo": "Padahal rumah tangga yang kuat jarang terlihat dari unggahan."},
+   {"t": "b", "id": 177254, "txt": "Ia terlihat dari cara dua orang\nsaling menopang di hari yang biasa", "dur": 4.0, "x": 0.5,
+    "vo": "Ia terlihat dari cara dua orang saling menopang di hari yang biasa."},
+   {"t": "s", "label": "SEBELUM MEMBANDINGKAN", "lc": "g", "head": "Tanyakan: *apa yang sebenarnya aku butuhkan?*", "sub": "", "pose": "wanita-05", "dur": 4.5,
+    "vo": "Jadi sebelum membandingkan, tanyakan, apa yang sebenarnya aku butuhkan?"},
+   {"t": "c", "label": "MULAI MENJAWABNYA", "lc": "o", "head": "Kenali *kebutuhanmu.*", "sub": "Di siapnikah.id", "pose": "hijab-05", "dur": 4.5, "btn": "Cek kesiapanmu",
+    "vo": "Mulai menjawabnya di siapnikah titik id."}
+  ],
+  "pool": []
+ }
+}
