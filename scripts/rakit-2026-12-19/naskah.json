@@ -1,0 +1,42 @@
+{
+ "a": {
+  "judul": "Ayat tentang ketenangan di dalam rumah",
+  "blocks": [
+   {"t": "s", "label": "QS. AR-RUM: 21", "lc": "o", "head": "Satu ayat tentang *pasangan.*", "sub": "", "pose": "hijab-02", "dur": 4.5,
+    "vo": "Surah Ar-Rum ayat dua puluh satu berbicara tentang pasangan."},
+   {"t": "s", "label": "DI SANA TERTULIS", "lc": "g", "head": "Pasangan diciptakan *dari kalian sendiri.*", "sub": "Salah satu tanda kebesaran-Nya.", "pose": "wanita-02", "dur": 6.5,
+    "vo": "Di sana tertulis, salah satu tanda kebesaran-Nya adalah Dia menciptakan pasangan dari kalian sendiri."},
+   {"t": "b", "id": 261978, "txt": "Supaya kalian merasa\ntenteram kepadanya", "dur": 3.8, "x": 0.5,
+    "vo": "Tujuannya, supaya kalian merasa tenteram kepadanya."},
+   {"t": "s", "label": "LALU", "lc": "m", "head": "Di antara kalian: *kasih dan sayang.*", "sub": "", "pose": "hijab-06", "dur": 4.3,
+    "vo": "Dan Dia menjadikan di antara kalian rasa kasih dan sayang."},
+   {"t": "b", "id": 130073, "txt": "Tanda-tanda bagi\nkaum yang berpikir", "dur": 5.4, "x": 0.5,
+    "vo": "Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berpikir."},
+   {"t": "c", "label": "MULAI DARI DIRIMU", "lc": "o", "head": "Siapkan *dirimu.*", "sub": "Di siapnikah.id", "pose": "hijab-05", "dur": 4.5, "btn": "Cek kesiapanmu",
+    "vo": "Siapkan dirimu di siapnikah titik id."}
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Kenapa bertengkar soal hal sepele?",
+  "blocks": [
+   {"t": "s", "label": "PERNAH BEGINI?", "lc": "o", "head": "Bertengkar karena *handuk basah di kasur?*", "sub": "", "pose": "kacamata-01", "dur": 5.5,
+    "vo": "Kenapa dua orang yang saling sayang bisa bertengkar hanya karena handuk basah di kasur?"},
+   {"t": "s", "label": "PERTANYAANNYA", "lc": "g", "head": "Benarkah masalahnya *ada di handuk?*", "sub": "", "pose": "pria-06", "dur": 2.8,
+    "vo": "Apakah benar masalahnya ada di handuk?"},
+   {"t": "s", "label": "JAWABANNYA", "lc": "m", "head": "Mungkin *bukan.*", "sub": "", "pose": "wanita-05", "dur": 1.6,
+    "vo": "Mungkin bukan."},
+   {"t": "s", "label": "DI BALIK HAL SEPELE", "lc": "o", "head": "Ada rasa *yang belum terucap.*", "sub": "Merasa tidak dihargai, atau tidak didengar.", "pose": "hijab-01", "dur": 7.4,
+    "vo": "Adakah rasa yang belum terucap di balik hal sepele, seperti merasa tidak dihargai atau tidak didengar?"},
+   {"t": "b", "id": 203252, "txt": "Handuk itu mungkin hanya pintu masuk\nbagi perasaan yang lebih dalam", "dur": 4.8, "x": 0.5,
+    "vo": "Bisa jadi handuk itu hanya pintu masuk bagi perasaan yang lebih dalam."},
+   {"t": "s", "label": "SAAT EMOSI NAIK", "lc": "g", "head": "Tanya dirimu: *sebenarnya aku sedang butuh apa?*", "sub": "", "pose": "pria-05", "dur": 7.3,
+    "vo": "Jadi saat emosi naik, coba tanyakan pada dirimu, sebenarnya aku sedang butuh apa?"},
+   {"t": "b", "id": 152798, "txt": "Sampaikan kebutuhannya,\nbukan hanya kesalnya", "dur": 4.5, "x": 0.5,
+    "vo": "Lalu sampaikan kebutuhan itu, bukan hanya kesalnya."},
+   {"t": "c", "label": "LATIH CARA BICARAMU", "lc": "o", "head": "Latih *cara bicaramu.*", "sub": "Di siapnikah.id", "pose": "hijab-03", "dur": 4.5, "btn": "Cek kesiapanmu",
+    "vo": "Latih cara bicaramu di siapnikah titik id."}
+  ],
+  "pool": []
+ }
+}
