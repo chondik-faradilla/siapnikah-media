@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Bertengkarlah dengan cara yang baik",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "NASIHAT UMUMNYA",
+    "lc": "o",
+    "head": "Jangan bertengkar *dengan pasangan.*",
+    "sub": "",
+    "pose": "pria-02",
+    "dur": 4.5,
+    "vo": "Nasihat umumnya, jangan bertengkar dengan pasangan."
+   },
+   {
+    "t": "s",
+    "label": "NASIHAT YANG LEBIH JUJUR",
+    "lc": "g",
+    "head": "Belajarlah bertengkar *dengan cara yang baik.*",
+    "sub": "",
+    "pose": "hijab-08",
+    "dur": 5.3,
+    "vo": "Tapi nasihat yang lebih jujur, belajarlah bertengkar dengan cara yang baik."
+   },
+   {
+    "t": "b",
+    "id": 212512,
+    "txt": "Perbedaan pendapat\nitu wajar",
+    "dur": 6.5,
+    "x": 0.5,
+    "vo": "Perbedaan pendapat itu wajar, karena setiap orang membawa kebiasaan yang berbeda."
+   },
+   {
+    "t": "s",
+    "label": "YANG BISA KALIAN PILIH",
+    "lc": "m",
+    "head": "Apa yang dilakukan *sesudahnya.*",
+    "sub": "",
+    "pose": "wanita-03",
+    "dur": 4.4,
+    "vo": "Yang bisa kalian pilih adalah apa yang dilakukan sesudahnya."
+   },
+   {
+    "t": "s",
+    "label": "APAKAH KALIAN",
+    "lc": "o",
+    "head": "Saling menyalahkan, atau *bersama mencari jalan keluar?*",
+    "sub": "",
+    "pose": "pria-04",
+    "dur": 5.0,
+    "vo": "Apakah kalian saling menyalahkan, atau bersama mencari jalan keluar?"
+   },
+   {
+    "t": "b",
+    "id": 34258,
+    "txt": "Membahas masalahnya,\nbukan menyerang orangnya",
+    "dur": 4.9,
+    "x": 0.5,
+    "vo": "Mulailah dengan membahas masalahnya, bukan menyerang orangnya."
+   },
+   {
+    "t": "s",
+    "label": "DAN BERANILAH",
+    "lc": "g",
+    "head": "Mengucapkan maaf *lebih dulu.*",
+    "sub": "Tanpa menunggu siapa yang paling benar.",
+    "pose": "hijab-05",
+    "dur": 5.8,
+    "vo": "Dan beranilah mengucapkan maaf lebih dulu, tanpa menunggu siapa yang paling benar."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI SEKARANG",
+    "lc": "o",
+    "head": "Siapkan *caramu berdiskusi.*",
+    "sub": "Di siapnikah.id",
+    "pose": "hijab-03",
+    "dur": 4.5,
+    "btn": "Cek kesiapanmu",
+    "vo": "Siapkan caramu berdiskusi di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Senyum di tengah acara keluarga",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "DI ACARA KELUARGA",
+    "lc": "o",
+    "head": "Tiba-tiba ada yang bertanya, *kapan menikah?*",
+    "sub": "",
+    "pose": "hijab-01",
+    "dur": 5.5,
+    "vo": "Bayangkan kamu duduk di acara keluarga, dan tiba-tiba ada yang bertanya, kapan menikah?"
+   },
+   {
+    "t": "s",
+    "label": "KAMU TERSENYUM",
+    "lc": "g",
+    "head": "Padahal dalam hati *mungkin terasa sesak.*",
+    "sub": "",
+    "pose": "wanita-01",
+    "dur": 4.0,
+    "vo": "Kamu tersenyum, padahal dalam hati mungkin terasa sesak."
+   },
+   {
+    "t": "b",
+    "id": 172686,
+    "txt": "Orang yang bertanya biasanya\ntidak bermaksud melukai",
+    "dur": 4.0,
+    "x": 0.5,
+    "vo": "Orang yang bertanya biasanya tidak bermaksud melukai."
+   },
+   {
+    "t": "s",
+    "label": "TAPI MEREKA TIDAK TAHU",
+    "lc": "m",
+    "head": "Kamu sedang berjuang *dengan banyak hal.*",
+    "sub": "Yang tidak kamu ceritakan.",
+    "pose": "kacamata-02",
+    "dur": 5.5,
+    "vo": "Tapi mereka tidak tahu, kamu sedang berjuang dengan banyak hal yang tidak kamu ceritakan."
+   },
+   {
+    "t": "b",
+    "id": 175741,
+    "txt": "Soal pekerjaan, soal keluarga,\natau soal hati yang belum yakin",
+    "dur": 5.0,
+    "x": 0.5,
+    "vo": "Mungkin soal pekerjaan, soal keluarga, atau soal hati yang belum yakin."
+   },
+   {
+    "t": "s",
+    "label": "TIDAK PERLU PANJANG",
+    "lc": "g",
+    "head": "Kamu tidak harus *menjawab dengan panjang.*",
+    "sub": "",
+    "pose": "hijab-06",
+    "dur": 3.5,
+    "vo": "Kamu tidak harus menjawab dengan panjang."
+   },
+   {
+    "t": "s",
+    "label": "CUKUP KATAKAN",
+    "lc": "o",
+    "head": "*Doakan saja ya.*",
+    "sub": "Dan itu sudah cukup.",
+    "pose": "wanita-05",
+    "dur": 4.0,
+    "vo": "Cukup katakan, doakan saja ya, dan itu sudah cukup."
+   },
+   {
+    "t": "c",
+    "label": "KAMU BERHAK",
+    "lc": "o",
+    "head": "Menikah di waktu *yang siap untukmu.*",
+    "sub": "Mulai bersiap di siapnikah.id",
+    "pose": "hijab-02",
+    "dur": 6.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Kamu berhak menikah di waktu yang siap untukmu, mulai bersiap di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
