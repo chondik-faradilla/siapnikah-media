@@ -1,0 +1,44 @@
+{
+ "a": {
+  "judul": "Rumah yang ditonton anak-anak",
+  "blocks": [
+   {"t": "s", "label": "KELAK", "lc": "o", "head": "Ada anak kecil yang belajar menikah *dari rumahmu.*", "sub": "", "pose": "hijab-01", "dur": 4.6,
+    "vo": "Kelak, ada anak kecil yang akan belajar tentang pernikahan dari rumahmu."},
+   {"t": "b", "id": 11283, "txt": "Ia tidak membaca buku,\ntapi ia mengamati", "dur": 4.8, "x": 0.5,
+    "vo": "Mungkin ia tidak membaca buku tentang pernikahan, tapi ia mengamati."},
+   {"t": "s", "label": "IA MELIHAT", "lc": "g", "head": "Cara ayah dan ibunya *berbicara saat lelah.*", "sub": "", "pose": "wanita-02", "dur": 3.9,
+    "vo": "Ia melihat bagaimana ayah dan ibunya berbicara saat lelah."},
+   {"t": "s", "label": "IA MELIHAT JUGA", "lc": "m", "head": "Siapa yang *meminta maaf,*", "sub": "dan siapa yang membantu membereskan meja.", "pose": "pria-04", "dur": 5.1,
+    "vo": "Ia melihat siapa yang meminta maaf, dan siapa yang membantu membereskan meja."},
+   {"t": "s", "label": "BAYANGKAN", "lc": "o", "head": "Apa yang ingin kamu *tunjukkan padanya?*", "sub": "", "pose": "hijab-05", "dur": 3.5,
+    "vo": "Bayangkan, apa yang ingin kamu tunjukkan padanya?"},
+   {"t": "b", "id": 253988, "txt": "Bukan rumah yang sempurna,\ntapi rumah yang mau belajar", "dur": 6.2, "x": 0.5,
+    "vo": "Jadi pelajaran terbaik bagi mereka mungkin bukan rumah yang sempurna, tapi rumah yang mau belajar."},
+   {"t": "c", "label": "BAGIKAN KE PASANGANMU", "lc": "g", "head": "Mulai belajar *bersama.*", "sub": "Di siapnikah.id", "pose": "hijab-03", "dur": 4.5, "btn": "Cek kesiapanmu",
+    "vo": "Bagikan ini ke pasanganmu, dan mulai belajar di siapnikah titik id."}
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Ikut pindah atau bertahan?",
+  "blocks": [
+   {"t": "b", "id": 90716, "txt": "Tawaran kerja yang bagus,\ntapi di kota lain", "dur": 6.5, "x": 0.5,
+    "vo": "Bayangkan, pasanganmu mendapat tawaran kerja yang bagus, tapi di kota lain."},
+   {"t": "s", "label": "PILIHAN PERTAMA", "lc": "o", "head": "Ikut pindah, *memulai hidup baru.*", "sub": "Jauh dari keluarga.", "pose": "hijab-02", "dur": 5.0,
+    "vo": "Kamu bisa ikut pindah, dan memulai hidup baru jauh dari keluarga."},
+   {"t": "s", "label": "PILIHAN KEDUA", "lc": "g", "head": "Bertahan, *menjalani jarak jauh.*", "sub": "Untuk sementara waktu.", "pose": "pria-05", "dur": 5.6,
+    "vo": "Atau kamu bertahan, dan menjalani hubungan jarak jauh sementara waktu."},
+   {"t": "s", "label": "KALAU IKUT PINDAH", "lc": "m", "head": "Kalian lebih dekat, *tapi ada yang dilepas.*", "sub": "", "pose": "wanita-01", "dur": 5.7,
+    "vo": "Ikut pindah, kalian lebih dekat, tapi ada yang harus dilepas."},
+   {"t": "b", "id": 349502, "txt": "Kalau bertahan, hidup tetap stabil,\ntapi ada rindu dan lelah", "dur": 7.1, "x": 0.5,
+    "vo": "Bertahan, hidupmu tetap stabil, tapi ada rindu dan lelah yang harus dibagi."},
+   {"t": "s", "label": "JUJUR SAJA", "lc": "o", "head": "Tidak ada jawaban yang *cocok untuk semua orang.*", "sub": "", "pose": "kacamata-01", "dur": 3.6,
+    "vo": "Tidak ada jawaban yang cocok untuk semua orang."},
+   {"t": "s", "label": "YANG PENTING", "lc": "g", "head": "Keputusan itu *diambil berdua.*", "sub": "Bukan karena satu pihak merasa terpaksa.", "pose": "pria-06", "dur": 6.8,
+    "vo": "Yang penting, keputusan itu diambil berdua, bukan karena satu pihak merasa terpaksa."},
+   {"t": "c", "label": "KAMU PILIH YANG MANA?", "lc": "o", "head": "Tulis di *komentar.*", "sub": "Bicarakan rencananya di siapnikah.id", "pose": "hijab-06", "dur": 7.0, "btn": "Cek kesiapanmu gratis",
+    "vo": "Kamu pilih yang mana? Tulis di komentar, lalu bicarakan rencananya di siapnikah titik id."}
+  ],
+  "pool": []
+ }
+}
