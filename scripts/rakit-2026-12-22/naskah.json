@@ -1,0 +1,148 @@
+{
+ "a": {
+  "judul": "Kenapa kita menyimpan hitungan?",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "PERNAHKAH?",
+    "lc": "o",
+    "head": "Diam-diam *menghitung*",
+    "sub": "“Aku sudah mencuci piring, kamu belum apa-apa.”",
+    "pose": "hijab-05",
+    "vo": "Pernahkah kamu diam-diam menghitung, aku sudah mencuci piring, kamu belum apa-apa?",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "id": 11610,
+    "txt": "Muncul karena lelah\ndan ingin dihargai",
+    "x": 0.5,
+    "vo": "Bisa jadi itu muncul karena lelah dan ingin dihargai.",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "label": "MASALAHNYA",
+    "lc": "g",
+    "head": "Pasanganmu mungkin *tidak tahu* kamu sedang menghitung.",
+    "sub": "",
+    "pose": "pria-04",
+    "vo": "Masalahnya, pasanganmu mungkin tidak tahu kamu sedang menghitung.",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "label": "COBA GANTI",
+    "lc": "m",
+    "head": "Dengan *percakapan.*",
+    "sub": "“Hari ini aku lelah, bisa kita bagi tugasnya?”",
+    "pose": "wanita-02",
+    "vo": "Cobalah ganti dengan percakapan, hari ini aku lelah, bisa kita bagi tugasnya?",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "id": 552,
+    "txt": "Sebut juga hal kecil\nyang sudah ia lakukan",
+    "x": 0.5,
+    "vo": "Dan jangan lupa menyebut hal kecil yang sudah dilakukan pasanganmu.",
+    "dur": 4.0
+   },
+   {
+    "t": "c",
+    "label": "BAGIKAN KE PASANGANMU",
+    "lc": "g",
+    "head": "Belajar membagi *peran.*",
+    "sub": "Bersama siapnikah.id",
+    "pose": "hijab-03",
+    "btn": "Cek kesiapanmu",
+    "vo": "Belajar membagi peran bersama siapnikah titik id.",
+    "dur": 4.0
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Utang yang disembunyikan sebelum akad",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Calon suami yang *menyimpan utangnya sendiri.*",
+    "sub": "Karena takut ditolak.",
+    "pose": "pria-05",
+    "dur": 4.0,
+    "vo": "Bayangkan seorang calon suami yang menyimpan utangnya sendiri, karena takut ditolak."
+   },
+   {
+    "t": "b",
+    "id": 35575,
+    "txt": "Niatnya diceritakan nanti,\nsetelah menikah",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Ia berniat menceritakan nanti, setelah menikah, saat suasana lebih tenang."
+   },
+   {
+    "t": "s",
+    "label": "TAPI",
+    "lc": "g",
+    "head": "Tagihan datang *lebih dulu*",
+    "sub": "daripada keberaniannya.",
+    "pose": "pria-06",
+    "vo": "Tapi tagihan datang lebih dulu dari keberaniannya.",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "label": "ISTRINYA TERKEJUT",
+    "lc": "m",
+    "head": "Bukan karena jumlahnya, *tapi merasa tidak dipercaya.*",
+    "sub": "",
+    "pose": "hijab-02",
+    "vo": "Istrinya terkejut, bukan hanya karena jumlahnya, tapi karena merasa tidak dipercaya.",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "label": "KESALAHANNYA",
+    "lc": "o",
+    "head": "Bukan pada *utangnya.*",
+    "sub": "",
+    "pose": "kacamata-01",
+    "vo": "Kesalahannya bukan pada utangnya, karena banyak orang punya.",
+    "dur": 4.0
+   },
+   {
+    "t": "s",
+    "label": "TAPI PADA",
+    "lc": "g",
+    "head": "Menunda *kejujuran.*",
+    "sub": "",
+    "pose": "wanita-01",
+    "vo": "Kesalahannya ada pada menunda kejujuran.",
+    "dur": 4.0
+   },
+   {
+    "t": "b",
+    "id": 356217,
+    "txt": "Yang berat bukan angkanya,\ntapi hilangnya rasa percaya",
+    "x": 0.5,
+    "vo": "Yang berat dari masalah uang sering kali bukan angkanya, tapi hilangnya rasa percaya.",
+    "dur": 4.0
+   },
+   {
+    "t": "c",
+    "label": "SEJAK AWAL",
+    "lc": "o",
+    "head": "Bicarakan keuangan *dengan jujur.*",
+    "sub": "Mulai dari siapnikah.id",
+    "pose": "hijab-06",
+    "btn": "Cek kesiapanmu gratis",
+    "vo": "Bicarakan keuangan dengan jujur sejak awal, mulai dari siapnikah titik id.",
+    "dur": 4.0
+   }
+  ],
+  "pool": []
+ }
+}
