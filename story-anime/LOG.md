@@ -6,6 +6,7 @@
 | 02 | 2026-12-10 | Yang Mahal Itu Gengsi | Fajri, 28, teknisi AC (takut biaya nikah, tabungan 9 juta) · Salma, 26, guru TK (keluarga ingin resepsi di gedung) | Kalkulator Biaya Nikah (akad KUA jam kerja Rp0), CV taaruf, notifikasi saling tertarik | Taaruf pertama di rumah Salma, ditemani ayahnya |
 | 03 | 2026-12-14 | Sulung Juga Boleh Menikah | Dimas, 29, staf gudang (anak sulung, biayai kuliah adik, merasa menikah itu egois) · Nayla, 27, perawat (anak sulung, ikut menanggung rumah, takut jadi beban) | Kalkulator Anggaran Rumah Tangga (baris Bantuan untuk orang tua), CV taaruf, notifikasi saling tertarik | Restu ibu Dimas; taaruf pertama di rumah Nayla, ditemani ayahnya |
 | 04 | 2026-12-17 | Luka Itu Bukan Takdirmu | Arya, 30, montir (orang tuanya bercerai saat ia 12, takut mengulang luka) · Laras, 28, staf apotek (selalu ditanya "kapan nikah?", tak mau menikah karena didesak) | Ruang Bicara, Cermin Diri Pranikah (Profil Kesiapan Nikah, Panduan Personal), CV taaruf, notifikasi saling tertarik | Restu ibu Arya ("Kamu bukan ayahmu, Nak"); taaruf pertama di rumah Laras, ditemani ayahnya |
+| 05 | 2026-12-21 | Bukan Sempurna, Tapi Mau Belajar | Hanif, 29, barista (baru belajar agama, malu, merasa belum pantas) · Zahra, 27, desainer grafis (daftar 20 syarat calon suami, tak satu pun lolos) | Belajar & Tumbuh (Kelas Pranikah, Pendamping Pranikah), Cermin Diri Pranikah, CV taaruf, notifikasi saling tertarik | Restu ibu Zahra ("Syarat yang bijak, Nak"); taaruf pertama di rumah Zahra, ditemani ayahnya |
 
 Ide cerita berikutnya (belum dibuat, boleh dipakai atau diganti):
 - ~~Anak sulung tulang punggung keluarga yang merasa belum boleh menikah sebelum adik-adiknya lulus.~~ (dipakai di film 03)
@@ -14,5 +15,5 @@ Ide cerita berikutnya (belum dibuat, boleh dipakai atau diganti):
 - Pasangan taaruf yang beda kota dan beda suku, khawatir restu keluarga.
 - ~~Calon pengantin yang panik soal biaya pernikahan dan resepsi.~~ (dipakai di film 02)
 - Duda muda dengan satu anak yang ingin menikah lagi.
-- Perempuan yang terlalu memilih karena daftar syarat sempurna.
-- Lelaki yang belum pernah belajar agama dan malu memulai.
+- ~~Perempuan yang terlalu memilih karena daftar syarat sempurna.~~ (dipakai di film 05)
+- ~~Lelaki yang belum pernah belajar agama dan malu memulai.~~ (dipakai di film 05)
