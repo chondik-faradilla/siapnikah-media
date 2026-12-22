@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Apa yang membuat rumah terasa hangat?",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "PERTANYAAN",
+    "lc": "o",
+    "head": "Apa yang membuat rumah *terasa hangat?*",
+    "sub": "",
+    "pose": "hijab-01",
+    "dur": 4.0,
+    "vo": "Apa yang membuat sebuah rumah terasa hangat?"
+   },
+   {
+    "t": "b",
+    "id": 143861,
+    "txt": "Perabot yang mahal,\natau rumah yang besar?",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Apakah perabot yang mahal, atau ukuran rumah yang besar?"
+   },
+   {
+    "t": "s",
+    "label": "BAYANGKAN",
+    "lc": "g",
+    "head": "Rumah sederhana, tapi *terasa tenang.*",
+    "sub": "",
+    "pose": "kacamata-02",
+    "dur": 4.0,
+    "vo": "Bayangkan sebuah rumah sederhana, tapi terasa tenang di dalamnya."
+   },
+   {
+    "t": "s",
+    "label": "MUNGKINKAH",
+    "lc": "m",
+    "head": "Jawabannya ada pada *hal kecil?*",
+    "sub": "Sapaan saat pulang, makan bersama, dan nada bicara yang lembut.",
+    "pose": "wanita-03",
+    "dur": 4.0,
+    "vo": "Mungkinkah jawabannya ada pada hal kecil, sapaan saat pulang, makan bersama, dan nada bicara yang lembut?"
+   },
+   {
+    "t": "b",
+    "id": 47551,
+    "txt": "Tidak butuh biaya besar,\ntapi butuh kesediaan",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Hal-hal itu tidak butuh biaya besar, tapi butuh kesediaan."
+   },
+   {
+    "t": "s",
+    "label": "MUNGKINKAH",
+    "lc": "o",
+    "head": "Kehangatan rumah dimulai dari *para penghuninya?*",
+    "sub": "",
+    "pose": "pria-02",
+    "dur": 4.0,
+    "vo": "Mungkinkah kehangatan rumah dimulai dari para penghuninya?"
+   },
+   {
+    "t": "s",
+    "label": "BISAKAH",
+    "lc": "g",
+    "head": "Dilatih, bahkan *sebelum menikah?*",
+    "sub": "",
+    "pose": "hijab-08",
+    "dur": 4.0,
+    "vo": "Bisakah itu dilatih, bahkan sebelum menikah?"
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI SINI",
+    "lc": "m",
+    "head": "Mulai dari *siapnikah.id*",
+    "sub": "",
+    "pose": "hijab-03",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Mulai dari siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Sudahkah kamu berterima kasih hari ini?",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "REFLEKSI",
+    "lc": "g",
+    "head": "Berhentilah *sebentar.*",
+    "sub": "Tanyakan pada dirimu.",
+    "pose": "wanita-05",
+    "dur": 4.0,
+    "vo": "Berhentilah sebentar, dan tanyakan pada dirimu."
+   },
+   {
+    "t": "s",
+    "label": "KAPAN TERAKHIR",
+    "lc": "o",
+    "head": "Kamu *berterima kasih?*",
+    "sub": "Pada orang yang paling dekat denganmu.",
+    "pose": "pria-01",
+    "dur": 4.0,
+    "vo": "Kapan terakhir kali kamu berterima kasih pada orang yang paling dekat denganmu?"
+   },
+   {
+    "t": "b",
+    "id": 148537,
+    "txt": "Orang tua yang\ndiam-diam mendoakan",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Orang tua yang diam-diam mendoakan, atau saudara yang selalu ada."
+   },
+   {
+    "t": "s",
+    "label": "KADANG",
+    "lc": "m",
+    "head": "Kita *terbiasa menerima.*",
+    "sub": "Sampai lupa bahwa semua itu bukan kewajiban mereka.",
+    "pose": "kacamata-01",
+    "dur": 4.0,
+    "vo": "Kadang kita terbiasa menerima, sampai lupa bahwa semua itu bukan kewajiban mereka."
+   },
+   {
+    "t": "s",
+    "label": "RASA SYUKUR",
+    "lc": "g",
+    "head": "Yang tidak diucapkan *mudah terasa hilang.*",
+    "sub": "",
+    "pose": "hijab-02",
+    "dur": 4.0,
+    "vo": "Rasa syukur yang tidak diucapkan mudah terasa hilang."
+   },
+   {
+    "t": "s",
+    "label": "MULAI MALAM INI",
+    "lc": "o",
+    "head": "Ucapkan satu kalimat *terima kasih.*",
+    "sub": "",
+    "pose": "pria-08",
+    "dur": 4.0,
+    "vo": "Mulai malam ini, ucapkan satu kalimat terima kasih pada seseorang."
+   },
+   {
+    "t": "b",
+    "id": 265592,
+    "txt": "Kebiasaan kecil, bekal\nuntuk rumah tanggamu kelak",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Kebiasaan kecil itu bisa menjadi bekal untuk rumah tanggamu kelak."
+   },
+   {
+    "t": "c",
+    "label": "BAGIKAN INI",
+    "lc": "g",
+    "head": "Ke seseorang yang layak kamu beri *terima kasih.*",
+    "sub": "Siapkan langkahmu di siapnikah.id",
+    "pose": "hijab-06",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Bagikan ini ke seseorang yang layak kamu beri terima kasih, dan siapkan langkahmu di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
