@@ -55,6 +55,34 @@ Dibaca dari 10 akun pembanding, sekitar 120 reel (detail dan angka: Claude Doc "
 - Teks layar dan caption masing-masing membawa satu hal yang bisa dinikmati (lelucon, haru), supaya orang punya alasan mengirim.
 - Klip orang lain hanya dengan izin dan kredit. Anak-anak hanya dengan izin orang tua. Jangan repost.
 
+## Format "Intro + Klip" (Chondik, 24 Des 2026)
+Chondik: "kamu sisipkan video di dalamnya... potongan reels atau clipper itu juga bagus. Tapi biar tidak benar-benar
+seperti clipper, di depannya kita kasih pengenalan dari kita." Dipakai berselang-seling dengan format cerita 5 ketukan.
+
+| Bagian | Detik | Isi |
+|---|---|---|
+| 1. Intro dari kita | 0-4 | Teks besar di frame 0 + VO narator brand: satu kalimat kebenaran atau adegan yang membingkai klip ("Ini alasan kenapa jujur soal utang harus sebelum akad."). Logo/nama brand kecil. |
+| 2. Transisi masuk | 4-5 | Whoosh + zoom/blur, kartu kecil "Simak: [nama pembicara/sumber]". |
+| 3. Potongan klip | 5-35 | Satu momen terkuat, maks 30 detik. Kredit "Sumber: @akun / nama kanal" tampil sepanjang klip. Subtitle per frasa dengan gaya brand. Tanpa watermark platform lain. |
+| 4. Transisi keluar | 35-36 | Transisi yang sama, kembali ke grafis brand. |
+| 5. Pelajaran dari kita | 36-50 | VO + teks: 1-2 kalimat pelajaran ORISINAL (bukan mengulang klip), lalu ajakan kirim ke orang tertentu. |
+
+Aturan wajib:
+- Bagian dari kita (intro + pelajaran) minimal 40% durasi, supaya konten tetap orisinal dan bukan sekadar repost.
+- Klip HANYA dari: (a) milik sendiri (tim, dokter member, Chondik); (b) footage berlisensi bebas (Pexels, Pixabay) sesuai lisensinya;
+  (c) kreator atau kanal yang sudah memberi izin tertulis; (d) kanal yang menulis jelas di situs atau deskripsinya bahwa kontennya boleh disebarkan ulang dengan kredit.
+  Catat setiap izin (sumber, tautan bukti izin, tanggal) di `docs/izin-klip.md`. Tidak ada izin = jangan pakai.
+- Jangan memotong kalimat pembicara sampai maknanya berubah. Dalil dan klaim kesehatan di klip tetap dicek seperti aturan brand.
+- Anak-anak di klip hanya dengan izin orang tua. Pasien tidak pernah tampil.
+
+Sumber klip per brand:
+- siapnikah: potongan kajian atau podcast pernikahan dari kanal yang mengizinkan, footage pasangan/pernikahan berlisensi.
+- SunnahFit: potongan kajian dari kanal yang mengizinkan, footage alam dan aktivitas berlisensi.
+- Infodokter: klip dokter member (dengan persetujuan dokter), potongan webinar/seminar yang izinnya ada.
+- Optimis: video resmi dari sumber berita yang mengizinkan, footage tempat berlisensi.
+- 3DPotret: video tim atau pelanggan saat membuka cetakan (dengan izin tertulis).
+- MARKBro: klip webinar/podcast MARKBro sendiri, klip seminar klien yang izinnya ada.
+
 ## Per brand
 
 ### siapnikah
