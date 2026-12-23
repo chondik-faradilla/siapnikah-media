@@ -8,5 +8,10 @@
  "error_terakhir": {
   "instagram": "ERROR: IG container ERROR",
   "facebook": "ERROR: HTTP Error 422: -"
- }
+ },
+ "result": {
+  "instagram": "18428158087157775",
+  "facebook": "1441150151432352"
+ },
+ "posted_at": "2026-12-23T12:46:17.874549+00:00"
 }
