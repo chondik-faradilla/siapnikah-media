@@ -14,7 +14,7 @@ Ditetapkan pemilik (Chondik), 24 Nov 2026. WAJIB dibaca dan dipatuhi setiap run 
 4. **Musik latar** `MARKBro-Studio/_pustaka/musik/calm-reassuring.mp3` ±13 dB di bawah VO (volume ~0.16), fade in 1 dtk, fade out 2 dtk.
 5. **SFX**: `_pustaka/sfx/halus/transition_whoosh.wav` di setiap masuk/keluar B-roll (~0.35), `proper_ding.wav` halus di awal CTA.
 6. **Cover** 1080x1920 (aman dipotong 1080x1350), judul hook besar + karakter.
-7. **Caption** IG/FB (hook, isi, ajakan komentar, "Cek kesiapanmu gratis di siapnikah.id (link di bio)", 8–10 hashtag, sumber singkat bila ada dalil/riset) + 1 teks Threads.
+7. **Caption** IG/FB (hook, isi, ajakan kirim ke orang tertentu (lihat `docs/STORYTELLING.md`), "Cek kesiapanmu gratis di siapnikah.id (link di bio)", 8–10 hashtag, sumber singkat bila ada dalil/riset) + 1 teks Threads.
 8. Loudness akhir ±-15 LUFS, video < 20 MB, H.264 + AAC, faststart.
 
 ## QA wajib sebelum masuk antrean (kalau gagal, perbaiki — jangan kirim)
@@ -23,6 +23,11 @@ Ditetapkan pemilik (Chondik), 24 Nov 2026. WAJIB dibaca dan dipatuhi setiap run 
 - Isi video = isi caption (topik sama).
 - Item queue punya `video_url` + `cover_url`; cek URL jsDelivr membalas 200.
 - B-roll ditolak: minuman keras/gelas mirip alkohol, pakaian terbuka, kemesraan berlebihan, simbol/kitab agama lain, uang dolar, layar hijau/kartun murahan, binatang/benda tak nyambung. Catat di `broll/ditolak.json`.
+
+## Storytelling (wajib, 23 Des 2026)
+Chondik minta strategi konten diubah ke storytelling. Setiap naskah reel mengikuti `docs/STORYTELLING.md`
+(5 ketukan: adegan di frame 0, taruhan, titik balik, perubahan, pelajaran + ajakan kirim ke orang tertentu),
+bagian "siapnikah". Tema dari rotasi di bawah dipakai sebagai sudut cerita. Tokoh rekaan = ilustrasi, bukan kisah nyata.
 
 ## Rotasi tema (wajib, 9 Des 2026)
 Sebelum memilih topik, jalankan:

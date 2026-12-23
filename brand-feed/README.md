@@ -16,6 +16,11 @@ Sebelum memilih topik, jalankan:
 `python scripts/tema.py markbro <YYYY-MM-DD>`
 Pakai tema sesuai slot sebagai sudut cerita, dan tulis tema di awal `topik`, misalnya `tema 5 dilema: ...`. Aturan isi, cek fakta, dan ACC tetap berlaku. Konten yang sudah di antrean tidak perlu diubah.
 
+## Storytelling (wajib, 23 Des 2026)
+Chondik minta strategi konten diubah ke storytelling. Naskah reel dan carousel 3DPotret serta MARKBro mengikuti
+`docs/STORYTELLING.md` (5 ketukan: adegan di frame 0 atau slide 1, taruhan, titik balik, perubahan, pelajaran +
+ajakan kirim ke orang tertentu), bagian brand masing-masing. Aturan isi, gaya visual, skor hook, dan ACC di bawah tetap berlaku.
+
 ## Gaya visual 3DPotret (13 Des 2026, permintaan Chondik: PERTAHANKAN gaya lama)
 Gaya krem + foto realistis (8-13 Des) DIHENTIKAN. Acuan: postingan lama @3dpotret ("6 Bulan Pertama, Cukup ASI?").
 - `scripts/brand_poster.py` untuk brand 3dpotret sudah menggambar gaya ini; jangan diganti: latar krem #F7EEE9, logo di tengah atas, judul di tengah dalam balon (bubble), footer 4 kontak (YouTube "cetakan kaki bayi murah", IG 3dpotret, 3dpotret.com, WA 0812-5292-5961).
@@ -45,5 +50,5 @@ Rincian audit: dokumen Project Markbro.com `claude/riset-ig/audit-markbro-3dpotr
 ## Aturan isi
 - 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Home service: Surabaya dan Malang. Di luar itu: kit DIY di Tokopedia "3dpotret".
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
-- Caption: kalimat pembuka yang dekat dengan pembaca, isi singkat yang berguna, satu ajakan, maksimal 5 tagar. Jangan mengulang caption lama.
+- Caption: kalimat pembuka yang dekat dengan pembaca, isi singkat yang berguna, satu ajakan (utamakan ajakan kirim ke orang tertentu), maksimal 5 tagar. Jangan mengulang caption lama.
 - IG MARKBro otomatis dilewati selama Halaman FB hai.markbro masih tertaut ke @chondik. Jangan ubah pengaman ini.
