@@ -36,11 +36,12 @@ def ig_reel(item):
         d["cover_url"] = item["cover_url"]
     cid = call(f"{G}/{ig}/media", d)["id"]
     for _ in range(60):
-        st = call(f"{G}/{cid}?fields=status_code&access_token={tok}")["status_code"]
+        info = call(f"{G}/{cid}?fields=status_code,status&access_token={tok}")
+        st = info["status_code"]
         if st == "FINISHED":
             break
         if st == "ERROR":
-            raise RuntimeError("IG container ERROR")
+            raise RuntimeError(f"IG container ERROR: {info.get('status', 'tanpa alasan')}")
         time.sleep(10)
     return call(f"{G}/{ig}/media_publish", {"creation_id": cid, "access_token": tok})["id"]
 
@@ -92,7 +93,9 @@ def main():
         if ENV.get("THREADS_TOKEN") and ENV.get("THREADS_USER_ID"):
             for i, t in enumerate(item.get("threads", [])):
                 steps.append((f"threads_{i}", lambda t=t: threads_post(t)))
-        return steps
+        # kanal yang sudah tayang di run sebelumnya tidak diposting ulang
+        sudah = item.get("sudah", {})
+        return [s for s in steps if s[0] not in sudah]
 
     def archive(f, item, result):
         item["result"] = result
@@ -115,21 +118,23 @@ def main():
         print("skipped", cf)
     if f is None:
         print("nothing postable"); return 0
-    result, failed = {}, False
+    result, failed = dict(item.get("sudah", {})), False
     steps = plan(item)
     for name, fn in steps:
         try:
             result[name] = fn(); print(name, "OK", result[name])
         except Exception as e:
             result[name] = f"ERROR: {e}"; failed = True; print(name, "FAILED", e)
-    # Gagal di semua kanal (mis. token bermasalah): jangan diarsipkan dulu supaya konten
-    # tidak hilang; dicoba lagi di run berikutnya, maksimal MAKS_PERCOBAAN kali.
-    if all(str(v).startswith("ERROR") for v in result.values()):
+    # Ada kanal yang gagal (mis. IG container ERROR sesaat, atau token bermasalah):
+    # jangan diarsipkan dulu. Kanal yang sudah tayang dicatat di "sudah" dan tidak
+    # diulang; kanal yang gagal dicoba lagi di run berikutnya, maksimal MAKS_PERCOBAAN kali.
+    if failed:
+        item["sudah"] = {k: v for k, v in result.items() if not str(v).startswith("ERROR")}
         item["percobaan_gagal"] = item.get("percobaan_gagal", 0) + 1
-        item["error_terakhir"] = result
+        item["error_terakhir"] = {k: v for k, v in result.items() if str(v).startswith("ERROR")}
         if item["percobaan_gagal"] < MAKS_PERCOBAAN:
             json.dump(item, open(f, "w"), ensure_ascii=False, indent=1)
-            print(f"semua kanal gagal; item tetap di antrean (percobaan {item['percobaan_gagal']}/{MAKS_PERCOBAAN})")
+            print(f"ada kanal gagal; item tetap di antrean (percobaan {item['percobaan_gagal']}/{MAKS_PERCOBAAN})")
             return 1
     archive(f, item, result)
     return 1 if failed else 0
