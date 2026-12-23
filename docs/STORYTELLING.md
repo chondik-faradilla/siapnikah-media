@@ -44,6 +44,17 @@ di dokumen brand masing-masing tetap berlaku dan menang kalau bertentangan.
 - Selingi bentuk cerita: adegan sehari-hari, kisah sirah/sejarah bersumber, "dulu vs sekarang", dialog dua tokoh.
 - Target jumlah posting per hari tidak diubah oleh panduan ini (diatur di rapor dan jadwal masing-masing).
 
+## Pelajaran dari referensi viral (23 Des 2026)
+Dibaca dari 10 akun pembanding, sekitar 120 reel (detail dan angka: Claude Doc "Strategi naikin views dan share semua akun IG", bagian Referensi viral).
+- Reel yang meledak hampir selalu memperlihatkan orang atau momen NYATA. Suara brand + animasi paling sepi (Halodoc 1 jt followers, median 3,6 rb views).
+  Jadi: bila ada wajah/suara/footage nyata yang berizin (VO suara Chondik lewat Applio, klip dokter member, foto/video asli 3DPotret, footage berlisensi), utamakan itu. Kartun 3D jadi selingan, bukan satu-satunya bentuk.
+- Selain adegan tokoh, frame 0 boleh berupa satu KALIMAT KEBENARAN yang tegas dan bikin penonton merasa tersindir halus
+  (contoh pola: "lebih baik terbuka dan akui kesalahan, karena pasanganmu pasti tau" 3,8x median; "Kaya itu bukan soal seberapa keras kamu kerja..." 280x).
+- Momen dulu, pelajaran belakangan: tampilkan momen 3-10 detik, baru kata "pelajarannya..." (pola theAsianparent 67-96x median).
+- Balik makna momen sehari-hari jadi hikmah yang menenangkan (pola "Jangan hanya melihat hujan dari apa yang membuat kita tidak nyaman", 16x median).
+- Teks layar dan caption masing-masing membawa satu hal yang bisa dinikmati (lelucon, haru), supaya orang punya alasan mengirim.
+- Klip orang lain hanya dengan izin dan kredit. Anak-anak hanya dengan izin orang tua. Jangan repost.
+
 ## Per brand
 
 ### siapnikah
@@ -58,6 +69,7 @@ di dokumen brand masing-masing tetap berlaku dan menang kalau bertentangan.
   5. Mereka menyusun rencana bayar, dan sepakat tidak ada lagi yang ditutupi.
   6. Masalahnya bukan utang. Masalahnya kalau baru ketahuan setelah akad.
   7. Kirim ke calon pasanganmu. Sudah pernah ngobrol soal utang?
+- Referensi: satu kalimat kebenaran soal pasangan di atas footage pasangan sinematik atau siluet (bukan kartun) paling sering di atas median di akun pranikah besar. Momen doa atau haru suami istri bisa meledak.
 - Tinggal: kalimat motivasi umum ("Sudahkah kamu berterima kasih hari ini?"), pertanyaan retoris tanpa konflik.
 
 ### SunnahFit
@@ -73,12 +85,14 @@ di dokumen brand masing-masing tetap berlaku dan menang kalau bertentangan.
   5. Besoknya ia berhenti di suapan yang terasa pas, bukan sampai sesak.
   6. Siangnya terasa lebih ringan. Ternyata cukup itu nikmat.
   7. Kirim ke teman makan siangmu, biar sama-sama ingat.
+- Referensi: balik makna momen sehari-hari (hujan, lelah, macet, susah tidur) jadi hikmah menenangkan dengan footage alam, lalu satu amalan sunnah.
 - Tanpa menyebut atau mempromosikan aplikasi SunnahFit sampai rilis.
 
 ### MARKBro
 - Tokoh: admin, tim marketing, direktur, atau dokter pemilik klinik. Masalah sehari-hari pemasaran RS/klinik.
 - Jangan menyebut klien, angka, atau hasil tanpa sumber. Tanpa janji hasil.
 - Hook contoh: "Jam 9 pagi, chat WA klinik sudah menumpuk dan belum ada yang membalas." / "Postingan klinik tiap hari, tapi pasien baru tetap sepi."
+- Referensi (sampel non-RS, keyakinan rendah): satu kalimat kontrarian tegas di detik pertama dibawakan orang nyata, plus ajakan "tag ke orang yang...".
 - Naskah contoh (ilustrasi): adegan admin kewalahan -> calon pasien pindah ke klinik lain -> tim membuat balasan cepat untuk 5 pertanyaan paling sering -> chat terjawab lebih cepat -> "Kirim ke tim marketing RS-mu."
 
 ### 3DPotret
@@ -87,6 +101,7 @@ di dokumen brand masing-masing tetap berlaku dan menang kalau bertentangan.
 - Fakta produk hanya yang tertulis di brand-feed/README.md. Hasil replika wajib foto asli.
 - Hook contoh: "Kamu bukan ibu yang gagal. Kamu ibu yang kurang tidur." / "Malam itu Rani menemukan kaus kaki bayi yang dulu muat di telapak tangannya."
 - CTA: "Kirim ke ibu baru yang kamu sayang." Soft-sell di akhir, tanpa harga atau promo.
+- Referensi: momen nyata keluarga + "pelajaran" paling kuat di niche parenting; untuk cetak tangan, momen MEMBUKA cetakan dan reaksi orang tua (video asli dari tim/pelanggan dengan izin) adalah bahan terbaik. Minta tim merekam proses buka cetakan.
 
 ### Infodokter
 - Lihat `PANDUAN-NASKAH.md` bagian "Storytelling" di repo infodokter-konten.
