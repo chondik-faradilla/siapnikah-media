@@ -80,7 +80,7 @@
     "label": "UNTUK CALON SUAMI",
     "lc": "o",
     "head": "Rumah itu juga *bagianmu.*",
-    "sub": "Untuk kamu yang sebentar lagi mengucapkan akad.",
+    "sub": "Untuk kamu, yang sebentar lagi akan mengucapkan akad.",
     "pose": "pria-01",
     "dur": 4.0,
     "vo": "Untuk kamu, yang sebentar lagi akan mengucapkan akad."
@@ -135,9 +135,9 @@
    },
    {
     "t": "s",
-    "label": "BELUM TAHU CARANYA?",
+    "label": "TIDAK HARUS LANGSUNG BISA",
     "lc": "m",
-    "head": "Bertanyalah, *lalu belajar.*",
+    "head": "Kalau kamu belum tahu caranya, *bertanyalah, lalu belajar.*",
     "sub": "",
     "pose": "pria-04",
     "dur": 4.0,
@@ -146,7 +146,7 @@
    {
     "t": "b",
     "id": 154140,
-    "txt": "Semoga rumahmu jadi\ntempat kalian tumbuh",
+    "txt": "Semoga rumahmu menjadi\ntempat kalian berdua\nbisa tumbuh",
     "x": 0.12,
     "dur": 4.0,
     "vo": "Semoga rumahmu menjadi tempat kalian berdua bisa tumbuh."
@@ -155,7 +155,7 @@
     "t": "c",
     "label": "MULAI DARI SINI",
     "lc": "o",
-    "head": "Siapkan *langkahmu.*",
+    "head": "Siapkan langkahmu *bersama siapnikah.id*",
     "sub": "",
     "pose": "pria-08",
     "dur": 4.0,
