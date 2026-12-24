@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Janji yang diucapkan agar cepat selesai",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Janji yang diucapkan *agar cepat selesai*",
+    "sub": "Seseorang berjanji akan berubah, supaya pertengkaran cepat berhenti.",
+    "pose": "pria-01",
+    "dur": 4.0,
+    "vo": "Bayangkan, seseorang berjanji akan berubah, hanya supaya pertengkaran cepat berhenti."
+   },
+   {
+    "t": "b",
+    "id": 1027,
+    "txt": "Malam itu suasana\nkembali tenang",
+    "x": 0.37,
+    "dur": 4.0,
+    "vo": "Malam itu suasana kembali tenang."
+   },
+   {
+    "t": "s",
+    "label": "SEMINGGU KEMUDIAN",
+    "lc": "g",
+    "head": "Kebiasaan yang sama *terulang.*",
+    "sub": "",
+    "pose": "pria-02",
+    "dur": 4.0,
+    "vo": "Seminggu kemudian, kebiasaan yang sama terulang."
+   },
+   {
+    "t": "s",
+    "label": "JANJI KEDUA",
+    "lc": "m",
+    "head": "Kali ini pasangannya *hanya diam.*",
+    "sub": "",
+    "pose": "hijab-01",
+    "dur": 4.0,
+    "vo": "Janji kedua diucapkan, tapi kali ini pasangannya hanya diam."
+   },
+   {
+    "t": "s",
+    "label": "KESALAHANNYA",
+    "lc": "o",
+    "head": "Menjanjikan hal yang *belum ia rencanakan.*",
+    "sub": "Bukan sekadar lupa.",
+    "pose": "hijab-02",
+    "dur": 4.0,
+    "vo": "Kesalahannya bukan sekadar lupa, tapi menjanjikan hal yang belum ia rencanakan."
+   },
+   {
+    "t": "s",
+    "label": "COBA GANTI",
+    "lc": "g",
+    "head": "Satu langkah kecil *yang bisa dilihat.*",
+    "sub": "",
+    "pose": "pria-04",
+    "dur": 4.0,
+    "vo": "Coba ganti dengan satu langkah kecil yang bisa dilihat."
+   },
+   {
+    "t": "b",
+    "id": 337951,
+    "txt": "\"Mulai besok, aku kabari\nkalau akan pulang malam.\"",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Misalnya, mulai besok, aku kabari kalau akan pulang malam."
+   },
+   {
+    "t": "c",
+    "label": "SEBELUM AKAD",
+    "lc": "o",
+    "head": "Latih *kejujuran.*",
+    "sub": "",
+    "pose": "hijab-03",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Latih kejujuran sejak sebelum akad bersama siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Musa dan kebaikan di sumber air Madyan",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "KISAH AL-QUR'AN",
+    "lc": "o",
+    "head": "Musa dan kebaikan di *sumber air Madyan*",
+    "sub": "Nabi Musa melihat dua perempuan menahan ternak mereka.",
+    "pose": "",
+    "dur": 4.0,
+    "vo": "Di sumber air Madyan, Nabi Musa melihat dua perempuan menahan ternak mereka."
+   },
+   {
+    "t": "b",
+    "id": 326081,
+    "txt": "Keduanya belum bisa memberi minum\nsebelum para penggembala selesai",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Keduanya belum bisa memberi minum sebelum para penggembala selesai, sedang ayah mereka sudah tua."
+   },
+   {
+    "t": "s",
+    "label": "MENOLONG, LALU BERDOA",
+    "lc": "g",
+    "head": "Memberi minum ternak itu, lalu *kembali ke tempat teduh.*",
+    "sub": "Di sana beliau berdoa.",
+    "pose": "",
+    "dur": 4.0,
+    "vo": "Nabi Musa memberi minum ternak itu, lalu kembali ke tempat teduh dan berdoa."
+   },
+   {
+    "t": "b",
+    "id": 27197,
+    "txt": "Salah seorang dari mereka datang\nmenyampaikan undangan ayahnya",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Kemudian salah seorang dari mereka datang, menyampaikan undangan ayahnya."
+   },
+   {
+    "t": "s",
+    "label": "SEBUAH SARAN",
+    "lc": "m",
+    "head": "\"Jadikanlah dia *sebagai pekerja.\"*",
+    "sub": "Usul salah seorang perempuan itu kepada ayahnya.",
+    "pose": "",
+    "dur": 4.0,
+    "vo": "Salah seorang perempuan itu lalu menyarankan agar Nabi Musa dipekerjakan."
+   },
+   {
+    "t": "s",
+    "label": "ALASANNYA",
+    "lc": "o",
+    "head": "Yang *kuat* dan *dapat dipercaya.*",
+    "sub": "Orang paling baik yang diambil sebagai pekerja. (QS. Al-Qasas: 26)",
+    "pose": "",
+    "dur": 4.0,
+    "vo": "Alasannya, orang yang paling baik diambil sebagai pekerja ialah yang kuat dan dapat dipercaya."
+   },
+   {
+    "t": "s",
+    "label": "UNTUK DIRIMU",
+    "lc": "g",
+    "head": "Sudahkah *dua sifat itu* kamu latih?",
+    "sub": "",
+    "pose": "",
+    "dur": 4.0,
+    "vo": "Sudahkah dua sifat itu kamu latih dalam dirimu?"
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI SEKARANG",
+    "lc": "o",
+    "head": "Siapkan *dirimu.*",
+    "sub": "",
+    "pose": "",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Siapkan dirimu dari sekarang di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
