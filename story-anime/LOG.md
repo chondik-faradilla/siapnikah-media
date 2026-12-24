@@ -7,6 +7,7 @@
 | 03 | 2026-12-14 | Sulung Juga Boleh Menikah | Dimas, 29, staf gudang (anak sulung, biayai kuliah adik, merasa menikah itu egois) · Nayla, 27, perawat (anak sulung, ikut menanggung rumah, takut jadi beban) | Kalkulator Anggaran Rumah Tangga (baris Bantuan untuk orang tua), CV taaruf, notifikasi saling tertarik | Restu ibu Dimas; taaruf pertama di rumah Nayla, ditemani ayahnya |
 | 04 | 2026-12-17 | Luka Itu Bukan Takdirmu | Arya, 30, montir (orang tuanya bercerai saat ia 12, takut mengulang luka) · Laras, 28, staf apotek (selalu ditanya "kapan nikah?", tak mau menikah karena didesak) | Ruang Bicara, Cermin Diri Pranikah (Profil Kesiapan Nikah, Panduan Personal), CV taaruf, notifikasi saling tertarik | Restu ibu Arya ("Kamu bukan ayahmu, Nak"); taaruf pertama di rumah Laras, ditemani ayahnya |
 | 05 | 2026-12-21 | Bukan Sempurna, Tapi Mau Belajar | Hanif, 29, barista (baru belajar agama, malu, merasa belum pantas) · Zahra, 27, desainer grafis (daftar 20 syarat calon suami, tak satu pun lolos) | Belajar & Tumbuh (Kelas Pranikah, Pendamping Pranikah), Cermin Diri Pranikah, CV taaruf, notifikasi saling tertarik | Restu ibu Zahra ("Syarat yang bijak, Nak"); taaruf pertama di rumah Zahra, ditemani ayahnya |
+| 06 | 2026-12-24 | Satu Amanah | Yusuf, 33, pemilik warung (duda cerai mati, membesarkan Aira 6 th sendirian, merasa tak ada yang mau) · Fitri, 29, pembuat kue rumahan (menolak duda sebelum bertemu, takut tak sanggup jadi ibu) | CV taaruf (Status pernikahan: Cerai mati, anak), Belajar & Tumbuh (Kelas Pranikah materi Parenting, Pendamping Pranikah), notifikasi saling tertarik | Gambar Aira ("Ayah, Aira boleh punya Bunda?"); restu ibu Fitri ("Ibu juga belajar jadi ibu, Nak"); taaruf pertama di rumah Fitri, ditemani ayahnya |
 
 Ide cerita berikutnya (belum dibuat, boleh dipakai atau diganti):
 - ~~Anak sulung tulang punggung keluarga yang merasa belum boleh menikah sebelum adik-adiknya lulus.~~ (dipakai di film 03)
@@ -14,6 +15,6 @@ Ide cerita berikutnya (belum dibuat, boleh dipakai atau diganti):
 - ~~Perempuan yang terus dibandingkan ("kapan nikah?") di setiap acara keluarga.~~ (dipakai di film 04, sebagai tokoh kedua)
 - Pasangan taaruf yang beda kota dan beda suku, khawatir restu keluarga.
 - ~~Calon pengantin yang panik soal biaya pernikahan dan resepsi.~~ (dipakai di film 02)
-- Duda muda dengan satu anak yang ingin menikah lagi.
+- ~~Duda muda dengan satu anak yang ingin menikah lagi.~~ (dipakai di film 06)
 - ~~Perempuan yang terlalu memilih karena daftar syarat sempurna.~~ (dipakai di film 05)
 - ~~Lelaki yang belum pernah belajar agama dan malu memulai.~~ (dipakai di film 05)

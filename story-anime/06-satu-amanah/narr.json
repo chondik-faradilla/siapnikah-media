@@ -1,0 +1,151 @@
+[
+ {
+  "t": 0.3,
+  "who": "V",
+  "text": "Yusuf dan Fitri. Satu ayah yang sendirian, satu takut menjadi ibu.",
+  "dur": 5.469
+ },
+ {
+  "t": 6.5,
+  "who": "V",
+  "text": "Yusuf, pemilik warung. Tiga tahun lalu, istrinya wafat.",
+  "say": "Yusuf, pemilik warung. Tiga tahun lalu, istri nya wafat.",
+  "dur": 4.843
+ },
+ {
+  "t": 12.0,
+  "who": "V",
+  "text": "Sejak itu, ia membesarkan Aira seorang diri.",
+  "dur": 3.46
+ },
+ {
+  "t": 16.2,
+  "who": "R",
+  "text": "Siapa yang mau menerima duda dengan anak?",
+  "dur": 2.775
+ },
+ {
+  "t": 19.7,
+  "who": "V",
+  "text": "Fitri, pembuat kue. Pernah dikenalkan pada seorang duda.",
+  "dur": 4.538,
+  "say": "Fitri, pem-buat ku-weh. Pernah dikenalkan pada seorang duda."
+ },
+ {
+  "t": 24.68,
+  "who": "V",
+  "text": "Ia menolak, bahkan sebelum bertemu.",
+  "dur": 2.637
+ },
+ {
+  "t": 28.0,
+  "who": "V",
+  "text": "Bukan karena statusnya. Ia takut tak sanggup.",
+  "say": "Bukan karena status nya. Ia takut tak sanggup.",
+  "dur": 3.339
+ },
+ {
+  "t": 31.74,
+  "who": "N",
+  "text": "Aku bahkan belum pernah jadi ibu.",
+  "dur": 2.455
+ },
+ {
+  "t": 34.9,
+  "who": "V",
+  "text": "Suatu malam, Aira menunjukkan gambarnya.",
+  "say": "Suatu malam, Aira menunjukkan gambar nya.",
+  "dur": 3.079
+ },
+ {
+  "t": 38.38,
+  "who": "A",
+  "text": "Ayah, Aira boleh punya Bunda?",
+  "dur": 2.412
+ },
+ {
+  "t": 41.8,
+  "who": "V",
+  "text": "Yusuf mengisi CV taaruf di siapnikah.id. Jujur, apa adanya.",
+  "say": "Yusuf mengisi C V taaruf di siap nikah dot i d. Jujur, apa adanya.",
+  "dur": 4.854
+ },
+ {
+  "t": 47.4,
+  "who": "V",
+  "text": "Fitri ikut Kelas Pranikah. Ada materi parenting.",
+  "say": "Fitri ikut Kelas Pranikah. Ada materi parenting.",
+  "dur": 3.658
+ },
+ {
+  "t": 51.46,
+  "who": "V",
+  "text": "Ia belajar: menjadi ibu bisa dipelajari.",
+  "dur": 3.056
+ },
+ {
+  "t": 55.2,
+  "who": "V",
+  "text": "Anak itu bukan beban. Tapi amanah.",
+  "dur": 2.885
+ },
+ {
+  "t": 59.6,
+  "who": "V",
+  "text": "Fitri bercerita pada ibunya.",
+  "say": "Fitri bercerita pada ibu nya.",
+  "dur": 1.857
+ },
+ {
+  "t": 61.86,
+  "who": "I",
+  "text": "Ibu juga belajar jadi ibu, Nak. Setiap hari.",
+  "rate": "-10%",
+  "dur": 4.399
+ },
+ {
+  "t": 67.0,
+  "who": "V",
+  "text": "Fitri membaca CV Yusuf, juga tentang Aira.",
+  "say": "Fitri membaca C V Yusuf, juga tentang Aira.",
+  "dur": 3.467
+ },
+ {
+  "t": 71.2,
+  "who": "V",
+  "text": "Lalu, saling tertarik.",
+  "dur": 1.783
+ },
+ {
+  "t": 75.2,
+  "who": "V",
+  "text": "Taaruf pertama, ditemani ayah Fitri.",
+  "dur": 2.895
+ },
+ {
+  "t": 78.5,
+  "who": "R",
+  "text": "Saya datang bersama cerita tentang Aira.",
+  "dur": 3.215
+ },
+ {
+  "t": 82.11,
+  "who": "N",
+  "text": "Saya ingin mengenal Aira juga.",
+  "dur": 2.44
+ },
+ {
+  "t": 85.3,
+  "who": "V",
+  "text": "Kini, tempat kosong di gambar Aira berisi harapan.",
+  "dur": 3.654
+ },
+ {
+  "t": 89.7,
+  "who": "V",
+  "text": "siapnikah.id. Bukan cari jodoh. Tapi siap untuk yang tepat.",
+  "say": "siap nikah dot i d. Bukan cari jodoh. Tapi siap, untuk yang tepat.",
+  "nosub": true,
+  "dur": 5.821
+ }
+]
