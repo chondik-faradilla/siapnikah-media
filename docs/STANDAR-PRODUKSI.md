@@ -29,6 +29,12 @@ Chondik minta strategi konten diubah ke storytelling. Setiap naskah reel mengiku
 (5 ketukan: adegan di frame 0, taruhan, titik balik, perubahan, pelajaran + ajakan kirim ke orang tertentu),
 bagian "siapnikah". Tema dari rotasi di bawah dipakai sebagai sudut cerita. Tokoh rekaan = ilustrasi, bukan kisah nyata.
 
+## Slot -b dipakai seri "Dua Versi" (Chondik, 25 Des 2026)
+27 Des 2026 s.d. 2 Jan 2027: slot -b (19.30) SUDAH TERISI seri "Dua Versi" (video + queue sudah ada).
+Tugas harian JANGAN membuat atau menimpa `<tanggal>-b` di rentang itu; cukup produksi slot -a.
+Aturan umum: kalau `queue/<tanggal>-b.json` sudah ada, lewati slot itu. Setelah 2 Jan, kembali seperti biasa
+kecuali file queue -b berikutnya sudah ada.
+
 ## Rotasi tema (wajib, 9 Des 2026)
 Sebelum memilih topik, jalankan:
 `python scripts/tema.py siapnikah-reels <YYYY-MM-DD>`
