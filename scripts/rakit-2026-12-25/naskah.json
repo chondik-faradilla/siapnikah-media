@@ -1,0 +1,168 @@
+{
+ "a": {
+  "judul": "Lanjut kuliah atau menikah dulu?",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Lanjut kuliah atau *menikah dulu?*",
+    "sub": "Kesempatan kuliah datang saat rencana menikah sedang dibicarakan.",
+    "pose": "hijab-02",
+    "dur": 4.0,
+    "vo": "Bayangkan, kesempatan melanjutkan kuliah datang saat rencana menikah sedang dibicarakan."
+   },
+   {
+    "t": "s",
+    "label": "MENIKAH DULU",
+    "lc": "g",
+    "head": "Punya *teman berjuang.*",
+    "sub": "Tapi waktu dan biaya perlu dibagi.",
+    "pose": "pria-05",
+    "dur": 4.0,
+    "vo": "Menikah dulu, kamu punya teman berjuang, tapi waktu dan biaya perlu dibagi."
+   },
+   {
+    "t": "s",
+    "label": "KULIAH DULU",
+    "lc": "m",
+    "head": "Bisa *lebih fokus.*",
+    "sub": "Tapi ada orang yang mungkin harus menunggu.",
+    "pose": "pria-06",
+    "dur": 4.0,
+    "vo": "Kuliah dulu, kamu bisa lebih fokus, tapi ada orang yang mungkin harus menunggu."
+   },
+   {
+    "t": "b",
+    "id": 341297,
+    "txt": "Tidak ada jawaban yang\ncocok untuk semua orang",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Tidak ada jawaban yang cocok untuk semua orang."
+   },
+   {
+    "t": "b",
+    "id": 170117,
+    "txt": "Apa yang sanggup\nkalian jalani?",
+    "x": 0.7,
+    "dur": 4.0,
+    "vo": "Yang perlu jelas, apa yang sanggup kalian jalani, bukan hanya yang kalian inginkan."
+   },
+   {
+    "t": "s",
+    "label": "GILIRANMU",
+    "lc": "o",
+    "head": "Kamu *pilih yang mana?*",
+    "sub": "",
+    "pose": "wanita-02",
+    "dur": 4.0,
+    "vo": "Kalau kamu di posisi itu, pilih yang mana?"
+   },
+   {
+    "t": "c",
+    "label": "TULIS DI KOMENTAR",
+    "lc": "g",
+    "head": "Lalu siapkan *rencanamu.*",
+    "sub": "",
+    "pose": "hijab-03",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Tulis di komentar, lalu siapkan rencanamu di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ },
+ "b": {
+  "judul": "Calon suami, rumah itu juga bagianmu",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "UNTUK CALON SUAMI",
+    "lc": "o",
+    "head": "Rumah itu juga *bagianmu.*",
+    "sub": "Untuk kamu yang sebentar lagi mengucapkan akad.",
+    "pose": "pria-01",
+    "dur": 4.0,
+    "vo": "Untuk kamu, yang sebentar lagi akan mengucapkan akad."
+   },
+   {
+    "t": "s",
+    "label": "HARI PERTAMA",
+    "lc": "g",
+    "head": "Tidak harus tahu *semua jawaban.*",
+    "sub": "",
+    "pose": "pria-02",
+    "dur": 4.0,
+    "vo": "Kamu tidak harus tahu semua jawaban sejak hari pertama."
+   },
+   {
+    "t": "s",
+    "label": "SAAT LELAH",
+    "lc": "m",
+    "head": "Kamu boleh *mengaku lelah.*",
+    "sub": "",
+    "pose": "kacamata-02",
+    "dur": 4.0,
+    "vo": "Saat lelah, kamu boleh mengaku lelah."
+   },
+   {
+    "t": "s",
+    "label": "SAAT SALAH",
+    "lc": "o",
+    "head": "Belajarlah *meminta maaf.*",
+    "sub": "Tanpa mencari pembelaan.",
+    "pose": "pria-05",
+    "dur": 4.0,
+    "vo": "Saat salah, belajarlah meminta maaf tanpa mencari pembelaan."
+   },
+   {
+    "t": "s",
+    "label": "DENGARKAN DIA",
+    "lc": "g",
+    "head": "*Sampai selesai.*",
+    "sub": "Sebelum menawarkan jalan keluar.",
+    "pose": "hijab-01",
+    "dur": 4.0,
+    "vo": "Dengarkan dia sampai selesai, sebelum menawarkan jalan keluar."
+   },
+   {
+    "t": "b",
+    "id": 175152,
+    "txt": "Ambil bagianmu\ntanpa menunggu diminta",
+    "x": 0.5,
+    "dur": 4.0,
+    "vo": "Urusan rumah bukan hanya miliknya, jadi ambil bagianmu tanpa menunggu diminta."
+   },
+   {
+    "t": "s",
+    "label": "BELUM TAHU CARANYA?",
+    "lc": "m",
+    "head": "Bertanyalah, *lalu belajar.*",
+    "sub": "",
+    "pose": "pria-04",
+    "dur": 4.0,
+    "vo": "Kalau kamu belum tahu caranya, bertanyalah, lalu belajar."
+   },
+   {
+    "t": "b",
+    "id": 154140,
+    "txt": "Semoga rumahmu jadi\ntempat kalian tumbuh",
+    "x": 0.12,
+    "dur": 4.0,
+    "vo": "Semoga rumahmu menjadi tempat kalian berdua bisa tumbuh."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI SINI",
+    "lc": "o",
+    "head": "Siapkan *langkahmu.*",
+    "sub": "",
+    "pose": "pria-08",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Siapkan langkahmu bersama siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
