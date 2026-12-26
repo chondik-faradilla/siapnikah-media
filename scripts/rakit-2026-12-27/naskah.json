@@ -1,0 +1,85 @@
+{
+ "a": {
+  "judul": "Nada suaramu di rumah",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "BERHENTI SEBENTAR",
+    "lc": "o",
+    "head": "Ingat percakapan terakhirmu *dengan orang rumah.*",
+    "sub": "",
+    "pose": "hijab-02",
+    "dur": 4.0,
+    "vo": "Coba berhenti sebentar, dan ingat percakapan terakhirmu dengan orang rumah."
+   },
+   {
+    "t": "b",
+    "id": 363828,
+    "txt": "Bagaimana nada suaramu\nsaat menjawab mereka?",
+    "x": 0.72,
+    "dur": 4.0,
+    "vo": "Bagaimana nada suaramu saat menjawab mereka?"
+   },
+   {
+    "t": "s",
+    "label": "COBA BANDINGKAN",
+    "lc": "g",
+    "head": "Sama lembutnya dengan saat bicara *kepada teman?*",
+    "sub": "",
+    "pose": "pria-02",
+    "dur": 4.0,
+    "vo": "Apakah sama lembutnya dengan saat kamu bicara kepada teman?"
+   },
+   {
+    "t": "s",
+    "label": "KALAU BERBEDA",
+    "lc": "m",
+    "head": "Apa yang *membuatnya berbeda?*",
+    "sub": "",
+    "pose": "wanita-02",
+    "dur": 4.0,
+    "vo": "Kalau berbeda, apa yang membuatnya berbeda?"
+   },
+   {
+    "t": "s",
+    "label": "TENANG",
+    "lc": "g",
+    "head": "Bukan untuk *menyalahkan dirimu.*",
+    "sub": "",
+    "pose": "hijab-01",
+    "dur": 4.0,
+    "vo": "Ini bukan untuk menyalahkan dirimu."
+   },
+   {
+    "t": "b",
+    "id": 14476,
+    "txt": "Cara kita bicara hari ini\nbisa ikut terbawa\nke rumah tanggamu nanti",
+    "x": 0.35,
+    "dur": 4.0,
+    "vo": "Cara kita bicara hari ini bisa ikut terbawa ke rumah tanggamu nanti."
+   },
+   {
+    "t": "s",
+    "label": "HARI INI",
+    "lc": "o",
+    "head": "Pilih satu percakapan. *Jalani lebih pelan.*",
+    "sub": "",
+    "pose": "pria-04",
+    "dur": 4.0,
+    "vo": "Pilih satu percakapan hari ini untuk dijalani lebih pelan."
+   },
+   {
+    "t": "c",
+    "label": "MULAI DARI DIRI",
+    "lc": "o",
+    "head": "Kenali dirimu *lebih jujur.*",
+    "sub": "",
+    "pose": "hijab-03",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Kenali dirimu lebih jujur di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
