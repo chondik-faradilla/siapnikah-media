@@ -1,0 +1,141 @@
+[
+ {
+  "t": 0.3,
+  "who": "V",
+  "text": "Rizal dan Dewi. Beda kota, beda suku, sama-sama takut soal restu.",
+  "dur": 5.811
+ },
+ {
+  "t": 6.9,
+  "who": "V",
+  "text": "Rizal, guru SMK di Padang.",
+  "say": "Rizal, guru S M K di Padang.",
+  "dur": 2.579
+ },
+ {
+  "t": 9.88,
+  "who": "V",
+  "text": "Keluarganya berharap menantu dari kampung sendiri.",
+  "say": "Keluarga nya berharap menantu dari kampung sendiri.",
+  "dur": 2.967
+ },
+ {
+  "t": 13.6,
+  "who": "R",
+  "text": "Kalau calonku bukan orang Minang, Amak setuju tidak, ya?",
+  "dur": 4.608
+ },
+ {
+  "t": 19.0,
+  "who": "V",
+  "text": "Dewi, penjahit di Solo. Anak bungsu, tinggal berdua dengan ibunya.",
+  "say": "Dewi, penjahit di Solo. Anak bungsu, tinggal berdua dengan ibu nya.",
+  "dur": 5.572
+ },
+ {
+  "t": 25.3,
+  "who": "N",
+  "text": "Kalau aku pergi jauh, siapa yang menemani Ibu?",
+  "dur": 3.441
+ },
+ {
+  "t": 29.7,
+  "who": "V",
+  "text": "Di siapnikah.id, mereka saling membaca CV taaruf.",
+  "say": "Di siap nikah dot i d, mereka saling membaca C V taaruf.",
+  "dur": 4.13
+ },
+ {
+  "t": 34.23,
+  "who": "V",
+  "text": "Mereka cocok, tapi kotanya jauh.",
+  "say": "Mereka cocok, tapi kota nya jauh.",
+  "dur": 2.421
+ },
+ {
+  "t": 37.4,
+  "who": "V",
+  "text": "Keduanya bertanya pada Pendamping Pranikah.",
+  "say": "Kedua nya bertanya pada Pendamping Pranikah.",
+  "dur": 2.675
+ },
+ {
+  "t": 40.48,
+  "who": "V",
+  "text": "Pesannya: libatkan keluarga sejak awal, dengan jujur.",
+  "say": "Pesan nya: libatkan keluarga sejak awal, dengan jujur.",
+  "dur": 4.26
+ },
+ {
+  "t": 45.5,
+  "who": "V",
+  "text": "Rizal menuntaskan belajarnya, dan mendapat Tanda Siap Menikah.",
+  "say": "Rizal menuntaskan belajar nya, dan mendapat Tanda Siap Menikah.",
+  "dur": 4.173
+ },
+ {
+  "t": 50.5,
+  "who": "V",
+  "text": "Beda suku bukan halangan. Yang utama, satu iman.",
+  "dur": 4.296
+ },
+ {
+  "t": 55.5,
+  "who": "V",
+  "text": "Rizal bercerita pada Amak.",
+  "dur": 1.69
+ },
+ {
+  "t": 57.59,
+  "who": "I",
+  "text": "Amak cari agama dan akhlaknya, Nak. Bukan kampungnya.",
+  "say": "Amak cari agama dan akh lak nya, Nak. Bukan kampung nya.",
+  "rate": "-10%",
+  "dur": 4.911
+ },
+ {
+  "t": 63.3,
+  "who": "V",
+  "text": "Di Solo, ibu Dewi pun merestui.",
+  "dur": 2.563
+ },
+ {
+  "t": 67.3,
+  "who": "V",
+  "text": "Lalu, saling tertarik.",
+  "dur": 1.783
+ },
+ {
+  "t": 71.3,
+  "who": "V",
+  "text": "Taaruf pertama di Solo. Rizal datang bersama Amak, ditemani ayah Dewi.",
+  "dur": 5.581
+ },
+ {
+  "t": 77.6,
+  "who": "R",
+  "text": "Saya datang dari Padang, membawa niat baik.",
+  "dur": 3.253
+ },
+ {
+  "t": 81.25,
+  "who": "N",
+  "text": "Jauh itu bukan alasan, kalau niatnya sama.",
+  "say": "Jauh itu bukan alasan, kalau niat nya sama.",
+  "dur": 3.561
+ },
+ {
+  "t": 85.6,
+  "who": "V",
+  "text": "Dua kota, dua adat. Satu niat yang sama.",
+  "dur": 3.776
+ },
+ {
+  "t": 90.4,
+  "who": "V",
+  "text": "siapnikah.id. Bukan cari jodoh. Tapi siap untuk yang tepat.",
+  "say": "siap nikah dot i d. Bukan cari jodoh. Tapi siap, untuk yang tepat.",
+  "nosub": true,
+  "dur": 5.821
+ }
+]
