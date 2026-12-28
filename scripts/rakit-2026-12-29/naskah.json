@@ -1,0 +1,85 @@
+{
+ "a": {
+  "judul": "Surat untuk ibu sebelum anaknya menikah",
+  "blocks": [
+   {
+    "t": "s",
+    "label": "BAYANGKAN",
+    "lc": "o",
+    "head": "Malam sebelum akad, *kamu menulis surat ini untuk ibumu.*",
+    "sub": "",
+    "pose": "hijab-02",
+    "dur": 4.0,
+    "vo": "Bayangkan, malam sebelum akad, kamu menulis surat ini untuk ibumu."
+   },
+   {
+    "t": "s",
+    "label": "IBU",
+    "lc": "g",
+    "head": "Sebentar lagi aku akan belajar *mengurus rumahku sendiri.*",
+    "sub": "",
+    "pose": "hijab-08",
+    "dur": 4.0,
+    "vo": "Ibu, sebentar lagi aku akan belajar mengurus rumahku sendiri."
+   },
+   {
+    "t": "b",
+    "id": 1027,
+    "txt": "Kalau dulu aku\nmenjawab seadanya,\nmaafkan aku",
+    "x": 0.46,
+    "dur": 4.0,
+    "vo": "Kalau dulu aku menjawab seadanya saat Ibu bertanya kabar, maafkan aku."
+   },
+   {
+    "t": "s",
+    "label": "SEKARANG",
+    "lc": "m",
+    "head": "Aku ingin mendengar pertanyaan itu *lebih lama.*",
+    "sub": "",
+    "pose": "hijab-01",
+    "dur": 4.0,
+    "vo": "Sekarang aku ingin mendengar pertanyaan itu lebih lama."
+   },
+   {
+    "t": "s",
+    "label": "KALAU NANTI",
+    "lc": "g",
+    "head": "Aku jarang pulang, *ingatkan aku dengan lembut.*",
+    "sub": "",
+    "pose": "hijab-05",
+    "dur": 4.0,
+    "vo": "Kalau nanti aku jarang pulang, ingatkan aku dengan lembut."
+   },
+   {
+    "t": "s",
+    "label": "DOAKAN AKU",
+    "lc": "o",
+    "head": "Menjadi pasangan yang *sabar dan jujur.*",
+    "sub": "",
+    "pose": "hijab-06",
+    "dur": 4.0,
+    "vo": "Doakan aku menjadi pasangan yang sabar dan jujur."
+   },
+   {
+    "t": "b",
+    "id": 115458,
+    "txt": "Izinkan aku tetap\nmenjadi anakmu",
+    "x": 0.37,
+    "dur": 4.0,
+    "vo": "Dan izinkan aku tetap menjadi anakmu."
+   },
+   {
+    "t": "c",
+    "label": "DARI KAMI",
+    "lc": "o",
+    "head": "Kirim ini *untuk ibumu.*",
+    "sub": "",
+    "pose": "hijab-03",
+    "dur": 4.0,
+    "btn": "Cek kesiapanmu",
+    "vo": "Kirim ini untuk ibumu, dari kami di siapnikah titik id."
+   }
+  ],
+  "pool": []
+ }
+}
