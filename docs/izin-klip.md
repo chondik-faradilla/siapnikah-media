@@ -16,3 +16,9 @@ Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri u
 4. Sumber dan lisensi tampil di video dan caption. Catat di tabel di atas sebelum masuk antrean.
 5. Infodokter: klaim kesehatan dicek dulu, tidak menampilkan pasien. Optimis: potongan berita TV biasanya tidak berlisensi bebas;
    pakai yang CC BY atau rilis resmi yang mengizinkan.
+
+## Susunan klip (Chondik, 29 Des 2026; menggantikan pembagian 40% di STORYTELLING.md untuk klip kajian)
+1. Bumper 2-3 detik: wajah pembicara digelapkan, judul besar, "bersama [nama]", satu kalimat pengantar.
+2. Ceramah UTUH: satu potongan menerus dengan wajah dan suara asli, tanpa narasi kita. Papan nama + sumber + lisensi tampil terus.
+   Judul dan gambar gaya brand di bawahnya.
+3. CTA 3-4 detik: ajakan kirim + alamat situs.
