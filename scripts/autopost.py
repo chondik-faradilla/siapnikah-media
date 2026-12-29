@@ -4,7 +4,8 @@ Secrets (GitHub repo settings): META_PAGE_TOKEN, THREADS_TOKEN
 Variables: IG_USER_ID, FB_PAGE_ID, THREADS_USER_ID
 Queue item (queue/<YYYY-MM-DD>-<slot>.json):
 {"publish_after": "2026-11-24T11:30:00+07:00", "video_url": "...mp4", "cover_url": "...jpg",
- "caption": "...", "threads": ["text 1", "text 2"]}
+ "caption": "...", "threads": ["text 1", "text 2"], "durasi": 120}
+"durasi" (detik) wajib diisi untuk video > 90 detik.
 """
 import json, os, sys, time, glob, datetime, urllib.request, urllib.parse
 
@@ -53,7 +54,15 @@ def page_token():
     return r.get("access_token") or ENV["META_PAGE_TOKEN"]
 
 
+def fb_video(item):
+    """Video > 90 detik: /video_reels hanya menerima 3-90 detik (error 1363128), jadi lewat /videos."""
+    return call(f"{G}/{ENV['FB_PAGE_ID']}/videos", {"file_url": item["video_url"], "description": item["caption"],
+                                                    "access_token": page_token()})["id"]
+
+
 def fb_reel(item):
+    if item.get("durasi", 0) > 90:
+        return fb_video(item)
     tok, page = page_token(), ENV["FB_PAGE_ID"]
     vid = call(f"{G}/{page}/video_reels", {"upload_phase": "start", "access_token": tok})["video_id"]
     req = urllib.request.Request(f"https://rupload.facebook.com/video-upload/v21.0/{vid}", method="POST",
