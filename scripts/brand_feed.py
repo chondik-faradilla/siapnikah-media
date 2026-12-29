@@ -10,6 +10,8 @@ import datetime, json, os, pathlib, sys, time, urllib.error, urllib.parse, urlli
 
 G = "https://graph.facebook.com/v21.0"
 BRAND = {"3dpotret": ("1736155766641671", "3dpotret"), "markbro": ("107991544219886", "hai.markbro")}
+# Halaman pemilik tautan IG bila berbeda dari Halaman tempat posting FB (@hai.markbro tertaut ke Halaman "Markbro").
+IG_PAGE = {"markbro": "101048364924499"}
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 REPO = "chondik-faradilla/siapnikah-media"
 MAKS = 3       # percobaan sebelum item diarsipkan sebagai gagal
@@ -35,6 +37,12 @@ def akses(brand, tok):
     d = call(page, fields="name,access_token,instagram_business_account{id,username}", access_token=tok)
     ig = d.get("instagram_business_account") or {}
     print("Halaman FB:", d.get("name"), "| token halaman:", "ada" if d.get("access_token") else "TIDAK ADA")
+    if brand in IG_PAGE:
+        try:
+            ig = call(IG_PAGE[brand], fields="instagram_business_account{id,username}",
+                      access_token=tok).get("instagram_business_account") or {}
+        except RuntimeError as e:
+            ig = {}; print("Halaman IG tidak terbaca:", e)
     cocok = ig.get("username") == harap
     print(f"IG tertaut: {ig.get('username')} | seharusnya: {harap} |", "COCOK" if cocok else "TIDAK COCOK, IG dilewati")
     return page, d.get("access_token"), (ig["id"] if cocok else None)

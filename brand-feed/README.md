@@ -52,4 +52,4 @@ Rincian audit: dokumen Project Markbro.com `claude/riset-ig/audit-markbro-3dpotr
 - 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Layanan HANYA Surabaya dan Malang (Chondik, 29 Des 2026): sebut dua kota ini di tiap caption dan jangan menawarkan ke luar kota atau menyebut kit DIY.
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
 - Caption: kalimat pembuka yang dekat dengan pembaca, isi singkat yang berguna, satu ajakan (utamakan ajakan kirim ke orang tertentu), maksimal 5 tagar. Jangan mengulang caption lama.
-- IG MARKBro otomatis dilewati selama Halaman FB hai.markbro masih tertaut ke @chondik. Jangan ubah pengaman ini.
+- IG MARKBro (@hai.markbro) tertaut ke Halaman FB "Markbro" (101048364924499), bukan ke Halaman hai.markbro; diatur di IG_PAGE pada scripts/brand_feed.py (30 Des 2026). Pengaman username tetap berlaku: IG dilewati bila yang tertaut bukan hai.markbro. Jangan ubah pengaman ini.
