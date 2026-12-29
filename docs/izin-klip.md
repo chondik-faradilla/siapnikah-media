@@ -26,6 +26,6 @@ Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri u
 3. CTA 3-4 detik: ajakan kirim + alamat situs.
 
 ## Teknis klip 2 menit
-- Perakit: `scripts/klip-ceramah/klip3.py` (+ `cfg3.py` isi tiap klip, `face.py` pelacak wajah).
+- Langkah lengkap: `scripts/klip-ceramah/PANDUAN.md`.
 - Isi `durasi` (detik) di item antrean. Facebook menolak Reels lewat API di atas 90 detik, jadi autopost memakai /videos.
 - TikTok: tambah item di `klip-tiktok.json` (channel, nama, tanggal, video_url, caption). Mini PC (tiktok-buffer/posting.py) mengambilnya.
