@@ -38,7 +38,7 @@ Gaya krem + foto realistis (8-13 Des) DIHENTIKAN. Acuan: postingan lama @3dpotre
 ## Strategi 3DPotret (13 Des 2026, dari audit 30 reels @3dpotret)
 Temuan: konten produk dan orang asli 3-5x median views. Ucapan hari besar dan tips parenting umum paling bawah.
 0. STORYTELLING (wajib, 23 Des 2026): carousel dan reels 3DPotret ditulis sebagai cerita 5 ketukan dari `docs/STORYTELLING.md` bagian "3DPotret": slide 1 / frame 0 = adegan tokoh + momen konkret, lalu taruhan, titik balik, perubahan, dan penutup pelajaran + "Kirim ke ibu baru yang kamu sayang". Tokoh rekaan = ilustrasi, bukan pelanggan.
-1. Tiap hari minimal 1 dari 2 slot adalah konten PRODUK: apa yang dibuat, untuk siapa (ibu hamil, kado lahiran), cara pesan, home service Surabaya dan Malang, kit DIY. Slot lain boleh cerita/renungan sesuai rotasi tema. Awali `topik` dengan `produk:` atau `cerita:` sebelum tulisan tema.
+1. Tiap hari minimal 1 dari 2 slot adalah konten PRODUK: apa yang dibuat, untuk siapa (ibu hamil, kado lahiran), cara pesan, home service Surabaya dan Malang. Slot lain boleh cerita/renungan sesuai rotasi tema. Awali `topik` dengan `produk:` atau `cerita:` sebelum tulisan tema.
 2. Slot produk berbentuk carousel 3-5 slide: slide 1 hook, slide tengah isi, slide akhir satu ajakan (simpan, kirim ke teman, atau chat WA di bio).
 3. WAJIB skor hook: tulis 3 pilihan ke file, jalankan `python3 scripts/ig_hookscore.py hooks.txt` (penilai dari skill markbro-instagram), pakai yang tertinggi. Syarat tayang: skor minimal 60 dan tanpa "dealbreaker"; kalau belum, tulis ulang. Catat skor di `topik` (mis. `hook 87`). Berlaku untuk slot produk dan cerita.
 3b. Hook = judul slide 1 dan kalimat pertama caption. Maksimal 12 kata, langsung isi, tanpa sapaan, ada hal konkret. Tulis 3 pilihan dari bentuk berbeda, pakai yang paling konkret: larangan ("Jangan ..."), pertanyaan yang benar-benar sering ditanyakan, "tidak perlu ...", daftar bernomor, pembalik anggapan.
@@ -49,7 +49,7 @@ Temuan: konten produk dan orang asli 3-5x median views. Ucapan hari besar dan ti
 Rincian audit: dokumen Project Markbro.com `claude/riset-ig/audit-markbro-3dpotret-2026-12.md`.
 
 ## Aturan isi
-- 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Home service: Surabaya dan Malang. Di luar itu: kit DIY di Tokopedia "3dpotret".
+- 3DPotret: replika TANGAN dan KAKI bayi/anak, bukan wajah. Jangan pernah menyebut bahan cetaknya. Foto AI hanya untuk suasana; hasil replika wajib foto asli. Jangan mengarang testimoni, harga, atau promo. Layanan HANYA Surabaya dan Malang (Chondik, 29 Des 2026): sebut dua kota ini di tiap caption dan jangan menawarkan ke luar kota atau menyebut kit DIY.
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
 - Caption: kalimat pembuka yang dekat dengan pembaca, isi singkat yang berguna, satu ajakan (utamakan ajakan kirim ke orang tertentu), maksimal 5 tagar. Jangan mengulang caption lama.
 - IG MARKBro otomatis dilewati selama Halaman FB hai.markbro masih tertaut ke @chondik. Jangan ubah pengaman ini.
