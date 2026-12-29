@@ -32,7 +32,7 @@ bagian "siapnikah". Tema dari rotasi di bawah dipakai sebagai sudut cerita. Toko
 ## Slot -b dipakai seri "Dua Versi" (Chondik, 25 Des 2026)
 27 Des 2026 s.d. 2 Jan 2027: slot -b (19.30) SUDAH TERISI seri "Dua Versi" (video + queue sudah ada).
 Tugas harian JANGAN membuat atau menimpa `<tanggal>-b` di rentang itu; cukup produksi slot -a.
-Slot -a (11.30) tanggal 30 dan 31 Des 2026 juga SUDAH TERISI klip kajian; jangan ditimpa.
+Slot -a (11.30) tanggal 30 Des 2026 s.d. 2 Jan 2027 juga SUDAH TERISI klip kajian 2 menit (SunnahFit 30 dan 31 Des juga); jangan ditimpa.
 Aturan umum: kalau `queue/<tanggal>-a.json` atau `queue/<tanggal>-b.json` sudah ada, lewati slot itu. Setelah 2 Jan, kembali seperti biasa
 kecuali file queue -b berikutnya sudah ada.
 

@@ -5,6 +5,8 @@ Satu baris per sumber. Klip hanya boleh dipakai kalau sumbernya tercatat di sini
 | Brand | Sumber (akun/kanal) | Jenis izin | Bukti izin (tautan/berkas) | Tanggal | Catatan |
 |---|---|---|---|---|---|
 | siapnikah | Al-Bahjah TV (Buya Yahya), video 2HuOGJeWok4 | CC BY (YouTube) | https://www.youtube.com/watch?v=2HuOGJeWok4 ; berkas dari archive.org/details/paksu-wajib-tahu-tips-menghadapi-istri-yang-cerewet-buya-yahya | 29 Des 2026 | Dipakai 30 dan 31 Des slot a. Lisensi berlaku per video, bukan sekanal. |
+| siapnikah | Al-Bahjah TV (Buya Yahya), video SiBNqiVaG_M | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=SiBNqiVaG_M ; berkas dari archive.org/details/kiat-menggapai-hidup-indah-di-dalam-rumah-tangga-buya-yahya | 29 Des 2026 | 31 Des, 1 dan 2 Jan slot a. Momen terpakai: 581-719, 709-831, 1263-1378 detik. |
+| SunnahFit | Al-Bahjah TV (Buya Yahya), video uvuQwCbxoug | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=uvuQwCbxoug ; berkas dari archive.org/details/cara-hidup-agar-bisa-lebih-bahagia-buya-yahya | 29 Des 2026 | 30 dan 31 Des. Momen terpakai: 62-331 detik. |
 
 ## Alur klip otomatis, semua brand (Chondik, 29 Des 2026)
 Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri untuk siapnikah, Infodokter, dan Optimis.
@@ -12,7 +14,7 @@ Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri u
    Label berlaku per video. Pilih kanal pemilik asli, bukan akun pengunggah ulang.
 2. Unduh dari sumber yang menyediakan unduhan (archive.org, Wikimedia Commons, Pexels, Pixabay). Jangan mengakali blokir atau
    permintaan login YouTube. Unggahan arsip tanpa label lisensi hanya dipakai kalau video aslinya terbukti CC BY.
-3. Transkrip, pilih momen utuh maks 30 detik, jangan mengubah maksud pembicara. Rakit dengan `scripts/klip-ceramah/`.
+3. Transkrip, pilih momen utuh MINIMAL 2 menit (Chondik, 29 Des 2026), maks 2 menit 50 detik, jangan mengubah maksud pembicara. Rakit dengan `scripts/klip-ceramah/`.
 4. Sumber dan lisensi tampil di video dan caption. Catat di tabel di atas sebelum masuk antrean.
 5. Infodokter: klaim kesehatan dicek dulu, tidak menampilkan pasien. Optimis: potongan berita TV biasanya tidak berlisensi bebas;
    pakai yang CC BY atau rilis resmi yang mengizinkan.
@@ -22,3 +24,8 @@ Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri u
 2. Ceramah UTUH: satu potongan menerus dengan wajah dan suara asli, tanpa narasi kita. Papan nama + sumber + lisensi tampil terus.
    Judul dan gambar gaya brand di bawahnya.
 3. CTA 3-4 detik: ajakan kirim + alamat situs.
+
+## Teknis klip 2 menit
+- Perakit: `scripts/klip-ceramah/klip3.py` (+ `cfg3.py` isi tiap klip, `face.py` pelacak wajah).
+- Isi `durasi` (detik) di item antrean. Facebook menolak Reels lewat API di atas 90 detik, jadi autopost memakai /videos.
+- TikTok: tambah item di `klip-tiktok.json` (channel, nama, tanggal, video_url, caption). Mini PC (tiktok-buffer/posting.py) mengambilnya.
