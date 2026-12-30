@@ -20,7 +20,7 @@ for i,x in enumerate(c['vo']):
    except Exception:time.sleep(4)
   subprocess.run(['ffmpeg','-v','error','-y','-i','t_'+f+'.mp3','-af','silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse','-ar','48000','-ac','1',f],check=True)
  VO.append(norm(rd('-i',f),-19))
-tc=.08+len(VO[0])/SR+.35;to=tc+R1-R0;END=to+len(VO[1])/SR+1.5
+tc=.08+len(VO[0])/SR+.35;to=tc+R1-R0;END=to+len(VO[1])/SR+1.5;tv=tc+c.get('lead',0) # lead: bumper ditahan (detik) saat awal sumber masih kartu judul, suara tetap utuh
 # subtitle: teks koreksi dipasangkan ke waktu kata whisper
 cn=lambda s:max(1,len(re.sub(r'\W','',s)));CAP=[]
 SEG=[(s[0][1],s[-1][2],s,c['t'].get(i,' '.join(w[0] for w in s).replace(' -','-'))) for i,s in enumerate(json.load(open(f'../cc/t_{K}.json'))) if s]+[(a,b,None,t) for a,b,t in c.get('ex',[])]
@@ -43,7 +43,7 @@ CAP.sort()
 for j in range(len(CAP)-1):CAP[j][1]=min(CAP[j][1],CAP[j+1][0])
 CAP=[x for x in CAP if x[0]>=tc-.1 and x[0]<to]
 # jalur wajah
-F=json.load(open(f'f_{K}.json'));xs=np.array([np.nan if r[0] is None else r[0] for r in F]);ii=np.arange(len(xs));ok=~np.isnan(xs);xs=np.interp(ii,ii[ok],xs[ok]);fy=np.median([r[1] for r in F if r[0]])
+F=json.load(open(f'f_{K}.json'));F=[[None]*4 if i<c.get('lead',0)*3 else r for i,r in enumerate(F)];xs=np.array([np.nan if r[0] is None else r[0] for r in F]);ii=np.arange(len(xs));ok=~np.isnan(xs);xs=np.interp(ii,ii[ok],xs[ok]);fy=np.median([r[1] for r in F if r[0]])
 sp=[0]+[i for i in range(1,len(xs)) if abs(xs[i]-xs[i-1])>170]+[len(xs)];PX=np.concatenate([gaussian_filter1d(xs[a:b],4,mode='nearest') for a,b in zip(sp,sp[1:])])
 cw=c.get('cw',{'paksu':800,'kiat':900,'bahagia':800}[c['src']]);ch=cw*TH/W;cy0=int(np.clip(fy-.46*ch,*{'paksu':(0,846-ch),'kiat':(138,942-ch),'bahagia':(0,1080-ch)}[c['src']]))
 def crop(fr,u):
@@ -108,7 +108,7 @@ if only:
  R=[]
  for t in only:
   if t<0:t=END+t
-  if t<tc or t>=to:R.append(card('bump' if t<tc else 'cta',.5,3))
+  if t<tv or t>=to:R.append(card('bump' if t<tv else 'cta',.5,3))
   else:S=Src(R0+t-tc);R.append(frame(t,S.rd()));S.p.kill()
  cv2.imwrite(f'{K}_s.jpg',cv2.hconcat([cv2.resize(x,(270,480),interpolation=cv2.INTER_AREA) for x in R]));print(K,round(END,1),len(CAP),max(len(x[2]) for x in CAP));sys.exit()
 A=np.zeros(int(END*SR)+SR);rng=np.random.default_rng(2)
@@ -120,12 +120,12 @@ N=int(END*FPS);O=f'out/{c["slug"]}';e=subprocess.Popen(['ffmpeg','-v','error','-
 S=None
 for n in range(N):
  t=n/FPS
- if t<tc:f=card('bump',t,tc)
+ if t<tv:f=card('bump',t,tv)
  elif t<to:
-  if S is None:S=Src(R0)
+  if S is None:S=Src(R0+tv-tc)
   f=frame(t,S.rd())
  else:f=card('cta',t-to,END-to)
- for q in(tc,to):
+ for q in(tv,to):
   if 0<=t-q<.13:f=cv2.add(f,np.full_like(f,int(130*(1-(t-q)/.13))))
  e.stdin.write(f.tobytes())
  if n==0:cv2.imwrite(O+'-cover.jpg',f,[1,92])
