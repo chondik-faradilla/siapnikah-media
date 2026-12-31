@@ -27,12 +27,14 @@ jobs:
         brand: ["3dpotret", "markbro"]
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # run yang sempat antre membaca antrean terbaru, supaya tidak posting dobel
       - name: Posting
         if: github.event_name == 'schedule' || github.event.inputs.brand == 'semua' || github.event.inputs.brand == matrix.brand
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           MODE: ${{ github.event_name == 'schedule' && 'post' || github.event.inputs.mode }}
-        run: python3 scripts/brand_feed.py "${{ matrix.brand }}" "$MODE"
+        run: GITHUB_SHA=$(git rev-parse HEAD) python3 scripts/brand_feed.py "${{ matrix.brand }}" "$MODE"
       - name: Simpan status
         if: always()
         run: |

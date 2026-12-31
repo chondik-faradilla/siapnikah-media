@@ -26,6 +26,8 @@ jobs:
       POSTED_DIR: sunnahfit/posted
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # run yang sempat antre membaca antrean terbaru, supaya tidak posting dobel
       - name: Cek akses SunnahFit
         run: python3 scripts/sunnahfit_cek.py
       - name: Publish next due item

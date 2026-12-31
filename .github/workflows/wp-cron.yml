@@ -76,6 +76,7 @@ jobs:
               ping
               autopost_if_due
               threads_if_due
+              python3 scripts/pemicu_cadangan.py || true  # 3DPotret, MARKBro, SunnahFit
               [ "$i" -lt 22 ] && sleep 900
             done
             # Sambung: 1 run sore (dipicu tugas harian 16:47 WIB) + 3 sambungan
