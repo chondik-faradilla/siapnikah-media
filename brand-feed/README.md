@@ -1,6 +1,14 @@
 # brand-feed: feed 3DPotret dan MARKBro, 2x sehari
 
 Workflow `brand-feed.yml` jalan 11:23 dan 18:23 WIB. Satu item per brand per run.
+Jadwal GitHub sering telat, jadi `wp-cron.yml` menjalankan `scripts/pemicu_cadangan.py` tiap 15 menit dan memicu workflow ini (dan SunnahFit) bila ada item jatuh tempo (31 Des 2026).
+
+## Bukti sebelum lapor (wajib, 31 Des 2026)
+Tugas 30 Des malam selesai "berhasil" tanpa mengisi antrean, sehingga 3DPotret kosong pada 31 Des. Karena itu, SEBELUM lapor:
+1. `git fetch origin main`, lalu `git ls-tree -r --name-only origin/main brand-feed/<brand>/queue` harus memuat `<besok>-pagi.json` DAN `<besok>-sore.json`, keduanya `"acc": true`, dan semua file di `media` ada di `origin/main`.
+2. Push carousel pagi begitu lolos, jangan menunggu carousel sore selesai.
+3. Bila belum lengkap, kerjakan lagi. Gambar yang gagal dibuat bukan alasan slot kosong: susun tanpa gambar.
+4. Bila tetap tidak bisa, baris PERTAMA laporan harus berbunyi "ANTREAN KOSONG: <brand> <slot>, sebab: ...".
 
 1. Tulis spesifikasi JSON, susun gambar: `python3 scripts/brand_poster.py spec.json brand-feed/<brand>/media/<tgl>-<pagi|sore>-1.jpg`
 2. Lihat gambarnya. Teks tidak boleh menutup wajah atau objek utama.
