@@ -1,0 +1,127 @@
+[
+ {
+  "t": 0.3,
+  "who": "V",
+  "text": "Bayu malu karena utang. Rani merasa sudah terlambat.",
+  "dur": 3.766
+ },
+ {
+  "t": 6.8,
+  "who": "V",
+  "text": "Bayu, staf admin ekspedisi. Gajinya habis untuk cicilan.",
+  "say": "Bayu, staf admin ekspedisi. Gaji nya habis untuk cicilan.",
+  "dur": 4.845
+ },
+ {
+  "t": 12.4,
+  "who": "R",
+  "text": "Siapa yang mau menikah dengan orang yang masih berutang?",
+  "dur": 3.549
+ },
+ {
+  "t": 17.1,
+  "who": "V",
+  "text": "Rani, pustakawan, tiga puluh lima tahun.",
+  "dur": 3.383
+ },
+ {
+  "t": 21.7,
+  "who": "N",
+  "text": "Usiaku sudah tiga puluh lima. Apa aku sudah terlambat?",
+  "dur": 5.169
+ },
+ {
+  "t": 27.6,
+  "who": "V",
+  "text": "Di siapnikah.id, Bayu menghitung anggarannya. Cicilannya hampir separuh gaji.",
+  "say": "Di siap nikah dot i d, Bayu menghitung anggaran nya. Cicilan nya hampir separuh gaji.",
+  "dur": 5.996
+ },
+ {
+  "t": 34.3,
+  "who": "V",
+  "text": "Ia berhenti berutang, dan mulai melunasinya, bulan demi bulan.",
+  "say": "Ia berhenti berutang, dan mulai melunasi nya, bulan demi bulan.",
+  "dur": 4.501
+ },
+ {
+  "t": 39.6,
+  "who": "V",
+  "text": "Rani mengisi Cermin Diri Pranikah. Yang ditanya bukan umurnya, tapi kesiapannya.",
+  "say": "Rani mengisi Cermin Diri Pranikah. Yang ditanya bukan umur nya, tapi kesiapan nya.",
+  "dur": 5.973
+ },
+ {
+  "t": 46.3,
+  "who": "V",
+  "text": "Menikah bukan soal usia atau saldo. Tapi soal jujur, dan siap.",
+  "dur": 5.029
+ },
+ {
+  "t": 52.1,
+  "who": "V",
+  "text": "Bayu menulis CV taaruf dengan jujur, termasuk cicilannya.",
+  "say": "Bayu menulis C V taaruf dengan jujur, termasuk cicilan nya.",
+  "dur": 4.268
+ },
+ {
+  "t": 56.77,
+  "who": "V",
+  "text": "Rani membacanya, dan justru merasa tenang.",
+  "say": "Rani membaca nya, dan justru merasa tenang.",
+  "dur": 3.047
+ },
+ {
+  "t": 60.6,
+  "who": "V",
+  "text": "Rani bercerita pada ibunya.",
+  "say": "Rani bercerita pada ibu nya.",
+  "dur": 1.846
+ },
+ {
+  "t": 62.85,
+  "who": "I",
+  "text": "Lelaki yang jujur sejak awal, itu tanda ia bertanggung jawab, Nak.",
+  "rate": "-10%",
+  "dur": 5.158
+ },
+ {
+  "t": 68.8,
+  "who": "V",
+  "text": "Lalu, saling tertarik.",
+  "dur": 1.783
+ },
+ {
+  "t": 72.8,
+  "who": "V",
+  "text": "Taaruf pertama di rumah Rani, ditemani ayah dan ibunya.",
+  "say": "Taaruf pertama di rumah Rani, ditemani ayah dan ibu nya.",
+  "dur": 3.882
+ },
+ {
+  "t": 77.8,
+  "who": "R",
+  "text": "Saya belum kaya. Tapi saya tidak akan menyembunyikan apa pun.",
+  "dur": 4.456
+ },
+ {
+  "t": 82.66,
+  "who": "N",
+  "text": "Kejujuran itu yang membuat saya yakin.",
+  "dur": 2.525
+ },
+ {
+  "t": 85.9,
+  "who": "V",
+  "text": "Bulan demi bulan, cicilan Bayu lunas. Tak ada kata terlambat.",
+  "dur": 4.696
+ },
+ {
+  "t": 91.3,
+  "who": "V",
+  "text": "siapnikah.id. Bukan cari jodoh. Tapi siap untuk yang tepat.",
+  "say": "siap nikah dot i d. Bukan cari jodoh. Tapi siap, untuk yang tepat.",
+  "nosub": true,
+  "dur": 5.821
+ }
+]
