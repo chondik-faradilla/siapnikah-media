@@ -4,9 +4,14 @@ Satu baris per sumber. Klip hanya boleh dipakai kalau sumbernya tercatat di sini
 
 | Brand | Sumber (akun/kanal) | Jenis izin | Bukti izin (tautan/berkas) | Tanggal | Catatan |
 |---|---|---|---|---|---|
-| siapnikah | Al-Bahjah TV (Buya Yahya), video 2HuOGJeWok4 | CC BY (YouTube) | https://www.youtube.com/watch?v=2HuOGJeWok4 ; berkas dari archive.org/details/paksu-wajib-tahu-tips-menghadapi-istri-yang-cerewet-buya-yahya | 29 Des 2026 | Dipakai 30 dan 31 Des slot a. Lisensi berlaku per video, bukan sekanal. |
-| siapnikah | Al-Bahjah TV (Buya Yahya), video SiBNqiVaG_M | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=SiBNqiVaG_M ; berkas dari archive.org/details/kiat-menggapai-hidup-indah-di-dalam-rumah-tangga-buya-yahya | 29 Des 2026 | 31 Des, 1 dan 2 Jan slot a. Momen terpakai: 581-719, 709-831, 1263-1378 detik. Dipakai juga SunnahFit 31 Des slot b: 54-166 detik. |
+| siapnikah | Al-Bahjah TV (Buya Yahya), video 2HuOGJeWok4 | CC BY (YouTube) | https://www.youtube.com/watch?v=2HuOGJeWok4 ; berkas dari archive.org/details/paksu-wajib-tahu-tips-menghadapi-istri-yang-cerewet-buya-yahya | 29 Des 2026 | Dipakai 30 dan 31 Des slot a. Lisensi berlaku per video, bukan sekanal. Label CC BY dicek ulang 31 Des 2026. HABIS (sisa utuh hanya 90 detik). |
+| siapnikah | Al-Bahjah TV (Buya Yahya), video SiBNqiVaG_M | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=SiBNqiVaG_M ; berkas dari archive.org/details/kiat-menggapai-hidup-indah-di-dalam-rumah-tangga-buya-yahya | 29 Des 2026 | 31 Des, 1 dan 2 Jan slot a. Momen terpakai: 581-719, 709-831, 1263-1378 detik. Dipakai juga SunnahFit 31 Des slot b: 54-166 detik, dan 1 Jan slot b: 2257-2367 detik. Dicek 31 Des 2026: HABIS, sisanya terlalu pendek atau kena daftar hindari (merendahkan, cerai, urusan ranjang). |
 | SunnahFit | Al-Bahjah TV (Buya Yahya), video uvuQwCbxoug | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=uvuQwCbxoug ; berkas dari archive.org/details/cara-hidup-agar-bisa-lebih-bahagia-buya-yahya | 29 Des 2026 | 30 dan 31 Des, 1 Jan. Momen terpakai: 62-331, 340-461 detik. HABIS (sisanya penutup kanal). |
+
+Kandidat yang dicek 31 Des 2026 dan BELUM boleh dipakai:
+- Al-Bahjah TV tanpa label Creative Commons di halaman videonya: 1Y67LSWVCQg, XWerHh-oMG4, XW_8AQQ3L-c, ajifzOLaGH8.
+- Al-Bahjah TV, label belum terbaca: trW2jI0zwTs ("Gak Capek Ya, Saling Membenci Saban Hari?", 12 menit) dan _kTe4GCkUms ("Baru Hijrah? Ingin Belajar Bersihkan Hati?", 11 menit). Berkas ada di archive.org. Cek label di browser dulu.
+- Webinar diabetes dr. Andri Budiman SpPD (archive.org/details/webinar-diabetes-melitus-oleh-dr-andri-budiman): pengunggah mempersilakan disebarkan, tetapi pemilik hak dan izin mengedit belum jelas. Perlu izin tertulis.
 
 ## Alur klip otomatis, semua brand (Chondik, 29 Des 2026)
 Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri untuk siapnikah, Infodokter, dan Optimis.
