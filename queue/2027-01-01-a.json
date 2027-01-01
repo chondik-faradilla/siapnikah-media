@@ -4,5 +4,11 @@
  "cover_url": "https://cdn.jsdelivr.net/gh/chondik-faradilla/siapnikah-media@0f24a48/reels/2027-01-01-a.jpg",
  "caption": "Jangan banyak menuntut, lakukan bagianmu.\n\n\"Kamu harusnya begini.\" \"Kamu juga.\" Banyak keributan rumah tangga berawal dari saling menuntut.\n\nDi awal tahun ini, coba dibalik. Tulis satu hal yang jadi bagianmu, lalu kerjakan tanpa menunggu pasangan mulai duluan.\n\nCatatan kami: kebutuhan dan hakmu tetap boleh dibicarakan baik-baik. Kalau ada kekerasan, cari bantuan, jangan dipendam.\n\nKirim ke pasangan yang mau saling belajar 🤍\n\nSumber: Buya Yahya, Al-Bahjah TV, \"Kiat Menggapai Hidup Indah di dalam Rumah Tangga\", https://www.youtube.com/watch?v=SiBNqiVaG_M (lisensi CC BY; dipotong, dibuat hitam putih, diberi teks, pembuka, dan penutup oleh siapnikah.id)\n\nCek kesiapanmu gratis di siapnikah.id (link di bio)\n\n#siapnikah #persiapannikah #kajianpernikahan #buyayahya #rumahtangga #calonpengantin #komunikasipasangan",
  "topik": "Klip kajian Buya Yahya (CC BY) | Jangan banyak menuntut, lakukan bagianmu.",
- "durasi": 124
+ "durasi": 124,
+ "sudah": {},
+ "percobaan_gagal": 1,
+ "error_terakhir": {
+  "instagram": "ERROR: IG container ERROR: Error: Media upload has failed with error code 2207076",
+  "facebook": "ERROR: 400 {\"error\":{\"message\":\"Unable to fetch video file from URL.\",\"type\":\"OAuthException\",\"code\":389,\"error_subcode\":1363057,\"is_transient\":false,\"error_user_title\":\"Unable to fetch video file from URL\",\"error_user_msg\":\"Unable to fetch video file from URL.\",\"fbtrace_id\":\"AKjXVGH8rPCOn7yHSwjRG4H\"}}"
+ }
 }
