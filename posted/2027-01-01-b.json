@@ -10,5 +10,10 @@
  "percobaan_gagal": 1,
  "error_terakhir": {
   "facebook": "ERROR: HTTP Error 422: -"
- }
+ },
+ "result": {
+  "instagram": "18113236142197905",
+  "facebook": "1579163624266033"
+ },
+ "posted_at": "2027-01-01T12:46:21.586872+00:00"
 }
