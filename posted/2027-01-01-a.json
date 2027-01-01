@@ -11,5 +11,10 @@
  "percobaan_gagal": 2,
  "error_terakhir": {
   "facebook": "ERROR: 400 {\"error\":{\"message\":\"Unable to fetch video file from URL.\",\"type\":\"OAuthException\",\"code\":389,\"error_subcode\":1363057,\"is_transient\":false,\"error_user_title\":\"Unable to fetch video file from URL\",\"error_user_msg\":\"Unable to fetch video file from URL.\",\"fbtrace_id\":\"AU-75QC2-Gj-15J7aVmBJYW\"}}"
- }
+ },
+ "result": {
+  "instagram": "17987229035915306",
+  "facebook": "1016961341127781"
+ },
+ "posted_at": "2027-01-01T04:55:47.581062+00:00"
 }
