@@ -13,6 +13,19 @@ Kandidat yang dicek 31 Des 2026 dan BELUM boleh dipakai:
 - Al-Bahjah TV, label belum terbaca: trW2jI0zwTs ("Gak Capek Ya, Saling Membenci Saban Hari?", 12 menit) dan _kTe4GCkUms ("Baru Hijrah? Ingin Belajar Bersihkan Hati?", 11 menit). Berkas ada di archive.org. Cek label di browser dulu.
 - Webinar diabetes dr. Andri Budiman SpPD (archive.org/details/webinar-diabetes-melitus-oleh-dr-andri-budiman): pengunggah mempersilakan disebarkan, tetapi pemilik hak dan izin mengedit belum jelas. Perlu izin tertulis.
 
+Dicek 1 Jan 2027: tidak ada bahan baru yang memenuhi syarat, jadi tidak ada klip baru.
+Cara cek label tanpa membuka YouTube: dataset Hugging Face `Rijgersberg/YouTube-Commons-descriptions` (video CC BY sampai sekitar April 2024; ID video, ID kanal, lisensi, deskripsi). 7 dari 8 berkas dicek, lalu ID dan judulnya dicocokkan dengan video kajian berbahasa Indonesia di archive.org. Yang cocok hanya 4, semuanya TIDAK dipakai:
+- Munzalan TV kHiBmgPFPis ("Harta, Rezeki, dan Ujian Dalam Kehidupan"): label CC BY, tetapi deskripsi pemilik melarang unggah ulang "untuk kepentingan komersil dan monetisasi". Perlu izin tertulis.
+- Al-Bahjah TV k8PvqvLvpCM (zakat kepada orang tua): CC BY, tetapi isinya kewajiban nafkah anak laki-laki dan perempuan, berbeda antarmazhab.
+- Al-Bahjah TV hJbIR4GWsdI dan G2vnmKsXAPE (penyaluran zakat): CC BY, tema di luar siapnikah dan SunnahFit.
+
+Berlabel CC BY dan temanya cocok, tetapi TIDAK ada berkasnya di archive.org (butuh berkas dari pemilik kanal; isi belum ditonton):
+- siapnikah: Niaga TV 4ucVFjT_58c ("Kriteria Pasangan yang Ideal", Ustadz Ammi Nur Baits), Munzalan TV Z1CHXzSMiok ("Kajian Mingguan Samara", Ustadz Adam Pratama), Habib Novel Alaydrus Y46zd6j2evU ("Beda Pendapat dengan Orang Tua").
+- SunnahFit: Habib Novel Alaydrus 8pDoeM76IbI ("Meraih Hidup Tenang"), HMOfBsmkarw ("Jangan Dengki"), Qw667ToKxtQ ("Jangan Rusak Suasana Hati"); Niaga TV 9JLjfM4PN3A ("Bersikap Lemah Lembut").
+
+Jalan tercepat: izin tertulis dari Al-Bahjah TV, karena 200-an videonya sudah bisa diunduh di archive.org. Draf pesan untuk dikirim Chondik:
+> Assalamu'alaikum, saya Chondik, pengelola siapnikah.id dan SunnahFit. Kami ingin menayangkan potongan ceramah Buya Yahya dari Al-Bahjah TV, 2-3 menit, utuh tanpa mengubah maksud, dengan nama Buya dan Al-Bahjah TV tertulis di video dan caption. Kedua akun ini juga mempromosikan layanan kami, jadi kami ingin memastikan dulu: apakah kami diizinkan, dan adakah syarat yang perlu kami ikuti? Jika diizinkan, mohon balasan tertulis sebagai arsip kami. Jazakumullah khairan.
+
 ## Alur klip otomatis, semua brand (Chondik, 29 Des 2026)
 Chondik minta Claude mencari, mengunduh, memotong, dan memposting klip sendiri untuk siapnikah, Infodokter, dan Optimis.
 1. Cari video yang berlabel "Creative Commons Attribution" di halaman videonya (filter Creative Commons di pencarian YouTube).
