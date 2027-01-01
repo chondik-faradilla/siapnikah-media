@@ -1,9 +1,13 @@
 {
  "publish_after": "2027-01-03T11:00:00+07:00",
  "media": [
-  "brand-feed/markbro/media/2027-01-03-pagi-1.jpg"
+  "brand-feed/markbro/media/2027-01-03-pagi-1.jpg",
+  "brand-feed/markbro/media/2027-01-03-pagi-2.jpg",
+  "brand-feed/markbro/media/2027-01-03-pagi-3.jpg",
+  "brand-feed/markbro/media/2027-01-03-pagi-4.jpg",
+  "brand-feed/markbro/media/2027-01-03-pagi-5.jpg"
  ],
  "caption": "Jangan tunggu pasien Anda sakit baru ingat rumah sakit Anda.\n\nBagaimana kalau rumah sakit Anda membantu mereka setiap hari?\n\nIni contoh aplikasi pasien yang kami rancang untuk rumah sakit:\n\n1. Daftar dokter dari HP.\n2. Pengingat obat untuk sekeluarga.\n3. Info untuk pasien dari luar kota.\n4. Panel untuk tim rumah sakit mengatur layanan dan jadwal.\n\nNama, warna, dan isinya mengikuti rumah sakit Anda. Yang tampil di sini prototipe dengan data fiktif.\n\nCoba sendiri di www.markbro.com/demo\n\n#AplikasiRumahSakit #MarketingRumahSakit #PelayananPasien #MARKBro",
  "acc": true,
- "topik": "produk MARKBro: Aplikasi pasien RS: sekeluarga. Gaya poster baru diminta Chondik 1 Jan 2027, dibuat Claude (chat auto-posting)."
+ "topik": "produk MARKBro: Aplikasi pasien RS: sekeluarga. Gaya poster baru diminta Chondik 1 Jan 2027, dibuat Claude (chat auto-posting). Carousel 5 slide: masalah, kejadian, akibat, solusi, ajakan. Style bauhaus dari katalog Pinterest, warna MARKBro + aksen emas (permintaan Chondik 1 Jan)."
 }

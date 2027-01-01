@@ -1,9 +1,13 @@
 {
  "publish_after": "2027-01-02T18:00:00+07:00",
  "media": [
-  "brand-feed/markbro/media/2027-01-02-sore-1.jpg"
+  "brand-feed/markbro/media/2027-01-02-sore-1.jpg",
+  "brand-feed/markbro/media/2027-01-02-sore-2.jpg",
+  "brand-feed/markbro/media/2027-01-02-sore-3.jpg",
+  "brand-feed/markbro/media/2027-01-02-sore-4.jpg",
+  "brand-feed/markbro/media/2027-01-02-sore-5.jpg"
  ],
  "caption": "Jangan biarkan chat pasien jam 9 malam dibalas besok siang.\n\nJam 9 malam, calon pasien bertanya lewat WhatsApp klinik Anda. Dibalas sekarang, atau besok siang?\n\nAdmin tidak harus berjaga semalaman. Siapkan 3 hal ini:\n\n1. Balasan otomatis yang mengabarkan pesan sudah masuk, lengkap dengan jam admin akan membalas.\n2. Jawaban dasar yang siap kirim: jadwal dokter, lokasi, dan cara daftar.\n3. Arahan yang jelas untuk kondisi darurat: segera ke IGD terdekat, jangan menunggu balasan chat.\n\nCoba kirim pesan ke nomor klinik Anda malam ini. Balasan apa yang diterima pasien?\n\nSimpan dan bagikan ke admin klinik Anda.\n\n#MarketingKlinik #MarketingRumahSakit #PelayananPasien #MARKBro",
  "acc": true,
- "topik": "produk MARKBro: Chat pasien jam 9 malam. Gaya poster baru diminta Chondik 1 Jan 2027, dibuat Claude (chat auto-posting)."
+ "topik": "produk MARKBro: Chat pasien jam 9 malam. Gaya poster baru diminta Chondik 1 Jan 2027, dibuat Claude (chat auto-posting). Carousel 5 slide: masalah, kejadian, akibat, solusi, ajakan. Style chat dari katalog Pinterest, warna MARKBro + aksen emas (permintaan Chondik 1 Jan)."
 }
