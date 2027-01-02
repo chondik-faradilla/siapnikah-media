@@ -8,6 +8,7 @@ Satu baris per sumber. Klip hanya boleh dipakai kalau sumbernya tercatat di sini
 | siapnikah | Al-Bahjah TV (Buya Yahya), video SiBNqiVaG_M | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=SiBNqiVaG_M ; berkas dari archive.org/details/kiat-menggapai-hidup-indah-di-dalam-rumah-tangga-buya-yahya | 29 Des 2026 | 31 Des, 1 dan 2 Jan slot a. Momen terpakai: 581-719, 709-831, 1263-1378 detik. Dipakai juga SunnahFit 31 Des slot b: 54-166 detik, dan 1 Jan slot b: 2257-2367 detik. Dicek 31 Des 2026: HABIS, sisanya terlalu pendek atau kena daftar hindari (merendahkan, cerai, urusan ranjang). |
 | SunnahFit | Al-Bahjah TV (Buya Yahya), video uvuQwCbxoug | CC BY (muncul di filter Creative Commons YouTube) | https://www.youtube.com/watch?v=uvuQwCbxoug ; berkas dari archive.org/details/cara-hidup-agar-bisa-lebih-bahagia-buya-yahya | 29 Des 2026 | 30 dan 31 Des, 1 Jan. Momen terpakai: 62-331, 340-461 detik. HABIS (sisanya penutup kanal). |
 | siapnikah + SunnahFit | Al-Bahjah TV (Buya Yahya), video 30f7G3jTmgs | CC BY (tercatat di dataset YouTube-Commons-descriptions, ID kanal UC50vyjmknAf3nMvOr37gm1Q) | https://www.youtube.com/watch?v=30f7G3jTmgs ; berkas dari archive.org/details/cara-menumbuhkan-cinta-kepada-nabi-muhammad-saw-dan-menjaganya-agar-terus-bersemi-buya-yahya | 2 Jan 2027 | 3 Jan: SunnahFit slot b 65-178 detik, siapnikah slot a 273-387 detik. HABIS (sisanya 62 detik atau menyindir pihak lain). |
+| siapnikah + SunnahFit | Al-Ma'tuq TV (Ustadz Didik Gelar Permana), koleksi kajian-campuran | Public Domain Mark (bukan lisensi CC; disetujui Chondik 2 Jan 2027 dengan janji turunkan bila ada protes) | https://archive.org/details/kajian-campuran ; pengunggah riyadhush.sholihin@gmail.com, akunnya hanya berisi kajian beliau, tetapi belum terbukti akun resmi | 2 Jan 2027 | 4 Jan: siapnikah a = "Peliharalah Akhlakmu" 2265-2419 detik; SunnahFit b = "Pentingya Khusu" 90-236 (jangan pakai setelah 236: riwayatnya perlu dicek). 5 Jan: SunnahFit b = "Keutamaan Membaca Al Quran" 173-305. |
 
 Kandidat yang dicek 31 Des 2026 dan BELUM boleh dipakai:
 - Al-Bahjah TV tanpa label Creative Commons di halaman videonya: 1Y67LSWVCQg, XWerHh-oMG4, XW_8AQQ3L-c, ajifzOLaGH8.
@@ -24,10 +25,17 @@ Berlabel CC BY dan temanya cocok, tetapi TIDAK ada berkasnya di archive.org (but
 - siapnikah: Niaga TV 4ucVFjT_58c ("Kriteria Pasangan yang Ideal", Ustadz Ammi Nur Baits), Munzalan TV Z1CHXzSMiok ("Kajian Mingguan Samara", Ustadz Adam Pratama), Habib Novel Alaydrus Y46zd6j2evU ("Beda Pendapat dengan Orang Tua").
 - SunnahFit: Habib Novel Alaydrus 8pDoeM76IbI ("Meraih Hidup Tenang"), HMOfBsmkarw ("Jangan Dengki"), Qw667ToKxtQ ("Jangan Rusak Suasana Hati"); Niaga TV 9JLjfM4PN3A ("Bersikap Lemah Lembut").
 
-Dicek 2 Jan 2027: 8 dari 8 berkas dataset sudah dicek, begitu juga video berlabel lisensi berbahasa Indonesia di archive.org. Satu-satunya yang baru dan sah: 30f7G3jTmgs (sudah dipakai). STOK SAH KINI 0 untuk kedua brand.
-- Sekayu Mengaji (archive.org, pengunggah sekayumengaji@gmail.com, 7 video "Shifat Ibadirrahman" oleh Ustadz Abu Usamah Rahmat Hidayat, 45-49 menit, 1280x720): diunggah penyelenggaranya sendiri, tetapi labelnya Public Domain Mark, bukan lisensi Creative Commons. BELUM dipakai. Cukup satu balasan tertulis dari pengelola. Isi belum ditonton.
+Dicek 2 Jan 2027: 8 dari 8 berkas dataset sudah dicek, begitu juga video berlabel lisensi berbahasa Indonesia di archive.org. Satu-satunya yang baru dan sah: 30f7G3jTmgs (sudah dipakai). Video CC BY yang bisa diunduh sudah habis.
+- Sekayu Mengaji (archive.org, 7 video "Shifat Ibadirrahman"): TIDAK cocok, videonya gambar diam tanpa wajah.
 - Dakwah Sunnah Jepang "Dauroh Tokyo 13" (Public Domain Mark, 640x360): alasan sama, belum dipakai.
 - Rodja TV "Meraih Pahala Besar Dengan Sedikit Amal" berlabel CC0, tetapi diunggah akun lain, bukan Rodja TV. Tidak dipakai.
+
+Keputusan Chondik 2 Jan 2027: cari sumber lain, dan kalau ada yang protes, turunkan. Cara menerapkannya:
+- Boleh: video yang pengunggahnya menandai CC atau domain publik di archive.org, tanpa tanda bahwa ia mengunggah ulang milik orang lain. Tulis sumber dan kalimat "pemilik yang keberatan silakan hubungi kami" di caption.
+- Tetap tidak: video tanpa tanda izin apa pun, atau yang pemiliknya melarang unggah ulang.
+- Bila ada protes: hapus item antrean dan entri klip-tiktok.json, minta Chondik menghapus yang sudah tayang, lalu catat di sini.
+Bahan berikutnya (Ustadz Didik, wajah terlihat): akidah.islam (CC0, 60 video, 720p; isinya teori akidah, cari bagian yang praktis) dan video lain di kajian-campuran. Yang berupa gambar diam, jangan dipakai: Sunnah Menjelang Berbuka, Riya.
+Batas ukuran: jsDelivr menolak berkas di atas 20 MB.
 
 Jalan tercepat: izin tertulis dari Al-Bahjah TV, karena 200-an videonya sudah bisa diunduh di archive.org. Draf pesan untuk dikirim Chondik:
 > Assalamu'alaikum, saya Chondik, pengelola siapnikah.id dan SunnahFit. Kami ingin menayangkan potongan ceramah Buya Yahya dari Al-Bahjah TV, 2-3 menit, utuh tanpa mengubah maksud, dengan nama Buya dan Al-Bahjah TV tertulis di video dan caption. Kedua akun ini juga mempromosikan layanan kami, jadi kami ingin memastikan dulu: apakah kami diizinkan, dan adakah syarat yang perlu kami ikuti? Jika diizinkan, mohon balasan tertulis sebagai arsip kami. Jazakumullah khairan.
