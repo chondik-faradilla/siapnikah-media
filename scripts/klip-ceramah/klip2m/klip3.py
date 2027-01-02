@@ -45,12 +45,12 @@ CAP=[x for x in CAP if x[0]>=tc-.1 and x[0]<to]
 # jalur wajah
 F=json.load(open(f'f_{K}.json'));F=[[None]*4 if i<c.get('lead',0)*3 else r for i,r in enumerate(F)];xs=np.array([np.nan if r[0] is None else r[0] for r in F]);ii=np.arange(len(xs));ok=~np.isnan(xs);xs=np.interp(ii,ii[ok],xs[ok]);fy=np.median([r[1] for r in F if r[0]])
 sp=[0]+[i for i in range(1,len(xs)) if abs(xs[i]-xs[i-1])>170]+[len(xs)];PX=np.concatenate([gaussian_filter1d(xs[a:b],4,mode='nearest') for a,b in zip(sp,sp[1:])])
-cw=c.get('cw',{'paksu':800,'kiat':900,'bahagia':800}[c['src']]);ch=cw*TH/W;cy0=int(np.clip(fy-.46*ch,*{'paksu':(0,846-ch),'kiat':(138,942-ch),'bahagia':(0,1080-ch)}[c['src']]))
+cw=c.get('cw',{'paksu':800,'kiat':900,'bahagia':800,'cinta':800}[c['src']]);ch=cw*TH/W;cy0=int(np.clip(fy-.46*ch,*{'paksu':(0,846-ch),'kiat':(138,942-ch),'bahagia':(0,1080-ch),'cinta':(0,672-ch)}[c['src']]))
 def crop(fr,u):
  i=u*3;j=int(min(i,len(PX)-1));n=min(j+1,len(PX)-1);x=PX[j] if abs(PX[n]-PX[j])>170 else PX[j]+(PX[n]-PX[j])*(i-j);z=1-.05*min(1,u/(R1-R0));w,h=cw*z,ch*z;x0=float(np.clip(x-w/2,0,1920-w));y0=cy0+(ch-h)/2
- M=np.float32([[W/w,0,-x0*W/w],[0,TH/h,-y0*TH/h]]);g=cv2.warpAffine(fr,M,(W,TH),flags=cv2.INTER_CUBIC);return cv2.LUT(g,LUT)
+ M=np.float32([[W/w,0,-x0*W/w],[0,TH/h,-y0*TH/h]]);g=cv2.warpAffine(fr,M,(W,TH),flags=cv2.INTER_CUBIC);g=cv2.GaussianBlur(g,(0,0),28) if any(p<=u+R0<q for p,q in c.get('blur',[])) else g;return cv2.LUT(g,LUT)
 LUT=(np.clip((np.arange(256)/255-.5)*1.12*255+124,0,255) if c['src']!='kiat' else np.clip(((np.arange(256)/255)**.74-.5)*1.2*255+132,0,255)).astype(np.uint8)
-fx=float(np.interp((c['face']-R0)*3,range(len(PX)),PX));subprocess.run(['ffmpeg','-v','error','-y','-ss',str(c['face']),'-i',SF,'-frames:v','1','-vf',f'crop=608:{"808:%d:136"%np.clip(fx-304,0,1312) if c["src"]=="kiat" else "1080:%d:0"%np.clip(fx-304,0,1312)},scale=1080:-2:flags=lanczos,hue=s=0',f'{K}face.png'],check=True)
+fx=float(np.interp((c['face']-R0)*3,range(len(PX)),PX));subprocess.run(['ffmpeg','-v','error','-y','-ss',str(c['face']),'-i',SF,'-frames:v','1','-vf',('delogo=x=610:y=662:w=710:h=112,' if c['src']=='cinta' else '')+f'crop=608:{"808:%d:136"%np.clip(fx-304,0,1312) if c["src"]=="kiat" else "1080:%d:0"%np.clip(fx-304,0,1312)},scale=1080:-2:flags=lanczos,hue=s=0',f'{K}face.png'],check=True)
 v=lambda s:re.sub(r'@(\w+)@',lambda m:str(B[m[1]]),s)
 logo='<span style="background:#fff;border-radius:50px;padding:10px 34px;display:inline-block"><img src=sflogo.png style="height:72px;display:block"></span>' if B['brand']=='sf' else '<span style="background:#0d2b20cc;color:#fff;font-size:38px;font-weight:700;border-radius:40px;padding:10px 28px 12px">siapnikah.id</span>'
 ctaimg='<img src=pria-11.png style="position:absolute;left:150px;top:40px;height:1250px"><img src=hijab-12.png style="position:absolute;left:560px;top:90px;height:900px">' if B['brand']=='sn' else '<div style="position:absolute;left:300px;top:0;width:530px;height:760px;overflow:hidden"><img src=m_maaf.png style="position:absolute;left:0;top:-60px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 80%,transparent)"></div>'
