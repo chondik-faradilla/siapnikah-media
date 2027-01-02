@@ -97,8 +97,10 @@ def main():
     def plan(item):
         steps = []
         if ENV.get("META_PAGE_TOKEN") and item.get("video_url"):
-            if ENV.get("IG_USER_ID"): steps.append(("instagram", lambda: ig_reel(item)))
-            if ENV.get("FB_PAGE_ID"): steps.append(("facebook", lambda: fb_reel(item)))
+            # "kanal" (opsional) membatasi tujuan, mis. ["facebook"] untuk video landscape utuh
+            kanal = item.get("kanal") or ["instagram", "facebook"]
+            if ENV.get("IG_USER_ID") and "instagram" in kanal: steps.append(("instagram", lambda: ig_reel(item)))
+            if ENV.get("FB_PAGE_ID") and "facebook" in kanal: steps.append(("facebook", lambda: fb_reel(item)))
         if ENV.get("THREADS_TOKEN") and ENV.get("THREADS_USER_ID"):
             for i, t in enumerate(item.get("threads", [])):
                 steps.append((f"threads_{i}", lambda t=t: threads_post(t)))
