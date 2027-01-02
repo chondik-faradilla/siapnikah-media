@@ -74,3 +74,6 @@ Aturan balasan:
 
 ## Contoh rakitan yang sudah lolos standar
 `scripts/contoh-rakit-vo/` (24 Nov 2026): `align.py` (cocokkan kalimat naskah ↔ waktu VO via whisper) dan `build.py` (retime scene ke VO, sisip B-roll berteks, musik, whoosh, ding, loudnorm).
+
+## Slot berita (Chondik, 2 Jan 2027)
+Berkas `<tanggal>-berita` di `queue/` (14.00 WIB, Selasa dan Jumat) dan `sunnahfit/queue/` (14.00 WIB, Rabu dan Sabtu) diisi tugas terjadwal "Reels berita hangat". Tugas lain jangan menimpa atau mengisinya.

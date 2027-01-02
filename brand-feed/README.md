@@ -61,3 +61,10 @@ Rincian audit: dokumen Project Markbro.com `claude/riset-ig/audit-markbro-3dpotr
 - MARKBro: untuk pemilik dan tim marketing "Rumah Sakit dan Klinik". Jangan menyebut klien, harga, atau angka tanpa sumber. Tanpa janji hasil.
 - Caption: kalimat pembuka yang dekat dengan pembaca, isi singkat yang berguna, satu ajakan (utamakan ajakan kirim ke orang tertentu), maksimal 5 tagar. Jangan mengulang caption lama.
 - IG MARKBro (@hai.markbro) tertaut ke Halaman FB "Markbro" (101048364924499), bukan ke Halaman hai.markbro; diatur di IG_PAGE pada scripts/brand_feed.py (30 Des 2026). Pengaman username tetap berlaku: IG dilewati bila yang tertaut bukan hai.markbro. Jangan ubah pengaman ini.
+
+## Reels 3DPotret: edukasi anak (Chondik, 2 Jan 2027)
+Mulai naskah reels BARU berikutnya (folder `3dpotret/reels/<NN>-<slug>/`), temanya edukasi anak untuk orang tua: tumbuh kembang, stimulasi dan bermain sesuai umur, tidur, makan, emosi anak, dan momen kecil yang cepat berlalu. Naskah yang sudah ada tidak diubah. Carousel tetap mengikuti "Strategi 3DPotret" di atas.
+- Satu reel = satu hal yang bisa langsung dicoba di rumah, dibuka dengan adegan konkret, bukan definisi.
+- Fakta wajib dari IDAI, Kemenkes, WHO, UNICEF, atau CDC. Tulis tautannya di CATATAN.md dan nama sumber di caption. Ragu = jangan dipakai.
+- Tanpa diagnosis, obat, dosis, atau menakut-nakuti. Bila membahas tanda bahaya, arahkan ke dokter anak.
+- Penutup lembut boleh menyambung ke kenangan tangan dan kaki kecilnya, tanpa harga. Aturan fakta produk tetap berlaku (hanya Surabaya dan Malang, bukan wajah, bahan rahasia).
